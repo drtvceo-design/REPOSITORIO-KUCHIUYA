@@ -183,11 +183,11 @@
       const [nfts, tracks, albures, historia, filosofia, multichain, i18n] = await Promise.all([
         fetchJson('/data/nfts.json'),
         fetchJson('/data/tracks.json'),
-        fetchJson('/data/albures.json').catch(() => []),
+        fetchJson('/data/albures.json?v=20261214h').catch(() => []),
         fetchJson('/data/historia.json').catch(() => []),
         fetchJson('/data/filosofia.json').catch(() => null),
         fetchJson('/data/multichain.json').catch(() => []),
-        fetchJson('/data/i18n.json').catch(() => ({})),
+        fetchJson('/data/i18n.json?v=20261214h').catch(() => ({})),
       ]);
       state.nfts = nfts;
       state.tracks = tracks;
@@ -1877,17 +1877,23 @@
   function renderAlburesCatalog(overrideList = null) {
     const grid = $('#alburesCatalogGrid');
     if (!grid) return;
+    const norm = (s) =>
+      String(s || '')
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '');
+    const q = norm(state.alburSearch);
     let list = overrideList || state.albures.filter((a) => {
       if (state.alburCat !== 'ALL' && a.category !== state.alburCat) return false;
-      if (state.alburSearch) {
-        const hay = `${a.category} ${a.frase} ${a.contraalbur} ${a.clave}`.toLowerCase();
-        if (!hay.includes(state.alburSearch)) return false;
+      if (q) {
+        const hay = norm(`${a.category} ${a.frase} ${a.contraalbur} ${a.clave}`);
+        if (!hay.includes(q)) return false;
       }
       return true;
     });
 
     if (!list.length) {
-      grid.innerHTML = `<div style="grid-column:1/-1;color:#b6a999">No se encontraron albures con esa palabra. Prueba con "chile", "queso", "Tepito" o "colmillo".</div>`;
+      grid.innerHTML = `<div style="grid-column:1/-1;color:#b6a999">No se encontraron albures con esa palabra. Prueba con "pájaro", "Kerry", "Melón", "telas", "pueblos", "chile" o "Tepito".</div>`;
       return;
     }
 

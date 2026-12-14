@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Los Kuchiuyas · 72 NFTs ARC-3, Albur Mexicano, 7 Pecados y Filosofía</title>
-  <meta name="description" content="Plataforma dinámica e interactiva de 72 NFTs ARC-3 &amp; Solana SPL, tokenización creativa, laboratorio de 50 albures mexicanos finos, Códice de los 7 Pecados Capitales, música Suno AI y cinemateca de Los Kuchiuyas." />
+  <meta name="description" content="Plataforma dinámica e interactiva de 72 NFTs ARC-3 &amp; Solana SPL, tokenización creativa, laboratorio de 90 albures mexicanos finos, Códice de los 7 Pecados Capitales, música Suno AI y cinemateca de Los Kuchiuyas." />
   <meta property="og:title" content="Los Kuchiuyas · 72 NFTs ARC-3 &amp; Códice de Ariplanteater" />
-  <meta property="og:description" content="72 cerdos humanoides de Ariplanteater, tokenización Algorand/Solana, 50 albures mexicanos, 7 Pecados Capitales y duelo interactivo." />
+  <meta property="og:description" content="72 cerdos humanoides de Ariplanteater, tokenización Algorand/Solana, 90 albures mexicanos, 7 Pecados Capitales y duelo interactivo." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://kuchiuyas.com/" />
   <meta property="og:image" content="https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-022.webp" />
@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261214g" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261214h" />
 </head>
 <body>
   <div class="bg-ambient" aria-hidden="true">
@@ -49,7 +49,7 @@
         <a href="#galeria" data-i18n="nav_galeria">Galería (72)</a>
         <a href="#impacto" data-i18n="nav_impacto">Impacto</a>
         <a href="#camara-avatar" data-i18n="nav_camara">📸 Kuchiuyízate</a>
-        <a href="#laboratorio" data-i18n="nav_albur">Albur (50)</a>
+        <a href="#laboratorio" data-i18n="nav_albur">Albur (90)</a>
         <a href="#tokenizacion" data-i18n="nav_multichain">Multi-Chain</a>
         <a href="#ocio" data-i18n="nav_ocio">Suno &amp; TV</a>
         <a href="#duelo" data-i18n="nav_duelo">Duelo</a>
@@ -645,7 +645,7 @@
             ⚒️ Forjar Mi Kuchiuya &amp; Publicar Albur
           </button>
           <button type="button" class="lab-tab" data-tab="albures" role="tab" aria-selected="false" data-i18n="lab_tab_albures">
-            🌶️ Buscador de Albures Mexicanos (50)
+            🌶️ Buscador de Albures Mexicanos (90)
           </button>
           <button type="button" class="lab-tab" data-tab="anagram" role="tab" aria-selected="false" data-i18n="lab_tab_anagram">
             🧮 Verificador Matemático de Anagramas
@@ -758,16 +758,20 @@
             <div class="albur-search-toolbar">
               <div class="search-box" style="flex:1;min-width:240px;">
                 <span aria-hidden="true">🌶️</span>
-                <input type="search" id="alburSearchInput" data-i18n-placeholder="albur_search_ph" placeholder="Buscar albures por palabra (chile, queso, Tepito, colmillo, banco...)" aria-label="Buscar albures mexicanos" />
+                <input type="search" id="alburSearchInput" data-i18n-placeholder="albur_search_ph" placeholder="Buscar albures (pájaro, Kerry, Melón, telas, pueblos, chile, Tepito...)" aria-label="Buscar albures mexicanos" />
               </div>
               <button type="button" class="btn btn-sm btn-gold" id="btnRandomAlbur" data-i18n="albur_random">🎲 Albur al Azar</button>
             </div>
 
             <div class="filter-pills" id="alburCatPills" style="margin-bottom:1.1rem;">
-              <button type="button" class="pill active" data-cat="ALL">Todos (50)</button>
+              <button type="button" class="pill active" data-cat="ALL">Todos (90)</button>
+              <button type="button" class="pill" data-cat="Albures de Pájaros">🐦 Pájaros (10)</button>
+              <button type="button" class="pill" data-cat="Melón y Melambes">🍈 Melón y Melambes (8)</button>
+              <button type="button" class="pill" data-cat="Albures de Telas">🧵 Telas (8)</button>
+              <button type="button" class="pill" data-cat="Albures de Pueblos">🏘️ Pueblos (8)</button>
+              <button type="button" class="pill" data-cat="Nombres Estilo Tepito">Nombres Estilo Tepito (14)</button>
               <button type="button" class="pill" data-cat="Clásicos de Mesa">Clásicos de Mesa</button>
               <button type="button" class="pill" data-cat="Calambur Fonético">Calambur Fonético</button>
-              <button type="button" class="pill" data-cat="Nombres Estilo Tepito">Nombres Estilo Tepito</button>
               <button type="button" class="pill" data-cat="Cantina y Mariachi">Cantina y Mariachi</button>
               <button type="button" class="pill" data-cat="Refranes Picarescos">Refranes Picarescos</button>
               <button type="button" class="pill" data-cat="Albur de Ariplanteater">Albur de Ariplanteater</button>
@@ -1171,6 +1175,6 @@
   </div>
 
   <audio id="globalAudio" preload="none"></audio>
-  <script src="/assets/js/app.js?v=20261214g" defer></script>
+  <script src="/assets/js/app.js?v=20261214h" defer></script>
 </body>
 </html>
