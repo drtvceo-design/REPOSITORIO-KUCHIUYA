@@ -1,0 +1,25 @@
+{
+  "name": "Linaje Mestizo «Los Kuchiuyas · Ay Su Kuchi» (KUCHIUYA-NFT-022)",
+  "description": "«Con hocico bien parado pero blindado en blockchain: el que te huele la maña antes de que abras la cartera» — Personaje de la Saga Los Kuchiuyas & Ariplanteater. El 'Kuchiuya interno' confronta la tensión entre la máscara estética social y las pasiones reales; pasa del resentimiento maleable de la masa al despertar autónomo. «Somos cerdos, sí, pero no del corral»: la imperfección asumida con humor y criptografía vence a la hipocresía de quienes venden su rostro.",
+  "image": "https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-022.webp",
+  "image_mimetype": "image/webp",
+  "external_url": "https://kuchiuyas.com/#nft-KUCHIUYA-NFT-022",
+  "properties": {
+    "standard": "ARC-3",
+    "blockchain": "Algorand",
+    "collection": "Los Kuchiuyas · Saga Ariplanteater",
+    "nft_id": "KUCHIUYA-NFT-022",
+    "nft_number": 22,
+    "race_group": "Kuchiuyas",
+    "race_clan": "Raza Kuchiuyas · Cerdos Humanoides Mestizos",
+    "sin_archetype": "Tránsito por las Tres Edades: Inocencia (Minipig) -> Conflicto -> Encarnación",
+    "sin_tag": "Virtud / Albur",
+    "anagram_source": "KUCHIUYAS",
+    "exact_anagram": "AY SU KUCHI",
+    "anagram_verified_math": true,
+    "albur_mexicano": "«Con hocico bien parado pero blindado en blockchain: el que te huele la maña antes de que abras la cartera»",
+    "psychology": "El 'Kuchiuya interno' confronta la tensión entre la máscara estética social y las pasiones reales; pasa del resentimiento maleable de la masa al despertar autónomo.",
+    "philosophy": "«Somos cerdos, sí, pero no del corral»: la imperfección asumida con humor y criptografía vence a la hipocresía de quienes venden su rostro.",
+    "rarity_tier": "Génesis Mítico"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Satoshi Porkamoto · «Amo Porto Kitos Has» (KUCHIUYA-NFT-038)",
+  "description": "«Nadie le ha visto la cara completa, pero cada diez minutos te mete un bloque duro e inmutable hasta el fondo de la cadena» — Personaje de la Saga Los Kuchiuyas & Ariplanteater. Superación total del culto a la personalidad: entrega el protocolo al mundo y desaparece para que ninguna autoridad pueda capturar al creador. «Cada transacción libre es un voto contra la inflación; cada nodo es un centinela de la dignidad individual.»",
+  "image": "https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-038.webp",
+  "image_mimetype": "image/webp",
+  "external_url": "https://kuchiuyas.com/#nft-KUCHIUYA-NFT-038",
+  "properties": {
+    "standard": "ARC-3",
+    "blockchain": "Algorand",
+    "collection": "Los Kuchiuyas · Saga Ariplanteater",
+    "nft_id": "KUCHIUYA-NFT-038",
+    "nft_number": 38,
+    "race_group": "Kuchiuyas",
+    "race_clan": "Profeta Criptográfico Kuchiuya · Kuchitania",
+    "sin_archetype": "Desapego del Ego (Antídoto contra la Avaricia del Corral Cerrado)",
+    "sin_tag": "Avaricia",
+    "anagram_source": "SATOSHI PORKAMOTO",
+    "exact_anagram": "AMO PORTO KITOS HAS",
+    "anagram_verified_math": true,
+    "albur_mexicano": "«Nadie le ha visto la cara completa, pero cada diez minutos te mete un bloque duro e inmutable hasta el fondo de la cadena»",
+    "psychology": "Superación total del culto a la personalidad: entrega el protocolo al mundo y desaparece para que ninguna autoridad pueda capturar al creador.",
+    "philosophy": "«Cada transacción libre es un voto contra la inflación; cada nodo es un centinela de la dignidad individual.»",
+    "rarity_tier": "Génesis Mítico"
+  }
+}

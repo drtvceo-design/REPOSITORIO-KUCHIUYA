@@ -1,0 +1,25 @@
+{
+  "name": "Marcial Fabricano · «Firma Cabrón Calia» (KUCHIUYA-NFT-042)",
+  "description": "«Grita que la tierra es de todos mientras en lo oscurito dice 'firma, cabrón' y se queda con la hacienda entera» — Personaje de la Saga Los Kuchiuyas & Ariplanteater. Busca dignidad en la envidia y solo cosecha rencor: desprecia en secreto a la turba que azuza con machetes oxidados contra la élite que lo rechazó. Retrato implacable del falso redentor que convierte el reclamo ajeno en escalera personal de despojo.",
+  "image": "https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-042.webp",
+  "image_mimetype": "image/webp",
+  "external_url": "https://kuchiuyas.com/#nft-KUCHIUYA-NFT-042",
+  "properties": {
+    "standard": "ARC-3",
+    "blockchain": "Algorand",
+    "collection": "Los Kuchiuyas · Saga Ariplanteater",
+    "nft_id": "KUCHIUYA-NFT-042",
+    "nft_number": 42,
+    "race_group": "Dijous / Dujminios",
+    "race_clan": "Demagogo Camaleón · Llanos del Isiboro Sécure",
+    "sin_archetype": "Envidia Social & Rencor Instrumentalizado",
+    "sin_tag": "Envidia",
+    "anagram_source": "MARCIAL FABRICANO",
+    "exact_anagram": "FIRMA CABRON CALIA",
+    "anagram_verified_math": true,
+    "albur_mexicano": "«Grita que la tierra es de todos mientras en lo oscurito dice 'firma, cabrón' y se queda con la hacienda entera»",
+    "psychology": "Busca dignidad en la envidia y solo cosecha rencor: desprecia en secreto a la turba que azuza con machetes oxidados contra la élite que lo rechazó.",
+    "philosophy": "Retrato implacable del falso redentor que convierte el reclamo ajeno en escalera personal de despojo.",
+    "rarity_tier": "Crónica Ariplanteater"
+  }
+}

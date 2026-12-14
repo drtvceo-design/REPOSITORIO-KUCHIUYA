@@ -1,0 +1,42 @@
+[
+  {
+    "id": "himno-somos-cerdos",
+    "title": "Somos Cerdos, Sí, Pero No del Corral",
+    "subtitle": "Himno Libertario de Ariplanteater · Suno AI",
+    "bpm": "118 BPM",
+    "duration": "1:37",
+    "audio_url": "/media/audio/himno-somos-cerdos.mp3"
+  },
+  {
+    "id": "pajaro-quema-maiz",
+    "title": "Pájaro Quema Maíz (Albur del Altiplano)",
+    "subtitle": "Cumbia-Sátira Picaresca · Suno AI",
+    "bpm": "104 BPM",
+    "duration": "3:42",
+    "audio_url": "/media/audio/pajaro-quema-maiz.mp3"
+  },
+  {
+    "id": "el-espejo-no-miente",
+    "title": "El Espejo No Miente (Tres Edades)",
+    "subtitle": "Crónica de Inocencia, Conflicto y Encarnación · Suno AI",
+    "bpm": "110 BPM",
+    "duration": "2:06",
+    "audio_url": "/media/audio/el-espejo-no-miente.mp3"
+  },
+  {
+    "id": "la-verdad-material",
+    "title": "La Verdad Material del Hocico",
+    "subtitle": "Rock-Blues de Colmillos Negros · Suno AI",
+    "bpm": "124 BPM",
+    "duration": "3:09",
+    "audio_url": "/media/audio/la-verdad-material.mp3"
+  },
+  {
+    "id": "spanish-dance-kuchiuya",
+    "title": "Fandango Porcino (High-Energy Dance)",
+    "subtitle": "Pista Nocturna de Cabaret & Ocio · Suno AI",
+    "bpm": "128 BPM",
+    "duration": "3:27",
+    "audio_url": "/media/audio/spanish-dance-kuchiuya.mp3"
+  }
+]

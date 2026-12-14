@@ -1,0 +1,25 @@
+{
+  "name": "El Kuchi del Asfalto Bravo (KUCHIUYA-NFT-049)",
+  "description": "«En mi esquina se cobra en versos: si traes flow de cartón, mejor da la vuelta.» — Personaje de la Saga Los Kuchiuyas & Ariplanteater. Fase de Conflicto Urbano (Ira Rítmica). Transforma la rabia del Cerebro Reptil en agilidad verbal del Cerebro Humano: «La esquina enseña lo que ningún manual imprime.» La cultura popular nace donde termina el permiso oficial. En Ariplanteater: Convierte el clamor de las calles en rimas imposibles de censurar.",
+  "image": "https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-049.webp",
+  "image_mimetype": "image/webp",
+  "external_url": "https://kuchiuyas.com/#nft-KUCHIUYA-NFT-049",
+  "properties": {
+    "standard": "ARC-3",
+    "blockchain": "Algorand",
+    "collection": "Los Kuchiuyas · Saga Ariplanteater",
+    "nft_id": "KUCHIUYA-NFT-049",
+    "nft_number": 49,
+    "race_group": "Kuchiuyas",
+    "race_clan": "Raza Kuchiuyas · Esquinas de Sudachonia",
+    "sin_archetype": "Ira Callejera transmutada en Ritmo",
+    "sin_tag": "Ira",
+    "anagram_source": "BARRIO BRAVO",
+    "exact_anagram": "ROBAR VIBRA O",
+    "anagram_verified_math": true,
+    "albur_mexicano": "«En mi esquina se cobra en versos: si traes flow de cartón, mejor da la vuelta.»",
+    "psychology": "Fase de Conflicto Urbano (Ira Rítmica). Transforma la rabia del Cerebro Reptil en agilidad verbal del Cerebro Humano: «La esquina enseña lo que ningún manual imprime.»",
+    "philosophy": "La cultura popular nace donde termina el permiso oficial. En Ariplanteater: Convierte el clamor de las calles en rimas imposibles de censurar.",
+    "rarity_tier": "Serie II · Producción 2026"
+  }
+}

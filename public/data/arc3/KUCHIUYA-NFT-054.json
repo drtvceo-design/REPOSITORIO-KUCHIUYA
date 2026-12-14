@@ -1,0 +1,25 @@
+{
+  "name": "Soprano Estelar de Algorand (KUCHIUYA-NFT-054)",
+  "description": "«Mi señal viaja en bloque de tres segundos; el que intente silenciarla se queda hablando solo.» — Personaje de la Saga Los Kuchiuyas & Ariplanteater. Fase de Encarnación Digital (Soberbia Estelar). Proyecta el Cerebro Político-Social hacia el Proyecto de Inmortalidad de Becker: «La voz grabada en cadena sobrevive al censor.» Cada canción y cada token son cápsulas de memoria imposible de borrar. En Ariplanteater: Transmite desde la órbita de Libertarius Prime.",
+  "image": "https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-054.webp",
+  "image_mimetype": "image/webp",
+  "external_url": "https://kuchiuyas.com/#nft-KUCHIUYA-NFT-054",
+  "properties": {
+    "standard": "ARC-3",
+    "blockchain": "Algorand",
+    "collection": "Los Kuchiuyas · Saga Ariplanteater",
+    "nft_id": "KUCHIUYA-NFT-054",
+    "nft_number": 54,
+    "race_group": "Pukakuchis",
+    "race_clan": "Pukakuchis Orbitales · Kuchitania",
+    "sin_archetype": "Soberbia Tecnológica & Claridad Vocal",
+    "sin_tag": "Soberbia",
+    "anagram_source": "VOZ FUTURA",
+    "exact_anagram": "FAVOR TU ZU",
+    "anagram_verified_math": true,
+    "albur_mexicano": "«Mi señal viaja en bloque de tres segundos; el que intente silenciarla se queda hablando solo.»",
+    "psychology": "Fase de Encarnación Digital (Soberbia Estelar). Proyecta el Cerebro Político-Social hacia el Proyecto de Inmortalidad de Becker: «La voz grabada en cadena sobrevive al censor.»",
+    "philosophy": "Cada canción y cada token son cápsulas de memoria imposible de borrar. En Ariplanteater: Transmite desde la órbita de Libertarius Prime.",
+    "rarity_tier": "Serie II · Producción 2026"
+  }
+}

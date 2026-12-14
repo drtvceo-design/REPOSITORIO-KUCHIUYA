@@ -1,0 +1,25 @@
+{
+  "name": "Zar Bancario «Lord Putadón · Don Adulto PR» (KUCHIUYA-NFT-031)",
+  "description": "«Te invita té caliente en su bóveda de mármol y a media firma te mete un putadón financiero con hielo siberiano» — Personaje de la Saga Los Kuchiuyas & Ariplanteater. Frialdad calculadora absoluta: combina el autoritarismo estepario con la captura bancaria de recursos estratégicos. Antagonista central de 'El Gran Banco del Colmillo': demuestra que el monopolio estatal y el cártel bancario son dos caras de la misma jaula.",
+  "image": "https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-031.webp",
+  "image_mimetype": "image/webp",
+  "external_url": "https://kuchiuyas.com/#nft-KUCHIUYA-NFT-031",
+  "properties": {
+    "standard": "ARC-3",
+    "blockchain": "Algorand",
+    "collection": "Los Kuchiuyas · Saga Ariplanteater",
+    "nft_id": "KUCHIUYA-NFT-031",
+    "nft_number": 31,
+    "race_group": "Dijous / Dujminios",
+    "race_clan": "Oligarca de Chunchunolia & Banca Centralizada",
+    "sin_archetype": "Ira Helada & Avaricia Monopólica",
+    "sin_tag": "Avaricia",
+    "anagram_source": "LORD PUTADON",
+    "exact_anagram": "DON ADULTO PR",
+    "anagram_verified_math": true,
+    "albur_mexicano": "«Te invita té caliente en su bóveda de mármol y a media firma te mete un putadón financiero con hielo siberiano»",
+    "psychology": "Frialdad calculadora absoluta: combina el autoritarismo estepario con la captura bancaria de recursos estratégicos.",
+    "philosophy": "Antagonista central de 'El Gran Banco del Colmillo': demuestra que el monopolio estatal y el cártel bancario son dos caras de la misma jaula.",
+    "rarity_tier": "Crónica Ariplanteater"
+  }
+}

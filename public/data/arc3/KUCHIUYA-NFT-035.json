@@ -1,0 +1,25 @@
+{
+  "name": "Gral. Aquiles Baeza Parada · «Aquí les zapear abada» (KUCHIUYA-NFT-035)",
+  "description": "«¡Aquí les va esa parada desde San Tepicko el Chico! Con uniforme de gala y sable desenvainado siempre firme en el desfile» — Personaje de la Saga Los Kuchiuyas & Ariplanteater. Encarna la sublimación barroca del deseo (Id freudiano vestido de retórica culta): niño prodigio declamador que convierte cada salón en conquista. El ingenio verbal es el uniforme más elegante del deseo cuando sabe reírse de su propia pompa militar.",
+  "image": "https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-035.webp",
+  "image_mimetype": "image/webp",
+  "external_url": "https://kuchiuyas.com/#nft-KUCHIUYA-NFT-035",
+  "properties": {
+    "standard": "ARC-3",
+    "blockchain": "Algorand",
+    "collection": "Los Kuchiuyas · Saga Ariplanteater",
+    "nft_id": "KUCHIUYA-NFT-035",
+    "nft_number": 35,
+    "race_group": "Kuchiuyas",
+    "race_clan": "Militar Ilustrado Kuchiuya · San Tepicko el Chico",
+    "sin_archetype": "Lujuria Ilustrada & Galantería Picaresca",
+    "sin_tag": "Lujuria",
+    "anagram_source": "AQUILES BAEZA PARADA",
+    "exact_anagram": "AQUI LES ZAPEAR ABADA",
+    "anagram_verified_math": true,
+    "albur_mexicano": "«¡Aquí les va esa parada desde San Tepicko el Chico! Con uniforme de gala y sable desenvainado siempre firme en el desfile»",
+    "psychology": "Encarna la sublimación barroca del deseo (Id freudiano vestido de retórica culta): niño prodigio declamador que convierte cada salón en conquista.",
+    "philosophy": "El ingenio verbal es el uniforme más elegante del deseo cuando sabe reírse de su propia pompa militar.",
+    "rarity_tier": "Crónica Ariplanteater"
+  }
+}

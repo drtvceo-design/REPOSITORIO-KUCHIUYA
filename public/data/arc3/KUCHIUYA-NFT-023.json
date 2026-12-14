@@ -1,0 +1,25 @@
+{
+  "name": "Casta Indómita «Los Jabanchos · Bajan Chos» (KUCHIUYA-NFT-023)",
+  "description": "«¿Cuál es mejor, el jabalí salvaje o el chancho fino? ¡Solo Jabancho, el que te embiste de frente y con colmillo!» — Personaje de la Saga Los Kuchiuyas & Ariplanteater. Arquetipo marcial-intelectual: une el coraje indomable del bosque con la agudeza estratégica; en su sombra cae en la arrogancia señorial, y en su luz funda la resistencia libre. Cambiar la espada oxidada por la sátira verbal y los contratos inteligentes: ningún imperio somete a quien domina tanto el monte como el código.",
+  "image": "https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-023.webp",
+  "image_mimetype": "image/webp",
+  "external_url": "https://kuchiuyas.com/#nft-KUCHIUYA-NFT-023",
+  "properties": {
+    "standard": "ARC-3",
+    "blockchain": "Algorand",
+    "collection": "Los Kuchiuyas · Saga Ariplanteater",
+    "nft_id": "KUCHIUYA-NFT-023",
+    "nft_number": 23,
+    "race_group": "Jabanchos",
+    "race_clan": "Raza Jabanchos · Jabalíes Humanoides Guerreros-Filósofos",
+    "sin_archetype": "Soberbia Territorial transmutada en Honor y Albur Profético",
+    "sin_tag": "Soberbia",
+    "anagram_source": "JABANCHOS",
+    "exact_anagram": "BAJAN CHOS",
+    "anagram_verified_math": true,
+    "albur_mexicano": "«¿Cuál es mejor, el jabalí salvaje o el chancho fino? ¡Solo Jabancho, el que te embiste de frente y con colmillo!»",
+    "psychology": "Arquetipo marcial-intelectual: une el coraje indomable del bosque con la agudeza estratégica; en su sombra cae en la arrogancia señorial, y en su luz funda la resistencia libre.",
+    "philosophy": "Cambiar la espada oxidada por la sátira verbal y los contratos inteligentes: ningún imperio somete a quien domina tanto el monte como el código.",
+    "rarity_tier": "Génesis Mítico"
+  }
+}

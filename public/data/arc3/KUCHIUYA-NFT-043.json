@@ -1,0 +1,25 @@
+{
+  "name": "Dr. Elmer Vargo · «Verme Logra» (KUCHIUYA-NFT-043)",
+  "description": "«Entre nubes de tormenta y lámpara cialítica: el cirujano piloto que entra por incisión de Kocher sin que le tiemble el pulso» — Personaje de la Saga Los Kuchiuyas & Ariplanteater. Sublima la violencia heredada de Chelo hacia el Cerebro Humano superior (destreza quirúrgica milimétrica, literatura y aviación). El verdadero heredero no repite ciegamente la pólvora del padre: transforma el temple familiar en ciencia que salva vidas.",
+  "image": "https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-043.webp",
+  "image_mimetype": "image/webp",
+  "external_url": "https://kuchiuyas.com/#nft-KUCHIUYA-NFT-043",
+  "properties": {
+    "standard": "ARC-3",
+    "blockchain": "Algorand",
+    "collection": "Los Kuchiuyas · Saga Ariplanteater",
+    "nft_id": "KUCHIUYA-NFT-043",
+    "nft_number": 43,
+    "race_group": "Jabanchos",
+    "race_clan": "Heredero Jabancho Quirúrgico · Cielos del Beni & Quirófano",
+    "sin_archetype": "Disciplina Estoica frente al Peso del Linaje Paterno",
+    "sin_tag": "Virtud / Albur",
+    "anagram_source": "ELMER VARGO",
+    "exact_anagram": "VERME LOGRA",
+    "anagram_verified_math": true,
+    "albur_mexicano": "«Entre nubes de tormenta y lámpara cialítica: el cirujano piloto que entra por incisión de Kocher sin que le tiemble el pulso»",
+    "psychology": "Sublima la violencia heredada de Chelo hacia el Cerebro Humano superior (destreza quirúrgica milimétrica, literatura y aviación).",
+    "philosophy": "El verdadero heredero no repite ciegamente la pólvora del padre: transforma el temple familiar en ciencia que salva vidas.",
+    "rarity_tier": "Crónica Ariplanteater"
+  }
+}

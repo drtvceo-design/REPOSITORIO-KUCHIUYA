@@ -1,0 +1,25 @@
+{
+  "name": "Fray Siesta del Lodo Tibio (KUCHIUYA-NFT-066)",
+  "description": "«Si el problema viene corriendo, échate una siesta primero y verás cómo pasa de largo.» — Personaje de la Saga Los Kuchiuyas & Ariplanteater. Fase de Conflicto Repensado (Pereza Estratégica). Protege al Cerebro Humano del desgaste estéril: «No confundas agitación nerviosa con sabiduría práctica.» En un mundo hiperactivo por deuda, descansar sin culpa es subversión pura. En Ariplanteater: Custodia los relojes sin segundero del monasterio.",
+  "image": "https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-066.webp",
+  "image_mimetype": "image/webp",
+  "external_url": "https://kuchiuyas.com/#nft-KUCHIUYA-NFT-066",
+  "properties": {
+    "standard": "ARC-3",
+    "blockchain": "Algorand",
+    "collection": "Los Kuchiuyas · Saga Ariplanteater",
+    "nft_id": "KUCHIUYA-NFT-066",
+    "nft_number": 66,
+    "race_group": "Jabanchos",
+    "race_clan": "Raza Jabanchos · Monasterio de Jabanchonia",
+    "sin_archetype": "Pereza Estratégica & Economía de Energía",
+    "sin_tag": "Pereza",
+    "anagram_source": "SIESTA LARGA",
+    "exact_anagram": "TRAGA LA SEIS",
+    "anagram_verified_math": true,
+    "albur_mexicano": "«Si el problema viene corriendo, échate una siesta primero y verás cómo pasa de largo.»",
+    "psychology": "Fase de Conflicto Repensado (Pereza Estratégica). Protege al Cerebro Humano del desgaste estéril: «No confundas agitación nerviosa con sabiduría práctica.»",
+    "philosophy": "En un mundo hiperactivo por deuda, descansar sin culpa es subversión pura. En Ariplanteater: Custodia los relojes sin segundero del monasterio.",
+    "rarity_tier": "Serie II · Producción 2026"
+  }
+}

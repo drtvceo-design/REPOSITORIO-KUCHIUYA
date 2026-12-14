@@ -1,0 +1,352 @@
+[
+  {
+    "id": "ALB-01",
+    "category": "Clásicos de Mesa",
+    "frase": "«Te molesto con el chile, es que me agarra muy lejos.»",
+    "contraalbur": "«Estírese con confianza, total, para eso estamos.»",
+    "clave": "Cortesía de sobremesa convertida en invitación geométrica de doble sentido."
+  },
+  {
+    "id": "ALB-02",
+    "category": "Clásicos de Mesa",
+    "frase": "«No empujen, que atrás hay espacio suficiente.»",
+    "contraalbur": "«Donde quepo yo, cabes tú… pero bien acomodado.»",
+    "clave": "Manejo espacial clásico del transporte y las filas en CDMX."
+  },
+  {
+    "id": "ALB-03",
+    "category": "Clásicos de Mesa",
+    "frase": "«¿Lo prefiere grande o chico para llevar?»",
+    "contraalbur": "«Grande el apetito; tus dudas las prefiero cortas.»",
+    "clave": "Pregunta de fonda o taquería volteada hacia la agudeza del interlocutor."
+  },
+  {
+    "id": "ALB-04",
+    "category": "Clásicos de Mesa",
+    "frase": "«Hoy prefiero comer parado para hacer digestión.»",
+    "contraalbur": "«Cuidado con cansarse tan pronto; mejor tome asiento y disfrute.»",
+    "clave": "Juego sobre posturas cotidianas y resistencia."
+  },
+  {
+    "id": "ALB-05",
+    "category": "Clásicos de Mesa",
+    "frase": "«Pásame el bolillo largo antes de que se enfríe.»",
+    "contraalbur": "«Agárralo de en medio, que de las puntas quema.»",
+    "clave": "Albur panadero tradicional sin usar ni una sola grosería."
+  },
+  {
+    "id": "ALB-06",
+    "category": "Calambur Fonético",
+    "frase": "«¿Con queso, va o sin queso?»",
+    "contraalbur": "«Con pura salsa picante, para que te acuerdes del guiso.»",
+    "clave": "Calambur clásico: al decir rápido «¿con queso, ba…?» cambia el corte silábico."
+  },
+  {
+    "id": "ALB-07",
+    "category": "Calambur Fonético",
+    "frase": "«Pintaron toda la barda con Tela Comex.»",
+    "contraalbur": "«Pues qué buena brocha traes para cubrir tanto tramo.»",
+    "clave": "Unión fonética de marca comercial en doble sentido fino."
+  },
+  {
+    "id": "ALB-08",
+    "category": "Calambur Fonético",
+    "frase": "«Por ahí dicen que el taller huele a obo.»",
+    "contraalbur": "«El que pregunta por el obo ya cayó en la trampa del tablero.»",
+    "clave": "Trampa clásica de pregunta-respuesta que premia al que conoce el truco."
+  },
+  {
+    "id": "ALB-09",
+    "category": "Calambur Fonético",
+    "frase": "«Si vas al mercado, pide medio kilo de plátano macho.»",
+    "contraalbur": "«Mejor llévate el racimo entero para que no te quedes con antojo.»",
+    "clave": "Desplazamiento semántico entre frutería y picardía."
+  },
+  {
+    "id": "ALB-10",
+    "category": "Calambur Fonético",
+    "frase": "«Este contrato parece de los que te meten el gol de vestidor.»",
+    "contraalbur": "«Por eso hay que cerrar la defensa antes de que pite el árbitro.»",
+    "clave": "Metáfora futbolera aplicada a la defensa contra letras chiquitas."
+  },
+  {
+    "id": "ALB-11",
+    "category": "Nombres Estilo Tepito",
+    "frase": "«¿Ya saludaste al doctor Aquiles Bailo en la plaza?»",
+    "contraalbur": "«Sí, vino acompañado de su primo Armando Esteban Quito.»",
+    "clave": "Escuela de Tepito: nombres compuestos que cambian al pronunciarse de corrido."
+  },
+  {
+    "id": "ALB-12",
+    "category": "Nombres Estilo Tepito",
+    "frase": "«Me recomendó el caso la licenciada Rosa Melcacho.»",
+    "contraalbur": "«Qué casualidad, es socia del ingeniero Elba Lazo.»",
+    "clave": "Doble lectura fonética inmediata en la presentación de personajes."
+  },
+  {
+    "id": "ALB-13",
+    "category": "Nombres Estilo Tepito",
+    "frase": "«Dicen que en la esquina despacha Susana Oria.»",
+    "contraalbur": "«Y en la otra acera atiende Benito Camelo.»",
+    "clave": "Clásico juego onomástico popular de mercados capitalinos."
+  },
+  {
+    "id": "ALB-14",
+    "category": "Nombres Estilo Tepito",
+    "frase": "«Hoy inaugura su galería el maestro Alan Brincado.»",
+    "contraalbur": "«Seguro llega temprano el cronista Aquiles Castro Vergara.»",
+    "clave": "Homenaje directo a la tradición picaresca del Dr. Aquiles."
+  },
+  {
+    "id": "ALB-15",
+    "category": "Refranes Picarescos",
+    "frase": "«No sacudan tanto el chile, que se riega la semilla.»",
+    "contraalbur": "«Y el que siembra en surco ajeno, luego cosecha problemas.»",
+    "clave": "Advertencia lúdica de mesura disfrazada de consejo agrícola."
+  },
+  {
+    "id": "ALB-16",
+    "category": "Refranes Picarescos",
+    "frase": "«No importa lo grueso del libro, sino lo travieso del autor.»",
+    "contraalbur": "«Sobre todo cuando sabe meter punto y coma donde más aprieta.»",
+    "clave": "El ingenio mental vence siempre a la fuerza bruta (Regla de Lourdes Ruiz)."
+  },
+  {
+    "id": "ALB-17",
+    "category": "Refranes Picarescos",
+    "frase": "«Atrás se pide turno, pero por delante se despacha.»",
+    "contraalbur": "«Y el que se duerme en la fila, pierde hasta el vuelto.»",
+    "clave": "Regla de mostrador con doble lectura elegante."
+  },
+  {
+    "id": "ALB-18",
+    "category": "Refranes Picarescos",
+    "frase": "«Si no aguantas el picor, ¿para qué pides doble salsa?»",
+    "contraalbur": "«Porque el buen paladar no le teme al fuego ni a la réplica.»",
+    "clave": "Desafío amistoso de resistencia en el ajedrez verbal."
+  },
+  {
+    "id": "ALB-19",
+    "category": "Refranes Picarescos",
+    "frase": "«El que ríe al último es porque tardó cinco segundos en entender el albur.»",
+    "contraalbur": "«Y por la regla de los cinco segundos, ya perdió el punto.»",
+    "clave": "Alusión directa a la regla de oro de rapidez mental en el duelo."
+  },
+  {
+    "id": "ALB-20",
+    "category": "Albur de Ariplanteater",
+    "frase": "«El banquero cree que te tiene en el corral, hasta que el Jabancho le enseña los colmillos.»",
+    "contraalbur": "«Porque el que presta con trampa, termina rindiendo cuentas en el espejo.»",
+    "clave": "Sátira libertaria anti-abusos inspirada en Ariplanteater."
+  },
+  {
+    "id": "ALB-21",
+    "category": "Albur de Ariplanteater",
+    "frase": "«Aquí no usamos Chanchofiat: el que quiera valor real, que toque el bloque.»",
+    "contraalbur": "«Cada token lleva su hash SHA-256 y no se dobla ni con viento en contra.»",
+    "clave": "Picardía criptográfica de Satoshi Porkamoto frente a la inflación."
+  },
+  {
+    "id": "ALB-22",
+    "category": "Albur de Ariplanteater",
+    "frase": "«Te receto mi tratado en pura prosa: entre más me miras el hocico, más largo te queda el apunte.»",
+    "contraalbur": "«Anota bien la receta, que el Dr. Aquiles no repite consulta.»",
+    "clave": "Estilo barroco de la Escuela de Albur Profético."
+  },
+  {
+    "id": "ALB-23",
+    "category": "Albur de Ariplanteater",
+    "frase": "«Tujskarij de colmillo negro: en cuanto hueles mentira, se te nota hasta en la sombra.»",
+    "contraalbur": "«Por eso las Tres Edades nunca perdonan al que finge inocencia.»",
+    "clave": "Cosmología moral de las razas de Ariplanteater."
+  },
+  {
+    "id": "ALB-24",
+    "category": "Albur de Ariplanteater",
+    "frase": "«Somos cerdos, sí, pero no del corral: nos gusta el lodo fino y el verso bien puesto.»",
+    "contraalbur": "«Y el que nos quiera encerrar, se queda con la puerta en la mano.»",
+    "clave": "Lema vivo del himno libertario de Los Kuchiuyas."
+  },
+  {
+    "id": "ALB-25",
+    "category": "Cantina y Mariachi",
+    "frase": "«Tócate otra pieza con la trompeta larga, maestro, que la noche apenas calienta.»",
+    "contraalbur": "«Si aguantas el soplido hasta el coro, te dedico el bis completo.»",
+    "clave": "Serenata de Garibaldi convertida en duelo amistoso de resistencia."
+  },
+  {
+    "id": "ALB-26",
+    "category": "Cantina y Mariachi",
+    "frase": "«Sírveme el caballito derecho y sin rebajar, que no vengo a jugar a las visitas.»",
+    "contraalbur": "«Tómeselo de golpe, no vaya a ser que se le atore a medio trago.»",
+    "clave": "Ritual de barra cantinera mexicana sin groserías."
+  },
+  {
+    "id": "ALB-27",
+    "category": "Cantina y Mariachi",
+    "frase": "«En esta mesa las fichas de dominó se ponen boca abajo y con golpe firme.»",
+    "contraalbur": "«Cuidado con cerrar el juego tan pronto, que todavía traigo mula doble.»",
+    "clave": "Picardía clásica de partida de dominó y botana."
+  },
+  {
+    "id": "ALB-28",
+    "category": "Cantina y Mariachi",
+    "frase": "«¿Gustas que te afine el requinto antes de empezar la serenata?»",
+    "contraalbur": "«Afínalo bien de arriba a abajo, para que no chille cuando aprietes el traste.»",
+    "clave": "Doble sentido musical sobre cuerdas, trastes y afinación."
+  },
+  {
+    "id": "ALB-29",
+    "category": "Cantina y Mariachi",
+    "frase": "«Pide otra orden de tacos bien surtidos, con todo y verdura encima.»",
+    "contraalbur": "«Pero sin doblar tanto la tortilla, que luego se escurre el caldo.»",
+    "clave": "Gastronomía callejera convertida en geometría picaresca."
+  },
+  {
+    "id": "ALB-30",
+    "category": "Clásicos de Mesa",
+    "frase": "«¿Me haces favor de pasar el salero que está hasta el fondo?»",
+    "contraalbur": "«Con mucho gusto; nomás ten cuidado porque está tapado de la punta.»",
+    "clave": "Clásico de sobremesa familiar que exige respuesta instantánea."
+  },
+  {
+    "id": "ALB-31",
+    "category": "Clásicos de Mesa",
+    "frase": "«Esta silla está tan dura que parece banca de piedra.»",
+    "contraalbur": "«Acomódate en la orilla, no te vayas a sentar donde aprieta el resorte.»",
+    "clave": "Juego sobre mobiliario e incomodidad corporal."
+  },
+  {
+    "id": "ALB-32",
+    "category": "Clásicos de Mesa",
+    "frase": "«Agarra el pepino del plato, está fresco y bien derechito.»",
+    "contraalbur": "«Mejor rebánalo en rodajas, que entero no me cabe en la ensaladera.»",
+    "clave": "Réplica de cocina para neutralizar la trampa con elegancia."
+  },
+  {
+    "id": "ALB-33",
+    "category": "Calambur Fonético",
+    "frase": "«Llegamos justo a tiempo a la estación de Paso de Cortés.»",
+    "contraalbur": "«Más vale que pases de largo, porque el aire de la montaña corta parejo.»",
+    "clave": "Alusión geográfica mexicana con giro de cortesía traviesa."
+  },
+  {
+    "id": "ALB-34",
+    "category": "Calambur Fonético",
+    "frase": "«¿Traes cambio de a cien o prefieres que te dé puro suelto?»",
+    "contraalbur": "«Dame el billete entero y doblado, que las monedas pesan mucho.»",
+    "clave": "Juego monetario cotidiano entre billetera y doble lectura."
+  },
+  {
+    "id": "ALB-35",
+    "category": "Calambur Fonético",
+    "frase": "«Ese pantalón te queda tan justo que no deja respirar la costura.»",
+    "contraalbur": "«Es corte moderno: mientras más estira, mejor se amolda.»",
+    "clave": "Sastrería urbana y respuesta rápida de espejo."
+  },
+  {
+    "id": "ALB-36",
+    "category": "Calambur Fonético",
+    "frase": "«Dicen que en la feria venden unos elotes enormes con harta crema.»",
+    "contraalbur": "«Pídelo en vaso con cuchara, no vaya a ser que se te caiga del palo.»",
+    "clave": "Tradición de plaza pública y antídoto elegante."
+  },
+  {
+    "id": "ALB-37",
+    "category": "Nombres Estilo Tepito",
+    "frase": "«¿Vino a la junta el ingeniero Debora Melo?»",
+    "contraalbur": "«No, mandó en su lugar al maestro Tomás Turbado.»",
+    "clave": "Par onomástico clásico de sobremesa rápida."
+  },
+  {
+    "id": "ALB-38",
+    "category": "Nombres Estilo Tepito",
+    "frase": "«Preguntan en recepción por el señor Jorge Nitales.»",
+    "contraalbur": "«Diles que salió a tomar café con doña Elma Canon.»",
+    "clave": "Juego fonético de ventanilla que solo entienden los atentos."
+  },
+  {
+    "id": "ALB-39",
+    "category": "Nombres Estilo Tepito",
+    "frase": "«Me firmó el recibo la contadora Zoila Cerda del Valle.»",
+    "contraalbur": "«Con razón te selló el cuaderno con tanta fuerza.»",
+    "clave": "Guiño directo a la estirpe porcina en clave tepiteña."
+  },
+  {
+    "id": "ALB-40",
+    "category": "Nombres Estilo Tepito",
+    "frase": "«El árbitro del torneo se llama Zacarias Flores del Campo.»",
+    "contraalbur": "«A ver si saca tarjeta antes de que le madruguen la jugada.»",
+    "clave": "Nombre compuesto tradicional de barrios populares."
+  },
+  {
+    "id": "ALB-41",
+    "category": "Refranes Picarescos",
+    "frase": "«Camarón que se duerme… amanece acomodado en el cóctel.»",
+    "contraalbur": "«Y el que madruga en el mercado, escoge primero el tamaño del aguacate.»",
+    "clave": "Refrán reescrito con picardía de marisquería."
+  },
+  {
+    "id": "ALB-42",
+    "category": "Refranes Picarescos",
+    "frase": "«Al buen entendedor, pocas palabras; al lento, doble ración de albur.»",
+    "contraalbur": "«Por eso en Tepito hasta el silencio habla cuando pestañeas.»",
+    "clave": "Síntesis de la filosofía oral del barrio bravo."
+  },
+  {
+    "id": "ALB-43",
+    "category": "Refranes Picarescos",
+    "frase": "«No por mucho madrugar te toca la pieza más grande del pan.»",
+    "contraalbur": "«Pero sí alcanzas la concha calientita antes de que la manoseen.»",
+    "clave": "Panadería de madrugada con doble sentido amable."
+  },
+  {
+    "id": "ALB-44",
+    "category": "Refranes Picarescos",
+    "frase": "«Quien a buen árbol se arrima, buena sombra le acomoda.»",
+    "contraalbur": "«Nomás fíjate que no tenga hormigas antes de recargarte.»",
+    "clave": "Prudencia popular convertida en réplica preventiva."
+  },
+  {
+    "id": "ALB-45",
+    "category": "Albur de Ariplanteater",
+    "frase": "«La letra chiquita del banco entra suavecita, pero a los seis meses ya te aprieta el cuello.»",
+    "contraalbur": "«Por eso hay que leer el contrato con lupa y colmillo de Tujskarij.»",
+    "clave": "Crítica financiera en lenguaje picaresco de impacto."
+  },
+  {
+    "id": "ALB-46",
+    "category": "Albur de Ariplanteater",
+    "frase": "«Al ministro de corbata le encanta pedir copias, para ver si te cansas antes de la ventanilla.»",
+    "contraalbur": "«Lo que no sabe es que el Jabancho trae respaldo digital hasta debajo del brazo.»",
+    "clave": "Sátira contra la burocracia del Parlamento del Charco."
+  },
+  {
+    "id": "ALB-47",
+    "category": "Albur de Ariplanteater",
+    "frase": "«Fray Siesta no corre por nadie: si el apuro trae trampa, prefiere dejarlo pasar de largo.»",
+    "contraalbur": "«En la Pirámide del Placer, descansar con lucidez vence al estrés ajeno.»",
+    "clave": "Pereza estratégica frente a las urgencias fabricadas."
+  },
+  {
+    "id": "ALB-48",
+    "category": "Albur de Ariplanteater",
+    "frase": "«Cada anagrama es un espejo travieso: revuelves las letras del ego y te sale la verdad pelona.»",
+    "contraalbur": "«Y el que no aguante su propio anagrama, que cambie de apodo antes de registrarlo.»",
+    "clave": "Poética combinatoria de los 72 NFTs de Ariplanteater."
+  },
+  {
+    "id": "ALB-49",
+    "category": "Albur de Ariplanteater",
+    "frase": "«En el Chiquero Transparente todo queda grabado: si metes mano en la caja, brilla el bloque.»",
+    "contraalbur": "«Por eso los Dujminios le tienen más miedo al hash SHA-256 que al agua fría.»",
+    "clave": "Evangelio blockchain traducido a sátira criolla."
+  },
+  {
+    "id": "ALB-50",
+    "category": "Albur de Ariplanteater",
+    "frase": "«No importa si vienes de Inocencia o de Conflicto: al final, el hocico siempre te delata.»",
+    "contraalbur": "«Mejor reírse primero en el espejo de Los Kuchiuyas antes de que te toque la Encarnación.»",
+    "clave": "Aforismo de cierre del ciclo evolutivo de Ariplanteater."
+  }
+]

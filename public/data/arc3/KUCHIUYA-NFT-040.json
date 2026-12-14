@@ -1,0 +1,25 @@
+{
+  "name": "Sura la Colmilluda · «Lucila Domar Sulla» (KUCHIUYA-NFT-040)",
+  "description": "«Con verso dulce y colmillo curvo te conjura la verruga y te deja el contrato inteligente bien amarrado» — Personaje de la Saga Los Kuchiuyas & Ariplanteater. Arquetipo del Ánima indómita y creadora: custodia los rituales de iniciación y convierte la herida cultural en canto de resistencia. La poesía de doble filo y el código inmutable son gemelos: ambos dicen en cuatro líneas lo que los tiranos no logran prohibir en mil leyes.",
+  "image": "https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-040.webp",
+  "image_mimetype": "image/webp",
+  "external_url": "https://kuchiuyas.com/#nft-KUCHIUYA-NFT-040",
+  "properties": {
+    "standard": "ARC-3",
+    "blockchain": "Algorand",
+    "collection": "Los Kuchiuyas · Saga Ariplanteater",
+    "nft_id": "KUCHIUYA-NFT-040",
+    "nft_number": 40,
+    "race_group": "Jabanchos",
+    "race_clan": "Mística & Poeta Guerrera · Selvas de Jabanchonia",
+    "sin_archetype": "Hechicería Poética contra la Pereza y la Sumisión",
+    "sin_tag": "Pereza",
+    "anagram_source": "SURA LA COLMILLUDA",
+    "exact_anagram": "LUCILA DOMAR SULLA",
+    "anagram_verified_math": true,
+    "albur_mexicano": "«Con verso dulce y colmillo curvo te conjura la verruga y te deja el contrato inteligente bien amarrado»",
+    "psychology": "Arquetipo del Ánima indómita y creadora: custodia los rituales de iniciación y convierte la herida cultural en canto de resistencia.",
+    "philosophy": "La poesía de doble filo y el código inmutable son gemelos: ambos dicen en cuatro líneas lo que los tiranos no logran prohibir en mil leyes.",
+    "rarity_tier": "Crónica Ariplanteater"
+  }
+}

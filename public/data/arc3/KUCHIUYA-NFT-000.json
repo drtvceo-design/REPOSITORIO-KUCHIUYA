@@ -1,0 +1,26 @@
+{
+  "name": "Fray Lorenzo de Porsuinus (KUCHIUYA-NFT-000)",
+  "description": "«El que te confiesa de rodillas y te bendice el cordón en la capilla» — Personaje de la Saga Los Kuchiuyas & Ariplanteater. Fase de Encarnación Moral (Gula Mística redimida en Templanza). En la Pirámide del Placer conjuga el Cerebro Político-Social con el Proyecto de Inmortalidad (Becker): «Detrás de cada hábito humilde late el olfato que ningún incienso logra esconder.» El rostro nunca miente: cuando el espíritu calla sus apetitos, el hocico los escribe a plena luz del sol. En Ariplanteater: Custodia en las colinas de Porkuchonia el Códice Secreto de las Diez Estirpes y da refugio a los disidentes que huyen del Chanchofiat.",
+  "image": "https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-000.webp",
+  "image_mimetype": "image/webp",
+  "external_url": "https://kuchiuyas.com/#nft-KUCHIUYA-NFT-000",
+  "animation_url": "https://kuchiuyas.com/media/videos/00_Fray_Lorenzo_Toscana_FullHD_1080p.mp4",
+  "properties": {
+    "standard": "ARC-3",
+    "blockchain": "Algorand",
+    "collection": "Los Kuchiuyas · Saga Ariplanteater",
+    "nft_id": "KUCHIUYA-NFT-000",
+    "nft_number": 0,
+    "race_group": "Por-Suinus",
+    "race_clan": "Por-Suinus Redimido · Porkuchonia",
+    "sin_archetype": "Gula Mística redimida en Templanza",
+    "sin_tag": "Gula",
+    "anagram_source": "FRAY LORENZO",
+    "exact_anagram": "ZORRO FAY LEN",
+    "anagram_verified_math": true,
+    "albur_mexicano": "«El que te confiesa de rodillas y te bendice el cordón en la capilla»",
+    "psychology": "Fase de Encarnación Moral (Gula Mística redimida en Templanza). En la Pirámide del Placer conjuga el Cerebro Político-Social con el Proyecto de Inmortalidad (Becker): «Detrás de cada hábito humilde late el olfato que ningún incienso logra esconder.»",
+    "philosophy": "El rostro nunca miente: cuando el espíritu calla sus apetitos, el hocico los escribe a plena luz del sol. En Ariplanteater: Custodia en las colinas de Porkuchonia el Códice Secreto de las Diez Estirpes y da refugio a los disidentes que huyen del Chanchofiat.",
+    "rarity_tier": "Estirpe FullHD 1080p"
+  }
+}

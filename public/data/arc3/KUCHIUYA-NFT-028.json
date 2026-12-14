@@ -1,0 +1,25 @@
+{
+  "name": "Estirpe Carmesí «Los Pukakuchis · Kuchi Pukas» (KUCHIUYA-NFT-028)",
+  "description": "«Colorados y encendidos desde la trufa hasta el rabo: cuando entran en calor no hay aduana que los enfríe» — Personaje de la Saga Los Kuchiuyas & Ariplanteater. Disciplina de enjambre combinada con orgullo cromático ancestral; debaten entre la uniformidad industrial y el despertar individual del artesano guerrero. El trabajo silencioso y masivo mueve los engranajes materiales del mundo, pero solo florece cuando conquista libertad espiritual.",
+  "image": "https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-028.webp",
+  "image_mimetype": "image/webp",
+  "external_url": "https://kuchiuyas.com/#nft-KUCHIUYA-NFT-028",
+  "properties": {
+    "standard": "ARC-3",
+    "blockchain": "Algorand",
+    "collection": "Los Kuchiuyas · Saga Ariplanteater",
+    "nft_id": "KUCHIUYA-NFT-028",
+    "nft_number": 28,
+    "race_group": "Pukakuchis",
+    "race_clan": "Linaje Pukakuchis · Pukakuchilandia (Quinolandor) & Pukachancholia",
+    "sin_archetype": "Gula Manufacturera & Fiebre Colectiva",
+    "sin_tag": "Gula",
+    "anagram_source": "PUKAKUCHIS",
+    "exact_anagram": "KUCHI PUKAS",
+    "anagram_verified_math": true,
+    "albur_mexicano": "«Colorados y encendidos desde la trufa hasta el rabo: cuando entran en calor no hay aduana que los enfríe»",
+    "psychology": "Disciplina de enjambre combinada con orgullo cromático ancestral; debaten entre la uniformidad industrial y el despertar individual del artesano guerrero.",
+    "philosophy": "El trabajo silencioso y masivo mueve los engranajes materiales del mundo, pero solo florece cuando conquista libertad espiritual.",
+    "rarity_tier": "Génesis Mítico"
+  }
+}

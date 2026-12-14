@@ -1,0 +1,25 @@
+{
+  "name": "Chef Puka del Caldo Bravo (KUCHIUYA-NFT-068)",
+  "description": "«Pruébale sin miedo al chile, que lo picoso se quita con otro buen bocado.» — Personaje de la Saga Los Kuchiuyas & Ariplanteater. Fase de Encarnación Festiva (Gula Creativa). Celebra la vitalidad del Cerebro Reptil transformada en hospitalidad: «Quien comparte el pan picante hace familia en cinco minutos.» La cocina popular es el parlamento verdadero de los pueblos libres. En Ariplanteater: Alimenta a los caminantes de las estepas.",
+  "image": "https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-068.webp",
+  "image_mimetype": "image/webp",
+  "external_url": "https://kuchiuyas.com/#nft-KUCHIUYA-NFT-068",
+  "properties": {
+    "standard": "ARC-3",
+    "blockchain": "Algorand",
+    "collection": "Los Kuchiuyas · Saga Ariplanteater",
+    "nft_id": "KUCHIUYA-NFT-068",
+    "nft_number": 68,
+    "race_group": "Pukakuchis",
+    "race_clan": "Linaje Pukakuchis · Mercados de Quinolandor",
+    "sin_archetype": "Gula Creativa & Abundancia Popular",
+    "sin_tag": "Gula",
+    "anagram_source": "CALDO BRAVO",
+    "exact_anagram": "COBRA LAVDO",
+    "anagram_verified_math": true,
+    "albur_mexicano": "«Pruébale sin miedo al chile, que lo picoso se quita con otro buen bocado.»",
+    "psychology": "Fase de Encarnación Festiva (Gula Creativa). Celebra la vitalidad del Cerebro Reptil transformada en hospitalidad: «Quien comparte el pan picante hace familia en cinco minutos.»",
+    "philosophy": "La cocina popular es el parlamento verdadero de los pueblos libres. En Ariplanteater: Alimenta a los caminantes de las estepas.",
+    "rarity_tier": "Serie II · Producción 2026"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Sacerdote Místico «Osmaro Melayev · El Amo Mayor Ves» (KUCHIUYA-NFT-030)",
+  "description": "«Te bendice con humo sagrado y poncho humilde, pero debajo del altar te amarra todo el sindicato al diezmo: ¡el amo mayor ves!» — Personaje de la Saga Los Kuchiuyas & Ariplanteater. Instrumentaliza el misticismo telúrico y el dolor histórico de la masa Kuchiuya para coronarse como nueva élite intocable en la cúspide del Cerebro Político. Desenlace profético de 'El Teniente': cuando una revolución cambia de amo sin descentralizar el poder, el sacerdote populista hereda el látigo del viejo terrateniente.",
+  "image": "https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-030.webp",
+  "image_mimetype": "image/webp",
+  "external_url": "https://kuchiuyas.com/#nft-KUCHIUYA-NFT-030",
+  "properties": {
+    "standard": "ARC-3",
+    "blockchain": "Algorand",
+    "collection": "Los Kuchiuyas · Saga Ariplanteater",
+    "nft_id": "KUCHIUYA-NFT-030",
+    "nft_number": 30,
+    "race_group": "Kuchiuyas",
+    "race_clan": "Caudillo Teocrático-Sindical · Alturas de Sudachonia & El Teniente",
+    "sin_archetype": "Soberbia Mesiánica & Avaricia de Poder Perpetuo",
+    "sin_tag": "Soberbia",
+    "anagram_source": "OSMARO MELAYEV",
+    "exact_anagram": "EL AMO MAYOR VES",
+    "anagram_verified_math": true,
+    "albur_mexicano": "«Te bendice con humo sagrado y poncho humilde, pero debajo del altar te amarra todo el sindicato al diezmo: ¡el amo mayor ves!»",
+    "psychology": "Instrumentaliza el misticismo telúrico y el dolor histórico de la masa Kuchiuya para coronarse como nueva élite intocable en la cúspide del Cerebro Político.",
+    "philosophy": "Desenlace profético de 'El Teniente': cuando una revolución cambia de amo sin descentralizar el poder, el sacerdote populista hereda el látigo del viejo terrateniente.",
+    "rarity_tier": "Crónica Ariplanteater"
+  }
+}

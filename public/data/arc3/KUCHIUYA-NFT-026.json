@@ -1,0 +1,25 @@
+{
+  "name": "Dinastía de Sombra «Los Dijous» (KUCHIUYA-NFT-026)",
+  "description": "«Tan chiquitos y sonrientes en el salón, pero cuando firmas su pagaré te dejan el bolsillo mirando al techo» — Personaje de la Saga Los Kuchiuyas & Ariplanteater. Inmunes a la vanidad del cargo público visible: prefieren poseer al rey endeudado antes que llevar la corona expuesta. Metáfora satírica del crédito supranacional que financia a ambos bandos de cada guerra para hipotecar la reconstrucción.",
+  "image": "https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-026.webp",
+  "image_mimetype": "image/webp",
+  "external_url": "https://kuchiuyas.com/#nft-KUCHIUYA-NFT-026",
+  "properties": {
+    "standard": "ARC-3",
+    "blockchain": "Algorand",
+    "collection": "Los Kuchiuyas · Saga Ariplanteater",
+    "nft_id": "KUCHIUYA-NFT-026",
+    "nft_number": 26,
+    "race_group": "Dijous / Dujminios",
+    "race_clan": "Casta Financiera Dijous · Bóvedas de Vortexium & Porkuchonia",
+    "sin_archetype": "Avaricia Silenciosa & Captura de Soberanías (Moneda Verdeflor)",
+    "sin_tag": "Soberbia",
+    "anagram_source": "JUDIOS",
+    "exact_anagram": "DIJOUS",
+    "anagram_verified_math": true,
+    "albur_mexicano": "«Tan chiquitos y sonrientes en el salón, pero cuando firmas su pagaré te dejan el bolsillo mirando al techo»",
+    "psychology": "Inmunes a la vanidad del cargo público visible: prefieren poseer al rey endeudado antes que llevar la corona expuesta.",
+    "philosophy": "Metáfora satírica del crédito supranacional que financia a ambos bandos de cada guerra para hipotecar la reconstrucción.",
+    "rarity_tier": "Génesis Mítico"
+  }
+}

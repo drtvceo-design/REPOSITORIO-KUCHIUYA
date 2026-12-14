@@ -1,0 +1,87 @@
+{
+  "piramide_placer": [
+    {
+      "level": "Piso 1 · Base Biológica",
+      "name": "Cerebro Reptil",
+      "focus": "Instinto, hambre, territorio, impulso sexual y defensa inmediata.",
+      "summary": "Es la raíz honesta del cuerpo: cuando se reprime con hipocresía se vuelve violencia o avaricia; cuando se reconoce con humor y límite se vuelve fuerza vital."
+    },
+    {
+      "level": "Piso 2 · Inteligencia Media",
+      "name": "Cerebro Humano",
+      "focus": "Lenguaje, metáfora, cálculo, arte, albur fino y contrato voluntario.",
+      "summary": "El taller del ingenio: aquí el instinto bruto se refina en anagrama matemático, música Suno AI, análisis de datos y esgrima verbal sin grosería."
+    },
+    {
+      "level": "Piso 3 · Cúspide Simbólica",
+      "name": "Cerebro Político-Social",
+      "focus": "Estatus, máscaras de poder, proyecto de inmortalidad (Ernest Becker) y libertad.",
+      "summary": "El teatro donde nace la soberbia institucional o la obra trascendente: cada ser decide si fabrica jaulas de Chanchofiat o deja una huella libre e incorruptible."
+    }
+  ],
+  "pecados": [
+    {
+      "sin_tag": "Soberbia",
+      "title": "Soberbia · El Ego en Tribuna",
+      "virtue": "Humildad Lúcida & Autocrítica Satírica",
+      "brain_floor": "Cerebro Político-Social",
+      "metamorphosis": "En Ariplanteater infla la frente y vuelve tieso el cuello hasta que una sola risa popular o un anagrama exacto pincha la pompa de solemnidad.",
+      "philosophy": "«La soberbia necesita que todos guarden silencio reverente; por eso el albur fino y la caricatura son sus enemigos naturales.»",
+      "albur_moral": "«El que presume estatura en zancos ajenos, en cuanto se suelta la correa queda a nivel del charco.»"
+    },
+    {
+      "sin_tag": "Avaricia",
+      "title": "Avaricia · La Trampa del Chanchofiat",
+      "virtue": "Generosidad Libre & Transparencia Criptográfica",
+      "brain_floor": "Cerebro Humano / Político-Social",
+      "metamorphosis": "Encoge el hocico hacia adentro como alcancía cerrada; convierte cada amistad en deuda y cada contrato en laberinto de letra chiquita.",
+      "philosophy": "«Quien acumula papel sin valor real termina esclavo de sus propios ceros; la riqueza auténtica es conocimiento, comunidad y código abierto.»",
+      "albur_moral": "«Tanto cuidar la bolsa apretada y al final el interés compuesto te termina comiendo hasta el vuelto.»"
+    },
+    {
+      "sin_tag": "Lujuria",
+      "title": "Lujuria · El Deseo Sin Máscara",
+      "virtue": "Eros Ilustrado & Galantería Picaresca",
+      "brain_floor": "Cerebro Reptil + Cerebro Humano",
+      "metamorphosis": "Cuando se esconde tras moralina fingida brota deforme; cuando se asume con arte, ritmo y consentimiento mutuo se vuelve fiesta barroca.",
+      "philosophy": "«El deseo negado produce fariseos; el deseo educado por la palabra elegante produce poesía, música y alegría compartida.»",
+      "albur_moral": "«En el salón del albur fino se dice todo sin ofender a nadie: el que se sonroja primero es porque entendió de más.»"
+    },
+    {
+      "sin_tag": "Ira",
+      "title": "Ira · El Colmillo Encendido",
+      "virtue": "Templanza Guerrera & Disciplina de Una Pulgada",
+      "brain_floor": "Cerebro Reptil",
+      "metamorphosis": "Eriza las cerdas del lomo y afila los colmillos de los Jabanchos; sin rumbo quema la propia casa, pero disciplinada defiende al débil del abuso.",
+      "philosophy": "«Como enseña Kuchi-Lee: vacía tu furia ciega y conviértela en precisión serena; la justicia sin calma se vuelve otro tirano.»",
+      "albur_moral": "«No golpees la mesa a lo bruto: afina primero la puntería, que un solo golpe exacto vale por cien gritos.»"
+    },
+    {
+      "sin_tag": "Gula",
+      "title": "Gula · El Banquete del Mundo",
+      "virtue": "Templanza Gozosa & Hospitalidad",
+      "brain_floor": "Cerebro Reptil",
+      "metamorphosis": "En la casta parasitaria devora recursos ajenos sin saciarse; en la cofradía del fogón celebra la abundancia compartida sin culpa.",
+      "philosophy": "«Frente a la escasez artificial que venden los burócratas, el banquete honesto recuerda que la tierra y la creatividad producen para todos.»",
+      "albur_moral": "«Quien come solo y escondido se empacha de miedo; el buen caldo picoso sabe mejor repartido en la plaza.»"
+    },
+    {
+      "sin_tag": "Envidia",
+      "title": "Envidia · La Sombra del Espejo",
+      "virtue": "Admiración Creadora & Soberanía Propia",
+      "brain_floor": "Cerebro Político-Social",
+      "metamorphosis": "Tuercen los ojos mirando el plato vecino y borran el hocico propio como los Dujminios que prefieren copiar antes que crear.",
+      "philosophy": "«La envidia es el tributo silencioso que la mediocridad rinde al talento; libera tu mirada y forja tu propia estampa irrepetible.»",
+      "albur_moral": "«Tanto voltear a medirle el tamaño al vecino y se te olvidó sembrar en tu propia parcela.»"
+    },
+    {
+      "sin_tag": "Pereza",
+      "title": "Pereza · De la Modorra al Ocio Creador",
+      "virtue": "Skholé Filosófica & Calma Estratégica",
+      "brain_floor": "Cerebro Reptil / Humano",
+      "metamorphosis": "En el burócrata paraliza las ventanillas por desidia; en el sabio de la hamaca y Fray Siesta se vuelve pausa lúcida contra el pánico artificial.",
+      "philosophy": "«Descansar para pensar —el ocio clásico— no es vagancia: es negarse a correr como hámster en la rueda de deudas ajenas.»",
+      "albur_moral": "«No te apures por el relajo ajeno: siéntate en tu hamaca y verás pasar corriendo al que te quería madrugar.»"
+    }
+  ]
+}

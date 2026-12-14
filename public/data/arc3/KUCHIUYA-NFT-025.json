@@ -1,0 +1,25 @@
+{
+  "name": "Casta Financiera «Por-Suinus · Usurpo Sin» (KUCHIUYA-NFT-025)",
+  "description": "«De traje fino y sello húmedo: te dicen 'usurpo sin' despeinarme mientras te cobran interés hasta por respirar» — Personaje de la Saga Los Kuchiuyas & Ariplanteater. Hipertrofia del Cerebro Racional-Calculador al servicio del Cerebro Político: crean deuda emocional para controlar a terceros, hasta que sus rebeldes rompen el molde. Cuando el conocimiento técnico sirve al monopolio produce Chanchofiat; cuando despierta a la ética produce criptografía libre.",
+  "image": "https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-025.webp",
+  "image_mimetype": "image/webp",
+  "external_url": "https://kuchiuyas.com/#nft-KUCHIUYA-NFT-025",
+  "properties": {
+    "standard": "ARC-3",
+    "blockchain": "Algorand",
+    "collection": "Los Kuchiuyas · Saga Ariplanteater",
+    "nft_id": "KUCHIUYA-NFT-025",
+    "nft_number": 25,
+    "race_group": "Por-Suinus",
+    "race_clan": "Raza Originaria Por-Suinus · Porkuchonia & Kuchitania",
+    "sin_archetype": "Avaricia Tecnocrática & Soberbia Regulatoria (Redimida en Porsuinus Libertarios)",
+    "sin_tag": "Soberbia",
+    "anagram_source": "PORSUINUS",
+    "exact_anagram": "USURPO SIN",
+    "anagram_verified_math": true,
+    "albur_mexicano": "«De traje fino y sello húmedo: te dicen 'usurpo sin' despeinarme mientras te cobran interés hasta por respirar»",
+    "psychology": "Hipertrofia del Cerebro Racional-Calculador al servicio del Cerebro Político: crean deuda emocional para controlar a terceros, hasta que sus rebeldes rompen el molde.",
+    "philosophy": "Cuando el conocimiento técnico sirve al monopolio produce Chanchofiat; cuando despierta a la ética produce criptografía libre.",
+    "rarity_tier": "Génesis Mítico"
+  }
+}

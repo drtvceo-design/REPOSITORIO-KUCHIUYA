@@ -1,0 +1,26 @@
+{
+  "name": "El Libertador «Víboras Molin» (KUCHIUYA-NFT-011)",
+  "description": "«El jinete incansable que cruza el páramo helado y desenvaina el acero donde más calienta» — Personaje de la Saga Los Kuchiuyas & Ariplanteater. Fase de Encarnación Moral (Soberbia Libertaria & Fiebre de Gloria Continental). En la Pirámide del Placer conjuga el Cerebro Político-Social con el Proyecto de Inmortalidad (Becker): «Prefiero el peligro turbulento de la libertad al reposo silencioso de la servidumbre.» Ningún continente nace libre mientras hipoteque su destino a los prestamistas de ultramar. En Ariplanteater: Cabalga por la cordillera vertebral de Sudachonia hasta Sucre convocando al Congreso Anfictiónico de Kuchiuyas libres contra el tributo colonial.",
+  "image": "https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-011.webp",
+  "image_mimetype": "image/webp",
+  "external_url": "https://kuchiuyas.com/#nft-KUCHIUYA-NFT-011",
+  "animation_url": "https://kuchiuyas.com/media/videos/11_Simon_Bolivar_Libertador_FullHD_1080p.mp4",
+  "properties": {
+    "standard": "ARC-3",
+    "blockchain": "Algorand",
+    "collection": "Los Kuchiuyas · Saga Ariplanteater",
+    "nft_id": "KUCHIUYA-NFT-011",
+    "nft_number": 11,
+    "race_group": "Kuchiuyas",
+    "race_clan": "Libertador Andino · Sudachonia & Sucre",
+    "sin_archetype": "Soberbia Libertaria & Fiebre de Gloria Continental",
+    "sin_tag": "Soberbia",
+    "anagram_source": "SIMON BOLIVAR",
+    "exact_anagram": "VIBORAS MOLIN",
+    "anagram_verified_math": true,
+    "albur_mexicano": "«El jinete incansable que cruza el páramo helado y desenvaina el acero donde más calienta»",
+    "psychology": "Fase de Encarnación Moral (Soberbia Libertaria & Fiebre de Gloria Continental). En la Pirámide del Placer conjuga el Cerebro Político-Social con el Proyecto de Inmortalidad (Becker): «Prefiero el peligro turbulento de la libertad al reposo silencioso de la servidumbre.»",
+    "philosophy": "Ningún continente nace libre mientras hipoteque su destino a los prestamistas de ultramar. En Ariplanteater: Cabalga por la cordillera vertebral de Sudachonia hasta Sucre convocando al Congreso Anfictiónico de Kuchiuyas libres contra el tributo colonial.",
+    "rarity_tier": "Estirpe FullHD 1080p"
+  }
+}

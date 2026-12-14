@@ -1,0 +1,25 @@
+{
+  "name": "Guardianes Ancestrales «Tujskarij · Tusk Jarij» (KUCHIUYA-NFT-024)",
+  "description": "«Los de treinta centímetros de colmillo negro azabache que apenas mientes te vibran hasta la médula» — Personaje de la Saga Los Kuchiuyas & Ariplanteater. Memoria genética ancestral e intuición somática incorruptible: sus colmillos operan como chips orgánicos telepáticos incapaces de tolerar el autoengaño. La verdad material no se negocia en parlamentos: vibra en la sangre y en el honor de la palabra empeñada.",
+  "image": "https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-024.webp",
+  "image_mimetype": "image/webp",
+  "external_url": "https://kuchiuyas.com/#nft-KUCHIUYA-NFT-024",
+  "properties": {
+    "standard": "ARC-3",
+    "blockchain": "Algorand",
+    "collection": "Los Kuchiuyas · Saga Ariplanteater",
+    "nft_id": "KUCHIUYA-NFT-024",
+    "nft_number": 24,
+    "race_group": "Tujskarij",
+    "race_clan": "Raza Originaria Tujskarij · Tujskarijandia & Jabanchonia",
+    "sin_archetype": "Ira Sagrada contra la Mentira Política (Virtud: Fortaleza)",
+    "sin_tag": "Ira",
+    "anagram_source": "TUJSKARIJ",
+    "exact_anagram": "TUSK JARIJ",
+    "anagram_verified_math": true,
+    "albur_mexicano": "«Los de treinta centímetros de colmillo negro azabache que apenas mientes te vibran hasta la médula»",
+    "psychology": "Memoria genética ancestral e intuición somática incorruptible: sus colmillos operan como chips orgánicos telepáticos incapaces de tolerar el autoengaño.",
+    "philosophy": "La verdad material no se negocia en parlamentos: vibra en la sangre y en el honor de la palabra empeñada.",
+    "rarity_tier": "Génesis Mítico"
+  }
+}
