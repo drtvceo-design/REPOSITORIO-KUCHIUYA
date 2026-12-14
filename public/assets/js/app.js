@@ -10,6 +10,8 @@
     multichain: [],
     chainLive: {},
     chainFilter: 'ALL',
+    i18n: {},
+    lang: 'es',
     sinIdx: 0,
     historiaIdx: 0,
     alburCat: 'ALL',
@@ -108,6 +110,52 @@
     return data;
   }
 
+  function t(key, fallback = '') {
+    const dict = state.i18n?.[state.lang] || state.i18n?.es || {};
+    if (Object.prototype.hasOwnProperty.call(dict, key)) return dict[key];
+    const esDict = state.i18n?.es || {};
+    if (Object.prototype.hasOwnProperty.call(esDict, key)) return esDict[key];
+    return fallback;
+  }
+
+  function applyLanguage(lang, rerenderDynamic = true) {
+    const supported = ['es', 'en', 'fr', 'pt', 'zh', 'qu'];
+    const nextLang = supported.includes(lang) ? lang : 'es';
+    state.lang = nextLang;
+    document.documentElement.lang = nextLang;
+    try {
+      localStorage.setItem('kuchiuyas_lang', nextLang);
+    } catch {}
+    const sel = $('#langSelect');
+    if (sel && sel.value !== nextLang) sel.value = nextLang;
+
+    const title = t('page_title');
+    if (title) document.title = title;
+
+    $$('[data-i18n]').forEach((el) => {
+      const val = t(el.dataset.i18n);
+      if (val) el.textContent = val;
+    });
+    $$('[data-i18n-html]').forEach((el) => {
+      const val = t(el.dataset.i18nHtml);
+      if (val) el.innerHTML = val;
+    });
+    $$('[data-i18n-placeholder]').forEach((el) => {
+      const val = t(el.dataset.i18nPlaceholder);
+      if (val) el.setAttribute('placeholder', val);
+    });
+
+    if ($('#jbPlayPause')) {
+      $('#jbPlayPause').textContent = state.isPlaying ? t('jb_pause', '⏸ Pausar') : t('jb_play', '▶ Reproducir');
+    }
+
+    if (rerenderDynamic) {
+      if (state.nfts.length) renderGallery();
+      if (state.filosofia) renderFilosofiaCodex();
+      if (state.multichain.length) renderMultiChainGrid();
+    }
+  }
+
   // ===== INITIALIZATION =====
   async function init() {
     bindNavigation();
@@ -125,13 +173,21 @@
     bindMultiChainDashboard();
 
     try {
-      const [nfts, tracks, albures, historia, filosofia, multichain] = await Promise.all([
+      const urlLang = new URLSearchParams(window.location.search).get('lang');
+      let savedLang = 'es';
+      try {
+        savedLang = localStorage.getItem('kuchiuyas_lang') || 'es';
+      } catch {}
+      const initLang = urlLang || savedLang || 'es';
+
+      const [nfts, tracks, albures, historia, filosofia, multichain, i18n] = await Promise.all([
         fetchJson('/data/nfts.json'),
         fetchJson('/data/tracks.json'),
         fetchJson('/data/albures.json').catch(() => []),
         fetchJson('/data/historia.json').catch(() => []),
         fetchJson('/data/filosofia.json').catch(() => null),
         fetchJson('/data/multichain.json').catch(() => []),
+        fetchJson('/data/i18n.json').catch(() => ({})),
       ]);
       state.nfts = nfts;
       state.tracks = tracks;
@@ -139,6 +195,8 @@
       state.historia = Array.isArray(historia) ? historia : [];
       state.filosofia = filosofia;
       state.multichain = Array.isArray(multichain) ? multichain : [];
+      state.i18n = i18n && typeof i18n === 'object' ? i18n : {};
+      applyLanguage(initLang, false);
 
       const idx22 = state.nfts.findIndex((n) => n.nft_id === 'KUCHIUYA-NFT-022');
       state.heroIndex = idx22 >= 0 ? idx22 : 0;
@@ -218,6 +276,10 @@
     $('#btnNavPlaySuno')?.addEventListener('click', () => {
       playTrack(state.audioIndex, true);
       document.getElementById('ocio')?.scrollIntoView({ behavior: 'smooth' });
+    });
+
+    $('#langSelect')?.addEventListener('change', (e) => {
+      applyLanguage(e.target.value);
     });
 
     window.addEventListener('hashchange', checkUrlHash);
@@ -355,7 +417,9 @@
     const grid = $('#nftGrid');
     if (!grid) return;
     const items = getFilteredNfts();
-    $('#galleryCountLabel').textContent = `Mostrando ${items.length} de ${state.nfts.length} NFTs`;
+    $('#galleryCountLabel').textContent = t('gal_showing_tpl', 'Mostrando {n} de {total} NFTs')
+      .replace('{n}', String(items.length))
+      .replace('{total}', String(state.nfts.length));
 
     if (!items.length) {
       grid.innerHTML = `<div class="card-glass" style="grid-column:1/-1;text-align:center">No hay Kuchiuyas con esos filtros. Prueba otra raza o limpia la búsqueda.</div>`;
@@ -379,7 +443,7 @@
         <div class="nft-body">
           <div class="nft-meta-top">
             <span class="badge-race">${escHtml(n.race_group)}</span>
-            <span class="badge-sin">${escHtml(n.sin_tag)}</span>
+            <span class="badge-sin">${escHtml(t('sin_' + n.sin_tag, n.sin_tag))}</span>
           </div>
           <h3 class="nft-title" data-open="${escHtml(n.nft_id)}">${escHtml(n.kuchiuya_name)}</h3>
           <div class="nft-anagram-mini" title="${escHtml(n.anagram_source)} ⇄ ${escHtml(n.exact_anagram)}">
@@ -391,7 +455,7 @@
               👏 <span>${getLikes(n.nft_id)}</span>
             </button>
             <button type="button" class="btn btn-sm btn-outline" data-open="${escHtml(n.nft_id)}">
-              Ficha ARC-3
+              ${escHtml(t('card_btn_arc3', 'Ficha ARC-3'))}
             </button>
           </div>
         </div>
@@ -472,8 +536,8 @@
       const url = `${window.location.origin}/#nft-${state.modalNft.nft_id}`;
       try {
         await navigator.clipboard.writeText(url);
-        $('#modalShareBtn').textContent = '✓ Enlace copiado';
-        setTimeout(() => { $('#modalShareBtn').textContent = '🔗 Copiar Enlace'; }, 1800);
+        $('#modalShareBtn').textContent = '✓ OK';
+        setTimeout(() => { $('#modalShareBtn').textContent = t('modal_share', '🔗 Copiar Enlace'); }, 1800);
       } catch {
         window.location.hash = `nft-${state.modalNft.nft_id}`;
       }
@@ -483,8 +547,8 @@
       const txt = $('#modalArc3Json').textContent;
       if (!txt) return;
       await navigator.clipboard.writeText(txt);
-      $('#btnCopyArc3').textContent = '✓ Copiado';
-      setTimeout(() => { $('#btnCopyArc3').textContent = '📋 Copiar JSON'; }, 1800);
+      $('#btnCopyArc3').textContent = '✓ OK';
+      setTimeout(() => { $('#btnCopyArc3').textContent = t('modal_copy_json', '📋 Copiar JSON'); }, 1800);
     });
   }
 
@@ -1204,37 +1268,37 @@
   function renderMultiChainGrid() {
     const grid = $('#multichainGrid');
     if (!grid) return;
-    const list = state.multichain.filter((t) => state.chainFilter === 'ALL' || t.chain === state.chainFilter);
+    const list = state.multichain.filter((item) => state.chainFilter === 'ALL' || item.chain === state.chainFilter);
     grid.innerHTML = list
-      .map((t) => {
-        const live = state.chainLive[t.id];
-        const supplyText = live?.supply_formatted || t.verified_supply;
+      .map((item) => {
+        const live = state.chainLive[item.id];
+        const supplyText = live?.supply_formatted || item.verified_supply;
         const livePill = live?.live
           ? '<span class="mono-badge" style="font-size:0.66rem;">✓ On-Chain Live</span>'
-          : `<span class="badge-nft">${escHtml(t.chain_badge)}</span>`;
+          : `<span class="badge-nft">${escHtml(item.chain_badge)}</span>`;
         return `
       <article class="chain-card">
         <div class="chain-card-head">
-          <span class="chain-symbol">${escHtml(t.symbol)} · ${escHtml(t.standard)}</span>
+          <span class="chain-symbol">${escHtml(item.symbol)} · ${escHtml(item.standard)}</span>
           ${livePill}
         </div>
-        <h3>${escHtml(t.name)}</h3>
+        <h3>${escHtml(item.name)}</h3>
         <div class="chain-address-box">
-          <code title="${escHtml(t.address)}">${escHtml(t.address)}</code>
-          <button type="button" class="btn btn-sm btn-outline" style="padding:0.22rem 0.55rem;font-size:0.72rem;" data-copy-addr="${escHtml(t.address)}">📋 Copiar</button>
+          <code title="${escHtml(item.address)}">${escHtml(item.address)}</code>
+          <button type="button" class="btn btn-sm btn-outline" style="padding:0.22rem 0.55rem;font-size:0.72rem;" data-copy-addr="${escHtml(item.address)}">${escHtml(t('mc_copy', '📋 Copiar'))}</button>
         </div>
         <div class="chain-supply-row">
-          <span>Supply Verificado (${escHtml(t.decimals)} dec):</span>
+          <span>Supply (${escHtml(item.decimals)} dec):</span>
           <strong>${escHtml(supplyText)}</strong>
         </div>
-        <p class="chain-card-desc">${escHtml(t.description)}</p>
+        <p class="chain-card-desc">${escHtml(item.description)}</p>
         <div class="chain-card-actions">
-          <a href="${escHtml(t.explorer_url)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">🔍 Explorador</a>
-          <a href="${escHtml(t.dex_url)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-gold">💱 ${escHtml(t.dex_label)}</a>
-          ${t.metamask_compatible ? '<button type="button" class="btn btn-sm btn-jade" data-add-metamask="1">🦊 Agregar a MetaMask</button>' : ''}
-          ${t.flow_connect ? '<button type="button" class="btn btn-sm btn-jade" data-connect-flow="1">🌊 Conectar Flow EVM (747)</button><button type="button" class="btn btn-sm btn-outline" data-sim-flow="1">📜 Simular Flow</button>' : ''}
+          <a href="${escHtml(item.explorer_url)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">${escHtml(t('mc_explorer', '🔍 Explorador'))}</a>
+          <a href="${escHtml(item.dex_url)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-gold">💱 ${escHtml(item.dex_label)}</a>
+          ${item.metamask_compatible ? `<button type="button" class="btn btn-sm btn-jade" data-add-metamask="1">${escHtml(t('mc_add_mm', '🦊 Agregar a MetaMask'))}</button>` : ''}
+          ${item.flow_connect ? `<button type="button" class="btn btn-sm btn-jade" data-connect-flow="1">${escHtml(t('mc_connect_flow', '🌊 Conectar Flow EVM (747)'))}</button><button type="button" class="btn btn-sm btn-outline" data-sim-flow="1">${escHtml(t('mc_sim_flow', '📜 Simular Flow'))}</button>` : ''}
         </div>
-        ${t.flow_connect ? '<div id="flowWalletStatus" style="font-family:var(--font-mono);font-size:0.74rem;color:var(--muted);"></div>' : ''}
+        ${item.flow_connect ? '<div id="flowWalletStatus" style="font-family:var(--font-mono);font-size:0.74rem;color:var(--muted);"></div>' : ''}
       </article>`;
       })
       .join('');
@@ -1248,8 +1312,8 @@
     });
     $('#btnCopySimArc3')?.addEventListener('click', async () => {
       await navigator.clipboard.writeText($('#simJsonPreview').textContent);
-      $('#btnCopySimArc3').textContent = '✓ Copiado';
-      setTimeout(() => { $('#btnCopySimArc3').textContent = '📋 Copiar JSON'; }, 1800);
+      $('#btnCopySimArc3').textContent = '✓ OK';
+      setTimeout(() => { $('#btnCopySimArc3').textContent = t('sim_copy_btn', '📋 Copiar JSON'); }, 1800);
     });
   }
 
@@ -1404,7 +1468,7 @@
 
     audio.addEventListener('play', () => {
       state.isPlaying = true;
-      $('#jbPlayPause').textContent = '⏸ Pausar';
+      $('#jbPlayPause').textContent = t('jb_pause', '⏸ Pausar');
       $('#miniToggle').textContent = '⏸';
       $('#miniPlayer').classList.remove('hidden');
       initVisualizer();
@@ -1412,7 +1476,7 @@
 
     audio.addEventListener('pause', () => {
       state.isPlaying = false;
-      $('#jbPlayPause').textContent = '▶ Reproducir';
+      $('#jbPlayPause').textContent = t('jb_play', '▶ Reproducir');
       $('#miniToggle').textContent = '▶';
     });
 
@@ -2360,13 +2424,13 @@
         .map(
           (p, i) => `
         <button type="button" class="sin-tab-btn ${i === idx ? 'active' : ''}" data-sin-idx="${i}">
-          ${escHtml(p.sin_tag)}
+          ${escHtml(t('sin_' + p.sin_tag, p.sin_tag))}
         </button>`
         )
         .join('');
     }
 
-    $('#codexSinBadge').textContent = cur.sin_tag;
+    $('#codexSinBadge').textContent = t('sin_' + cur.sin_tag, cur.sin_tag);
     $('#codexFloorBadge').textContent = cur.brain_floor;
     $('#codexTitle').textContent = cur.title;
     $('#codexVirtue').textContent = cur.virtue;
