@@ -1,0 +1,81 @@
+{
+  "folders": [
+    {
+      "name": "00_KUCHIUYAS_COM_WEB_PRODUCCION",
+      "path": "/Users/kuchimac/Desktop/kuchiuyas.com"
+    },
+    {
+      "name": "01_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER",
+      "path": "/Users/kuchimac/.gemini/antigravity/scratch/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER"
+    },
+    {
+      "name": "02_ESTUDIO_MULTIMEDIA_KUCHIUYAS_Y_KARAPANZA",
+      "path": "/Users/kuchimac/.gemini/antigravity/scratch/00_ECOSISTEMA_GLOBAL_PROYECTOS_Y_BOVEDA/06_KUCHIUYAS_JABANCHO_ARTE_Y_KARAPANZA_ECOMMERCE"
+    },
+    {
+      "name": "03_PLUGIN_BOVEDA_SAGA_KUCHIUYA_MULTICUENTA",
+      "path": "/Users/kuchimac/.gemini/config/plugins/boveda-saga-kuchiuya-multicuenta"
+    },
+    {
+      "name": "04_PLUGIN_ECOSISTEMA_DIGITAL_PANACEA",
+      "path": "/Users/kuchimac/.gemini/config/plugins/ecosistema-digital-panacea"
+    }
+  ],
+  "settings": {
+    "window.title": "[KUCHIUYAS.COM + KUCHI TV] Ecosistema Creativo Multicuenta, Multiagente & Multi-Modelo (Aislado de Litigios)",
+    "python.defaultInterpreterPath": "/Users/kuchimac/.gemini/antigravity/scratch/.venv_cientifico_forense/bin/python",
+    "files.exclude": {
+      "**/.DS_Store": true,
+      "**/__pycache__": true,
+      "**/Icon\r": true
+    },
+    "search.followSymlinks": false,
+    "kuchiuyas.ecosistema": {
+      "actualizado": "2026-12-15",
+      "cortafuegosJudicial": "ESTRICTO_CERO_MEZCLA_CON_00_DESPACHO_UNICO_TODOS_LOS_CASOS_Y_LITIGIOS",
+      "canalesOficiales": {
+        "web": "https://kuchiuyas.com/",
+        "facebook_kuchitv": "https://www.facebook.com/kuchiuya/",
+        "cronicas": "https://porno.kuchiuyas.com/",
+        "youtube_kuchiuya": "https://www.youtube.com/@KUCHIUYA",
+        "youtube_panacea": "https://www.youtube.com/@ECONOMIAPANACEA",
+        "telegram_bot": "https://t.me/Kuchiuya_bot",
+        "telegram_aquiles": "https://t.me/DRAQUILES_bot",
+        "drive_hub_id": "1jbN22hzWIM7zuXxFjq5vgKyLkAlGLUNc"
+      },
+      "cuentasActivasCreativas": {
+        "gmail_6_cuentas": [
+          "drtvceo@gmail.com",
+          "drtapiavargas@gmail.com",
+          "drignaciodelatv@gmail.com",
+          "drdelatapia@gmail.com",
+          "repositorios.panacea@gmail.com",
+          "delatapiaemir@gmail.com"
+        ],
+        "planFamiliar": "Google One Familiar (gemini-omni-1.2-flash / Suno AI / Canva)"
+      },
+      "agentes": [
+        "recolector-productor-multicuenta-kuchiuya",
+        "cronista-kuchiuyas",
+        "productor-audiovisual-kuchiuyas",
+        "agente-instagram-facebook",
+        "agente-tiktok-youtube",
+        "agente-linkedin-x",
+        "agente-telegram-discord",
+        "webmaster-hostinger",
+        "arquitecto-universolife",
+        "coordinador-nocturno-ava"
+      ],
+      "gobernanzaMultiModelo": {
+        "antigravity": "AGENTS.md",
+        "gemini": "GEMINI.md",
+        "claude": "CLAUDE.md"
+      },
+      "modelosCompatibles": [
+        "Antigravity",
+        "Gemini CLI / Gemini Models",
+        "Claude / Claude Code"
+      ]
+    }
+  }
+}

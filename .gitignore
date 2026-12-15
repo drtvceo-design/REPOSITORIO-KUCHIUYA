@@ -1,6 +1,9 @@
 06_FUENTE_ECOSISTEMA_KUCHIUYAS
 .DS_Store
 **/.DS_Store
+Icon?
+**/Icon?
+Icon*
 public/data/kuchiuyas.sqlite*
 public/data/chain_cache.json
 __pycache__/

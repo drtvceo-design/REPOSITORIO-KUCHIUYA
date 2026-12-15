@@ -12,6 +12,7 @@ REMOTE_PUBLIC="/home/u485132360/domains/kuchiuyas.com/public_html/"
 echo "==> Syncing ${LOCAL_PUBLIC} -> ${REMOTE_HOST}:${REMOTE_PUBLIC}"
 rsync -avz --delete \
   --exclude='.DS_Store' \
+  --exclude='Icon*' \
   --exclude='data/kuchiuyas.sqlite*' \
   --exclude='data/chain_cache.json' \
   --exclude='media/videos/*FullHD_1080p.mp4' \

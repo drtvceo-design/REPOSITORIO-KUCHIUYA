@@ -1,0 +1,38 @@
+[
+  {
+    "id": "himno-somos-cerdos-coreografia",
+    "title": "Videoclip Oficial · «Somos Cerdos, Sí, Pero No del Corral»",
+    "subtitle": "Coreografía 7 Kuchiuyas · Exteriores Día y Noche",
+    "duration": "1:37",
+    "badge": "ESTRENO",
+    "video_url": "/media/videos/himno-somos-cerdos-coreografia-oficial.mp4",
+    "poster_url": "/media/videos/himno-somos-cerdos-poster.jpg"
+  },
+  {
+    "id": "satoshi-porkamoto-explica-ia",
+    "title": "Satoshi Porkamoto Explica la Inteligencia Artificial",
+    "subtitle": "KUCHIUYA-NFT-038 · Voz en Español (Flow Studio)",
+    "duration": "0:10",
+    "badge": "IA & CRYPTO",
+    "video_url": "/media/videos/satoshi-porkamoto-explica-ia.mp4",
+    "poster_url": "/media/videos/satoshi-porkamoto-ia-poster.jpg"
+  },
+  {
+    "id": "kuchiuya-bailando-flow",
+    "title": "Kuchiuya Bailando · Latin-Funk Flow Studio",
+    "subtitle": "KUCHIUYA-NFT-022 · Música Lyria 4",
+    "duration": "0:10",
+    "badge": "BAILE FLOW",
+    "video_url": "/media/videos/kuchiuya-bailando-flow.mp4",
+    "poster_url": "/media/videos/kuchiuya-bailando-poster.jpg"
+  },
+  {
+    "id": "trailer-oficial-los-kuchiuyas",
+    "title": "Tráiler Oficial · Universo Los Kuchiuyas",
+    "subtitle": "Saga Ariplanteater · 16:9",
+    "duration": "0:57",
+    "badge": "TRÁILER",
+    "video_url": "/media/videos/trailer-oficial-los-kuchiuyas.mp4",
+    "poster_url": "/media/nfts/KUCHIUYA-NFT-022.webp"
+  }
+]

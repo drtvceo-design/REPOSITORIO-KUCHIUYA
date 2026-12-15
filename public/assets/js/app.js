@@ -4,6 +4,7 @@
   const state = {
     nfts: [],
     tracks: [],
+    videos: [],
     albures: [],
     historia: [],
     filosofia: null,
@@ -180,22 +181,25 @@
       } catch {}
       const initLang = urlLang || savedLang || 'es';
 
-      const [nfts, tracks, albures, historia, filosofia, multichain, i18n] = await Promise.all([
-        fetchJson('/data/nfts.json'),
+      const [nfts, tracks, videos, albures, historia, filosofia, multichain, i18n] = await Promise.all([
+        fetchJson('/data/nfts.json?v=20261215v2'),
         fetchJson('/data/tracks.json'),
+        fetchJson('/data/videos.json?v=20261215v2').catch(() => []),
         fetchJson('/data/albures.json?v=20261214h').catch(() => []),
-        fetchJson('/data/historia.json').catch(() => []),
+        fetchJson('/data/historia.json?v=20261215v2').catch(() => []),
         fetchJson('/data/filosofia.json').catch(() => null),
         fetchJson('/data/multichain.json').catch(() => []),
-        fetchJson('/data/i18n.json?v=20261214h').catch(() => ({})),
+        fetchJson('/data/i18n.json?v=20261215v2').catch(() => ({})),
       ]);
       state.nfts = nfts;
       state.tracks = tracks;
+      state.videos = Array.isArray(videos) ? videos : [];
       state.albures = Array.isArray(albures) ? albures : [];
       state.historia = Array.isArray(historia) ? historia : [];
       state.filosofia = filosofia;
       state.multichain = Array.isArray(multichain) ? multichain : [];
       state.i18n = i18n && typeof i18n === 'object' ? i18n : {};
+      if ($('#statNfts')) $('#statNfts').textContent = String(state.nfts.length);
       applyLanguage(initLang, false);
 
       const idx22 = state.nfts.findIndex((n) => n.nft_id === 'KUCHIUYA-NFT-022');
@@ -1499,6 +1503,9 @@
       vid.poster = '/media/nfts/KUCHIUYA-NFT-022.webp';
       vid.play().catch(() => {});
       $$('.cinema-thumb-btn').forEach((b) => b.classList.remove('active'));
+      $$('.cinema-feat-btn').forEach((b) =>
+        b.classList.toggle('active', b.dataset.featId === 'trailer-oficial-los-kuchiuyas')
+      );
     });
 
     drawVisualizerLoop();
@@ -1616,7 +1623,43 @@
     frame();
   }
 
+  function renderFeaturedVideos() {
+    const feat = $('#cinemaFeatured');
+    if (!feat) return;
+    feat.innerHTML = state.videos
+      .map(
+        (v, idx) => `
+      <button type="button" class="cinema-feat-btn ${idx === 0 ? 'active' : ''}" data-feat-id="${escHtml(v.id)}">
+        <div class="cinema-feat-thumb">
+          <img src="${escHtml(v.poster_url)}" alt="${escHtml(v.title)}" loading="lazy" />
+          <span class="cinema-feat-dur">${escHtml(v.duration)}</span>
+        </div>
+        <div class="cinema-feat-info">
+          <span class="cinema-feat-badge">${escHtml(v.badge)}</span>
+          <strong>${escHtml(v.title)}</strong>
+          <small>${escHtml(v.subtitle)}</small>
+        </div>
+      </button>`
+      )
+      .join('');
+
+    feat.onclick = (e) => {
+      const btn = e.target.closest('button[data-feat-id]');
+      if (!btn) return;
+      const item = state.videos.find((v) => v.id === btn.dataset.featId);
+      if (!item) return;
+      $$('.cinema-feat-btn').forEach((b) => b.classList.toggle('active', b === btn));
+      $$('.cinema-thumb-btn').forEach((b) => b.classList.remove('active'));
+      const vid = $('#cinemaVideo');
+      $('#cinemaTitle').textContent = `${item.title} (16:9)`;
+      vid.src = item.video_url;
+      vid.poster = item.poster_url;
+      vid.play().catch(() => {});
+    };
+  }
+
   function renderCinemaThumbs() {
+    renderFeaturedVideos();
     const box = $('#cinemaThumbs');
     if (!box) return;
     const withVid = state.nfts.filter((n) => Boolean(n.video_url));
@@ -1635,6 +1678,7 @@
       if (!btn) return;
       const nft = state.nfts.find((n) => n.nft_id === btn.dataset.vidId);
       if (!nft || !nft.video_url) return;
+      $$('.cinema-feat-btn').forEach((b) => b.classList.remove('active'));
       $$('.cinema-thumb-btn').forEach((b) => b.classList.toggle('active', b === btn));
       const vid = $('#cinemaVideo');
       $('#cinemaTitle').textContent = `${nft.kuchiuya_name} (${nft.nft_id}) · 1080p`;
