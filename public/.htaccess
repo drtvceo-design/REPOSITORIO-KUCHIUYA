@@ -1,5 +1,13 @@
 DirectoryIndex index.html index.php
 
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{HTTP_HOST} ^www\.kuchiuyas\.com$ [NC]
+    RewriteRule ^(.*)$ https://kuchiuyas.com/$1 [R=301,L]
+
+    RewriteRule ^nft/(KUCHIUYA-NFT-[0-9]{3})/?$ /nft.php?id=$1 [L,QSA,NC]
+</IfModule>
+
 <IfModule mod_headers.c>
     Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
     Header always set X-Content-Type-Options "nosniff"
@@ -29,9 +37,15 @@ DirectoryIndex index.html index.php
     ExpiresByType application/javascript "access plus 7 days"
 </IfModule>
 
-<FilesMatch "\.php$">
+<FilesMatch "^(?!nft\.php$).+\.php$">
     <IfModule mod_headers.c>
         Header set Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
+    </IfModule>
+</FilesMatch>
+
+<FilesMatch "^nft\.php$">
+    <IfModule mod_headers.c>
+        Header set Cache-Control "public, max-age=3600, must-revalidate"
     </IfModule>
 </FilesMatch>
 

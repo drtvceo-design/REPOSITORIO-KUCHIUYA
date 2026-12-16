@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261216v3" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261216v4" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -113,6 +113,7 @@
         <a href="#filosofia" data-i18n="nav_pecados">7 Pecados</a>
         <a href="#galeria" data-i18n="nav_galeria">Galería (54)</a>
         <a href="#impacto" data-i18n="nav_impacto">Impacto</a>
+        <a href="#descubre-tu-kuchiuya">🐷 Descubre</a>
         <a href="#camara-avatar" data-i18n="nav_camara">📸 Kuchiuyízate</a>
         <a href="#laboratorio" data-i18n="nav_albur">Albur (90)</a>
         <a href="#tokenizacion" data-i18n="nav_multichain">Multi-Chain</a>
@@ -158,6 +159,7 @@
           </p>
           <div class="hero-ctas">
             <a href="#galeria" class="btn btn-gold" data-i18n="hero_cta_gallery">Explorar los 54 NFTs</a>
+            <a href="#descubre-tu-kuchiuya" class="btn btn-outline">🐷 Descubre tu Kuchiuya</a>
             <a href="#camara-avatar" class="btn btn-jade" data-i18n="hero_cta_camera">📸 Conviértete en Kuchiuya</a>
             <a href="#laboratorio" class="btn btn-crimson" data-i18n="hero_cta_forge">Forjar Kuchiuya &amp; Albur</a>
           </div>
@@ -596,6 +598,80 @@
               <small>apple-war.com · Resistencia financiera</small>
             </a>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Descubre tu Kuchiuya (Viral Name & Anagram Generator) -->
+    <section id="descubre-tu-kuchiuya" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">CARICATURA AMIGABLE · SIN OFENSA · ANAGRAMA EXACTO</span>
+            <h2>Descubre tu Kuchiuya</h2>
+          </div>
+          <p class="section-desc">
+            «Naces minipig, cerdito adorable, y el tiempo delata lo Kuchiuya que eres y lo que dejas mostrar.» Escribe tu nombre para descubrir tu estirpe, un anagrama matemático exacto de tus propias letras, un albur ingenioso no explícito y tu tarjeta lista para compartir.
+          </p>
+        </div>
+
+        <div class="descubre-grid">
+          <form class="card-glass descubre-form" id="descubreForm">
+            <h3>Revela Tu Esencia en Ariplanteater</h3>
+            <label class="field">
+              <span>Tu Nombre o Apodo</span>
+              <input type="text" id="discName" maxlength="48" placeholder="Ej. Sofía Morales o Maestro Jabancho" value="Cronista de Sucre" required />
+            </label>
+            <label class="field">
+              <span>Rasgo o Pecado Predominante</span>
+              <select id="discVibe">
+                <option value="auto">Automático según las letras de tu nombre</option>
+                <option value="Soberbia">Soberbia Ilustrada</option>
+                <option value="Lujuria">Lujuria Picaresca</option>
+                <option value="Gula">Gula Filosófica</option>
+                <option value="Ira">Ira Libertaria</option>
+                <option value="Avaricia">Avaricia Crítica</option>
+                <option value="Envidia">Envidia Satírica</option>
+                <option value="Pereza">Pereza Contemplativa</option>
+              </select>
+            </label>
+            <div class="descubre-form-actions">
+              <button type="submit" class="btn btn-gold" id="btnDescubreReveal">🐷 Revelar mi Kuchiuya</button>
+              <button type="button" class="btn btn-outline" id="btnDescubreRandom">🎲 Sorpréndeme</button>
+            </div>
+            <p class="camera-privacy-note">
+              ✨ Procesamiento 100% instantáneo en tu navegador · Cero insultos, pura sátira inteligente y caricatura respetuosa.
+            </p>
+          </form>
+
+          <article class="card-glass descubre-result-card" id="discResultCard">
+            <div class="descubre-portrait">
+              <img id="discImg" src="/media/nfts/KUCHIUYA-NFT-022.webp" alt="Tu Kuchiuya revelado" width="360" height="360" />
+              <div class="descubre-badges-row">
+                <span class="badge-nft" id="discNftBadge">KUCHIUYA-NFT-022</span>
+                <span class="badge-race" id="discRace">Kuchiuyas</span>
+                <span class="badge-sin" id="discSin">Soberbia</span>
+              </div>
+              <a class="btn btn-sm btn-outline" id="discSeoLink" href="/nft/KUCHIUYA-NFT-022" target="_blank" rel="noopener noreferrer">🔗 Abrir Ficha SEO Completa</a>
+            </div>
+
+            <div class="descubre-copy">
+              <h3 id="discTitle">Cronista de Sucre · Espejo de Ariplanteater</h3>
+              <div class="descubre-anagram-pill" id="discAnagram">ANAGRAMA EXACTO: CRONISTA DE SUCRE ⇄ ...</div>
+              <blockquote class="modal-albur" id="discAlbur">«El tiempo no te disfraza: solo pule los colmillos de tu ingenio.»</blockquote>
+              <p class="descubre-philosophy" id="discPhilosophy">
+                Naces minipig, cerdito adorable, y el tiempo delata lo Kuchiuya que eres y lo que dejas mostrar: tu esencia queda grabada en anagrama y albur fino sin ofensa.
+              </p>
+              <div class="descubre-actions-grid">
+                <button type="button" class="btn btn-sm btn-jade" id="btnDiscDownloadPng">🖼 Descargar Tarjeta PNG</button>
+                <a class="btn btn-sm btn-outline" id="btnDiscWhatsApp" href="https://wa.me/" target="_blank" rel="noopener noreferrer">💬 Compartir WhatsApp</a>
+                <a class="btn btn-sm btn-outline" id="btnDiscFacebook" href="https://www.facebook.com/kuchiuya/" target="_blank" rel="noopener noreferrer">📘 Compartir Facebook</a>
+                <button type="button" class="btn btn-sm btn-outline" id="btnDiscCopyLink">🔗 Copiar Enlace Viral</button>
+                <button type="button" class="btn btn-sm btn-gold" id="btnDiscToForge">⚒️ Llevar a Forja NFT</button>
+              </div>
+              <p class="form-feedback" id="discShareStatus"></p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -1223,6 +1299,7 @@
           <a href="https://civitai.kuchiuyas.com/" target="_blank" rel="noopener noreferrer">civitai.kuchiuyas.com</a>
           <a href="https://karapanza.in/" target="_blank" rel="noopener noreferrer">karapanza.in</a>
           <a href="/whitepaper.html" target="_blank" rel="noopener noreferrer">White Paper v2.0</a>
+          <a href="/api/supply.php" target="_blank" rel="noopener noreferrer">Supply API (CoinGecko/CMC)</a>
           <a href="/.well-known/ecosystem-accreditation.json" target="_blank" rel="noopener noreferrer">Acreditación JSON</a>
           <a href="/.well-known/security.txt" target="_blank" rel="noopener noreferrer">security.txt (RFC 9116)</a>
           <a href="https://boliviachic.com/" target="_blank" rel="noopener noreferrer">boliviachic.com</a>
@@ -1279,6 +1356,7 @@
           <div class="modal-actions-row">
             <button type="button" class="btn btn-gold" id="modalLikeBtn">👏 Aplaudir (<span id="modalLikesCount">0</span>)</button>
             <button type="button" class="btn btn-outline" id="modalShareBtn" data-i18n="modal_share">🔗 Copiar Enlace</button>
+            <a class="btn btn-jade" id="modalSeoLink" href="/nft/KUCHIUYA-NFT-022" target="_blank" rel="noopener noreferrer">📄 Ficha SEO</a>
           </div>
         </div>
 
@@ -1331,6 +1409,6 @@
   </div>
 
   <audio id="globalAudio" preload="none"></audio>
-  <script src="/assets/js/app.js?v=20261216v3" defer></script>
+  <script src="/assets/js/app.js?v=20261216v4" defer></script>
 </body>
 </html>

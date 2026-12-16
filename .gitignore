@@ -9,6 +9,7 @@ public/data/chain_cache.json
 public/data/ecosystem_cache.json
 __pycache__/
 *.pyc
+07_KITS_CRECIMIENTO/*.mp4
 .env
 *.key
 *.pem

@@ -6,6 +6,8 @@
     "domain": "https://kuchiuyas.com",
     "whitepaper_url": "https://kuchiuyas.com/whitepaper.html",
     "governance_url": "https://kuchiuyas.com/#gobernanza",
+    "supply_api": "https://kuchiuyas.com/api/supply.php",
+    "nft_catalog_sitemap": "https://kuchiuyas.com/sitemap.xml",
     "security_txt": "https://kuchiuyas.com/.well-known/security.txt",
     "category": "Cultural & Artistic Satire Web3 Ecosystem (Non-Explicit)"
   },

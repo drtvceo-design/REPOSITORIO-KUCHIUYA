@@ -1,10 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://kuchiuyas.com/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-022.webp</image:loc>
+      <image:title>Los Kuchiuyas · 54 NFTs ARC-3 &amp; Códice de Ariplanteater</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://kuchiuyas.com/whitepaper.html</loc>
@@ -17,5 +22,545 @@
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-000</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-000.webp</image:loc>
+      <image:title>Fray Lorenzo de Porsuinus (KUCHIUYA-NFT-000) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-001</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-001.webp</image:loc>
+      <image:title>Kleópatra «La Pico Vierta» VII (KUCHIUYA-NFT-001) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-002</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-002.webp</image:loc>
+      <image:title>Alexandros «Gran Mojado Nela» (KUCHIUYA-NFT-002) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-003</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-003.webp</image:loc>
+      <image:title>Lord Putadom · «Mi Viril Pantud» (KUCHIUYA-NFT-003) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-004</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-004.webp</image:loc>
+      <image:title>Don Jamún Trol PhD (KUCHIUYA-NFT-004) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-005</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-005.webp</image:loc>
+      <image:title>Kuchi-Lee · «Célebre U» (KUCHIUYA-NFT-005) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-006</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-006.webp</image:loc>
+      <image:title>Madiba · «Manda el Sol Nen» (KUCHIUYA-NFT-006) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-007</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-007.webp</image:loc>
+      <image:title>Inka Kuchi · «Cachuca Picante» (KUCHIUYA-NFT-007) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-008</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-008.webp</image:loc>
+      <image:title>El Reo Venus Kme · «Lumen Kso» (KUCHIUYA-NFT-008) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-009</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-009.webp</image:loc>
+      <image:title>Marilyn · «Mirón Real Mony» (KUCHIUYA-NFT-009) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-010</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-010.webp</image:loc>
+      <image:title>Frida · «La Rica Flor de Khando» (KUCHIUYA-NFT-010) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-011</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-011.webp</image:loc>
+      <image:title>El Libertador «Víboras Molin» (KUCHIUYA-NFT-011) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-012</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-012.webp</image:loc>
+      <image:title>Gral. Albero Ponte Anon · «Pablo Enano Apretón» (KUCHIUYA-NFT-012) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-013</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-013.webp</image:loc>
+      <image:title>César · «Suya Cola Jocerí» (KUCHIUYA-NFT-013) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-014</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-014.webp</image:loc>
+      <image:title>Almirante «Con Bolas Tricol» (KUCHIUYA-NFT-014) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-015</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-015.webp</image:loc>
+      <image:title>Nefertiti · «Tierna Fini Éter» (KUCHIUYA-NFT-015) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-016</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-016.webp</image:loc>
+      <image:title>Gran Jefe «Don Teto Rosa» (KUCHIUYA-NFT-016) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-017</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-017.webp</image:loc>
+      <image:title>Dama de Hierro «Digan Hiri Nda» (KUCHIUYA-NFT-017) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-018</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-018.webp</image:loc>
+      <image:title>El León «Mi Vieja Riel» (KUCHIUYA-NFT-018) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-019</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-019.webp</image:loc>
+      <image:title>Gran Timonel «Ping Jin Xi» (KUCHIUYA-NFT-019) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-020</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-020.webp</image:loc>
+      <image:title>Su Majestad «Labia Sirene» (KUCHIUYA-NFT-020) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-022</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-022.webp</image:loc>
+      <image:title>Linaje Mestizo «Los Kuchiuyas · Ay Su Kuchi» (KUCHIUYA-NFT-022) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-023</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-023.webp</image:loc>
+      <image:title>Casta Indómita «Los Jabanchos · Bajan Chos» (KUCHIUYA-NFT-023) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-024</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-024.webp</image:loc>
+      <image:title>Guardianes Ancestrales «Tujskarij · Tusk Jarij» (KUCHIUYA-NFT-024) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-025</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-025.webp</image:loc>
+      <image:title>Casta Financiera «Por-Suinus · Usurpo Sin» (KUCHIUYA-NFT-025) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-026</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-026.webp</image:loc>
+      <image:title>Dinastía de Sombra «Los Dijous» (KUCHIUYA-NFT-026) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-028</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-028.webp</image:loc>
+      <image:title>Estirpe Carmesí «Los Pukakuchis · Kuchi Pukas» (KUCHIUYA-NFT-028) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-031</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-031.webp</image:loc>
+      <image:title>Zar Bancario «Lord Putadón · Don Adulto PR» (KUCHIUYA-NFT-031) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-032</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-032.webp</image:loc>
+      <image:title>El Pelucón Libertario «Mileydi · Te Quiero Pelucón» (KUCHIUYA-NFT-032) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-033</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-033.webp</image:loc>
+      <image:title>Dr. Chelo Vargo «Logro Chave · Dr. Mortis» (KUCHIUYA-NFT-033) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-034</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-034.webp</image:loc>
+      <image:title>Dr. Aquiles Castro Vergara · «Aquí les gravar, cortesa» (KUCHIUYA-NFT-034) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-035</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-035.webp</image:loc>
+      <image:title>Gral. Aquiles Baeza Parada · «Aquí les zapear abada» (KUCHIUYA-NFT-035) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-037</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-037.webp</image:loc>
+      <image:title>Makongo King Tusk · «Tusk Mango King OK» (KUCHIUYA-NFT-037) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-038</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-038.webp</image:loc>
+      <image:title>Satoshi Porkamoto · «Amo Porto Kitos Has» (KUCHIUYA-NFT-038) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-045</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-045.webp</image:loc>
+      <image:title>Los Mariachis del Hocico Bravo (KUCHIUYA-NFT-045) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-046</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-046.webp</image:loc>
+      <image:title>Don Sabroso del Compás Lento (KUCHIUYA-NFT-046) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-047</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-047.webp</image:loc>
+      <image:title>Capitanes del Lodo Dorado (KUCHIUYA-NFT-047) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-048</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-048.webp</image:loc>
+      <image:title>DJ Torbellino Neón (KUCHIUYA-NFT-048) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-049</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-049.webp</image:loc>
+      <image:title>El Kuchi del Asfalto Bravo (KUCHIUYA-NFT-049) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-050</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-050.webp</image:loc>
+      <image:title>Don Terciopelo del Bolero (KUCHIUYA-NFT-050) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-051</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-051.webp</image:loc>
+      <image:title>Las Musas del Cabaret Dorado (KUCHIUYA-NFT-051) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-052</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-052.webp</image:loc>
+      <image:title>Lord Melena Eléctrica (KUCHIUYA-NFT-052) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-053</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-053.webp</image:loc>
+      <image:title>El Chato del Ritmo Bravo (KUCHIUYA-NFT-053) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-054</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-054.webp</image:loc>
+      <image:title>Soprano Estelar de Algorand (KUCHIUYA-NFT-054) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-055</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-055.webp</image:loc>
+      <image:title>El Ministro del Nudo Apretado (KUCHIUYA-NFT-055) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-056</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-056.webp</image:loc>
+      <image:title>Jabancho · «Colmillo de Hierro» (KUCHIUYA-NFT-056) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-058</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-058.webp</image:loc>
+      <image:title>Don Alburón de la Esquina (KUCHIUYA-NFT-058) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-059</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-059.webp</image:loc>
+      <image:title>Auditor Cero del Balance (KUCHIUYA-NFT-059) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-062</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-062.webp</image:loc>
+      <image:title>Maese Banquete del Asador (KUCHIUYA-NFT-062) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-063</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-063.webp</image:loc>
+      <image:title>El Sabio de la Hamaca Inmóvil (KUCHIUYA-NFT-063) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-066</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-066.webp</image:loc>
+      <image:title>Fray Siesta del Lodo Tibio (KUCHIUYA-NFT-066) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-067</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-067.webp</image:loc>
+      <image:title>Duque Colmillo Seductor (KUCHIUYA-NFT-067) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-070</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-070.webp</image:loc>
+      <image:title>Marco Aurelio del Colmillo (KUCHIUYA-NFT-070) · Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-071</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/nfts/KUCHIUYA-NFT-071.webp</image:loc>
+      <image:title>El Heraldo de las Tres Edades (KUCHIUYA-NFT-071) · Los Kuchiuyas</image:title>
+    </image:image>
   </url>
 </urlset>

@@ -176,6 +176,7 @@
     bindFilosofiaCodex();
     bindMultiChainDashboard();
     bindGovernanceHub();
+    bindDescubreKuchiuya();
 
     try {
       const urlLang = new URLSearchParams(window.location.search).get('lang');
@@ -223,6 +224,7 @@
       updateSimOutput();
       drawForgeCard();
       updateAnagramLab();
+      initDescubreFromUrl();
 
       await refreshLiveState();
       verifyChainsOnChain(false);
@@ -640,6 +642,9 @@
     `;
 
     // Download & JSON ARC-3
+    if ($('#modalSeoLink')) {
+      $('#modalSeoLink').href = `/nft/${encodeURIComponent(nft.nft_id)}`;
+    }
     $('#btnDownloadArc3').href = `/api/arc3.php?id=${encodeURIComponent(nft.nft_id)}&download=1`;
     $('#modalArc3Json').textContent = 'Cargando metadato ARC-3...';
     $('#nftModal').classList.remove('hidden');
@@ -2677,6 +2682,275 @@
         )
         .join('');
     }
+  }
+
+  // ===== DESCUBRE TU KUCHIUYA (VIRAL GENERATOR) =====
+  function hashTextDeterministic(str) {
+    let h = 2166136261;
+    for (let i = 0; i < str.length; i++) {
+      h ^= str.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    return h >>> 0;
+  }
+
+  function generateExactNameAnagram(name) {
+    const clean = normalizeLetters(name).toUpperCase();
+    if (!clean) return 'KUCHIUYA';
+    const chars = clean.split('');
+    let seed = hashTextDeterministic(clean) || 1337;
+    for (let i = chars.length - 1; i > 0; i--) {
+      seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+      const j = seed % (i + 1);
+      [chars[i], chars[j]] = [chars[j], chars[i]];
+    }
+    const rawWords = String(name || '').trim().split(/\s+/).filter(Boolean);
+    const lengths = rawWords.map((w) => normalizeLetters(w).length).filter((n) => n > 0);
+    if (lengths.length > 1) {
+      let pos = 0;
+      const parts = lengths.map((len) => {
+        const s = chars.slice(pos, pos + len).join('');
+        pos += len;
+        return s;
+      });
+      if (pos < chars.length) parts.push(chars.slice(pos).join(''));
+      const candidate = parts.filter(Boolean).join(' ');
+      if (candidate !== clean && checkAnagram(name, candidate).ok) return candidate;
+    }
+    if (chars.length >= 6) {
+      const mid = Math.ceil(chars.length / 2);
+      const split = `${chars.slice(0, mid).join('')} ${chars.slice(mid).join('')}`;
+      if (checkAnagram(name, split).ok) return split;
+    }
+    return chars.join('');
+  }
+
+  function buildDescubreShareUrl(name, vibe) {
+    const u = new URL('https://kuchiuyas.com/');
+    u.searchParams.set('descubre', name);
+    if (vibe && vibe !== 'auto') u.searchParams.set('vibe', vibe);
+    u.hash = 'descubre-tu-kuchiuya';
+    return u.toString();
+  }
+
+  function bindDescubreKuchiuya() {
+    $('#descubreForm')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = $('#discName')?.value.trim() || 'Cronista de Sucre';
+      const vibe = $('#discVibe')?.value || 'auto';
+      renderDescubreResult(name, vibe);
+    });
+
+    $('#btnDescubreRandom')?.addEventListener('click', () => {
+      const samples = [
+        'Sofía Morales',
+        'Carlos Mendoza',
+        'Valentina Rojas',
+        'Gabriel Paredes',
+        'Lucía Fernández',
+        'Diego Quiroga',
+      ];
+      const pick = samples[Math.floor(Math.random() * samples.length)];
+      const vibes = ['auto', 'Soberbia', 'Lujuria', 'Gula', 'Ira', 'Avaricia', 'Envidia', 'Pereza'];
+      const vPick = vibes[Math.floor(Math.random() * vibes.length)];
+      if ($('#discName')) $('#discName').value = pick;
+      if ($('#discVibe')) $('#discVibe').value = vPick;
+      renderDescubreResult(pick, vPick);
+    });
+
+    $('#btnDiscCopyLink')?.addEventListener('click', async () => {
+      const st = state.descubreCurrent;
+      if (!st) return;
+      try {
+        await navigator.clipboard.writeText(st.shareUrl);
+        if ($('#discShareStatus')) {
+          $('#discShareStatus').style.color = '#7ef7df';
+          $('#discShareStatus').textContent = '✓ Enlace viral copiado para pegar en Facebook o WhatsApp.';
+        }
+      } catch {
+        if ($('#discShareStatus')) {
+          $('#discShareStatus').style.color = '#ffd67c';
+          $('#discShareStatus').textContent = st.shareUrl;
+        }
+      }
+    });
+
+    $('#btnDiscToForge')?.addEventListener('click', () => {
+      const st = state.descubreCurrent;
+      if (!st) return;
+      if ($('#fAlias')) $('#fAlias').value = st.inputName.slice(0, 36);
+      if ($('#fName')) $('#fName').value = st.title.slice(0, 60);
+      if ($('#fRace')) {
+        const matchOpt = Array.from($('#fRace').options).find((o) =>
+          o.value.toLowerCase().includes(st.nft.race_group.toLowerCase().slice(0, 5))
+        );
+        if (matchOpt) $('#fRace').value = matchOpt.value;
+      }
+      if ($('#fSin')) {
+        const matchSin = Array.from($('#fSin').options).find((o) =>
+          o.value.toLowerCase().includes(st.sinLabel.toLowerCase())
+        );
+        if (matchSin) $('#fSin').value = matchSin.value;
+      }
+      if ($('#fAnaSrc')) $('#fAnaSrc').value = st.inputName.toUpperCase().slice(0, 60);
+      if ($('#fAnaDst')) $('#fAnaDst').value = st.anagram.slice(0, 60);
+      if ($('#fAlbur')) $('#fAlbur').value = st.albur.slice(0, 220);
+      drawForgeCard();
+      document.getElementById('laboratorio')?.scrollIntoView({ behavior: 'smooth' });
+    });
+
+    $('#btnDiscDownloadPng')?.addEventListener('click', () => {
+      drawDescubrePngCard();
+    });
+  }
+
+  function initDescubreFromUrl() {
+    const params = new URLSearchParams(window.location.search);
+    const qName = (params.get('descubre') || '').trim();
+    const qVibe = (params.get('vibe') || 'auto').trim();
+    if (qName) {
+      if ($('#discName')) $('#discName').value = qName.slice(0, 48);
+      if ($('#discVibe') && Array.from($('#discVibe').options).some((o) => o.value === qVibe)) {
+        $('#discVibe').value = qVibe;
+      }
+      renderDescubreResult(qName, qVibe);
+      return;
+    }
+    const defaultName = $('#discName')?.value.trim() || 'Cronista de Sucre';
+    renderDescubreResult(defaultName, $('#discVibe')?.value || 'auto');
+  }
+
+  function renderDescubreResult(rawName, vibe) {
+    if (!state.nfts.length) return;
+    const inputName = String(rawName || 'Cronista de Sucre').trim().slice(0, 48) || 'Cronista de Sucre';
+    const normalizedVibe = vibe && vibe !== 'auto' ? vibe : '';
+    const pool = normalizedVibe
+      ? state.nfts.filter((n) => String(n.sin_tag || '').toLowerCase() === normalizedVibe.toLowerCase())
+      : state.nfts;
+    const candidates = pool.length ? pool : state.nfts;
+    const h = hashTextDeterministic(`${inputName.toLowerCase()}|${normalizedVibe}`);
+    const nft = candidates[h % candidates.length];
+
+    const sinLabel = normalizedVibe || nft.sin_tag || 'Soberbia';
+    const anagram = generateExactNameAnagram(inputName);
+    const anaOk = checkAnagram(inputName, anagram).ok;
+    const alburPool = state.albures.length ? state.albures : [];
+    const customAlbur =
+      alburPool.length > 0
+        ? (alburPool[h % alburPool.length].phrase || nft.albur)
+        : nft.albur;
+    const albur = nft.albur || customAlbur;
+    const title = `${inputName} · Linaje ${nft.race_group}`;
+    const philosophy = `«Naces minipig, cerdito adorable, y el tiempo delata lo Kuchiuya que eres y lo que dejas mostrar.» Tu esencia refleja a ${nft.kuchiuya_name} (${nft.nft_id}) en ${nft.race_clan}: caricatura amigable sin ofensa basada en tu anagrama y rasgo ${sinLabel}.`;
+    const shareUrl = buildDescubreShareUrl(inputName, normalizedVibe || 'auto');
+
+    state.descubreCurrent = {
+      inputName,
+      vibe: normalizedVibe || 'auto',
+      sinLabel,
+      nft,
+      anagram,
+      anaOk,
+      albur,
+      title,
+      philosophy,
+      shareUrl,
+    };
+
+    if ($('#discImg')) {
+      $('#discImg').src = nft.image_url;
+      $('#discImg').alt = `${title} (${nft.nft_id})`;
+    }
+    if ($('#discNftBadge')) $('#discNftBadge').textContent = nft.nft_id;
+    if ($('#discRace')) $('#discRace').textContent = nft.race_group;
+    if ($('#discSin')) $('#discSin').textContent = sinLabel;
+    if ($('#discSeoLink')) $('#discSeoLink').href = `/nft/${encodeURIComponent(nft.nft_id)}`;
+    if ($('#discTitle')) $('#discTitle').textContent = title;
+    if ($('#discAnagram')) {
+      $('#discAnagram').textContent = `ANAGRAMA ${anaOk ? 'EXACTO ✓' : ''}: ${inputName.toUpperCase()} ⇄ ${anagram}`;
+    }
+    if ($('#discAlbur')) $('#discAlbur').textContent = albur;
+    if ($('#discPhilosophy')) $('#discPhilosophy').textContent = philosophy;
+
+    const shareMsg = `🐷 Descubrí mi Kuchiuya en Ariplanteater: ${title} (${nft.nft_id}) · Anagrama exacto: ${inputName.toUpperCase()} ⇄ ${anagram} · ${albur} — Descubre el tuyo aquí: ${shareUrl}`;
+    if ($('#btnDiscWhatsApp')) {
+      $('#btnDiscWhatsApp').href = `https://wa.me/?text=${encodeURIComponent(shareMsg)}`;
+    }
+    if ($('#btnDiscFacebook')) {
+      $('#btnDiscFacebook').href = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}&quote=${encodeURIComponent(shareMsg)}`;
+    }
+  }
+
+  function drawDescubrePngCard() {
+    const st = state.descubreCurrent;
+    if (!st) return;
+    const canvas = document.createElement('canvas');
+    canvas.width = 1080;
+    canvas.height = 1350;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
+    const bg = ctx.createLinearGradient(0, 0, 1080, 1350);
+    bg.addColorStop(0, '#120e16');
+    bg.addColorStop(0.55, '#1d1622');
+    bg.addColorStop(1, '#0d0b0e');
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, 1080, 1350);
+
+    ctx.strokeStyle = '#e5b454';
+    ctx.lineWidth = 4;
+    ctx.strokeRect(36, 36, 1008, 1278);
+
+    ctx.fillStyle = '#e5b454';
+    ctx.font = 'bold 26px "Space Grotesk", sans-serif';
+    ctx.fillText(`LOS KUCHIUYAS · ARIPLANTEATER · ${st.nft.nft_id}`, 76, 98);
+
+    ctx.fillStyle = '#f4ece1';
+    ctx.font = 'bold 42px Georgia, serif';
+    wrapCanvasText(ctx, st.title, 76, 160, 928, 50, 2);
+
+    const finishRender = () => {
+      ctx.fillStyle = '#1ab89d';
+      ctx.font = 'bold 26px "JetBrains Mono", monospace';
+      wrapCanvasText(ctx, `ANAGRAMA: ${st.inputName.toUpperCase()} ⇄ ${st.anagram}`, 76, 855, 928, 36, 2);
+
+      ctx.fillStyle = '#ffd67c';
+      ctx.font = 'italic 30px Georgia, serif';
+      wrapCanvasText(ctx, st.albur, 76, 955, 928, 42, 4);
+
+      ctx.fillStyle = '#b6a999';
+      ctx.font = '24px "Space Grotesk", sans-serif';
+      wrapCanvasText(ctx, st.philosophy, 76, 1135, 928, 34, 3);
+
+      ctx.fillStyle = '#e5b454';
+      ctx.font = 'bold 22px "JetBrains Mono", monospace';
+      ctx.fillText('kuchiuyas.com/#descubre-tu-kuchiuya · @kuchiuya', 76, 1278);
+
+      const slug = normalizeLetters(st.inputName) || 'kuchiuya';
+      const link = document.createElement('a');
+      link.download = `mi-kuchiuya-${slug}.png`;
+      link.href = canvas.toDataURL('image/png');
+      link.click();
+    };
+
+    const img = new Image();
+    img.crossOrigin = 'anonymous';
+    img.onload = () => {
+      ctx.save();
+      ctx.beginPath();
+      ctx.roundRect(250, 225, 580, 580, 24);
+      ctx.clip();
+      ctx.drawImage(img, 250, 225, 580, 580);
+      ctx.restore();
+      ctx.strokeStyle = '#e5b454';
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.roundRect(250, 225, 580, 580, 24);
+      ctx.stroke();
+      finishRender();
+    };
+    img.onerror = finishRender;
+    img.src = st.nft.image_url;
   }
 
   document.addEventListener('DOMContentLoaded', init);

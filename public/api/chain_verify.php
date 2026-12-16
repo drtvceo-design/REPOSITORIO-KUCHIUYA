@@ -40,7 +40,7 @@ function http_post_json(string $url, array $payload, int $timeoutSec = 6): ?arra
     ]);
     $resp = curl_exec($ch);
     $code = (int)curl_getinfo($ch, CURLINFO_HTTP_CODE);
-    curl_close($ch);
+    $ch = null;
     if ($resp === false || $code < 200 || $code >= 300) {
         return null;
     }
@@ -62,7 +62,7 @@ function http_get_json(string $url, int $timeoutSec = 5): ?array
     ]);
     $resp = curl_exec($ch);
     $code = (int)curl_getinfo($ch, CURLINFO_HTTP_CODE);
-    curl_close($ch);
+    $ch = null;
     if ($resp === false || $code < 200 || $code >= 300) {
         return null;
     }

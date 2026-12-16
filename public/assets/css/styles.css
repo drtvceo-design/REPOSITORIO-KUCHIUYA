@@ -1922,3 +1922,135 @@ a { color: var(--gold); text-decoration: none; }
     grid-template-columns: 1fr;
   }
 }
+
+/* Descubre tu Kuchiuya & Individual NFT SEO Pages */
+.descubre-grid {
+  display: grid;
+  grid-template-columns: minmax(290px, 0.9fr) minmax(320px, 1.35fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+.descubre-form,
+.descubre-result-card {
+  padding: 1.5rem;
+}
+.descubre-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+.descubre-result-card {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 1.4rem;
+  align-items: start;
+}
+.descubre-portrait {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.descubre-portrait img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-strong);
+}
+.descubre-badges-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+.descubre-anagram-pill {
+  margin: 0.75rem 0 1rem;
+  padding: 0.65rem 0.9rem;
+  border-radius: var(--radius-sm);
+  background: rgba(26, 184, 157, 0.12);
+  border: 1px solid rgba(26, 184, 157, 0.4);
+  font-family: var(--font-mono);
+  font-size: 0.86rem;
+  color: #8bf7e2;
+  word-break: break-word;
+}
+.descubre-philosophy {
+  color: var(--muted);
+  font-size: 0.94rem;
+  margin-bottom: 1.1rem;
+}
+.descubre-actions-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+.nft-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.2rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.nft-ssr-card {
+  padding: 1.8rem;
+}
+.nft-ssr-grid {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.92fr) minmax(300px, 1.25fr);
+  gap: 1.8rem;
+  align-items: start;
+}
+.nft-ssr-media img {
+  width: 100%;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-strong);
+}
+.nft-ssr-media-block {
+  margin-top: 1rem;
+  padding: 0.9rem;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-subtle);
+}
+.nft-ssr-media-block h3 {
+  margin: 0 0 0.6rem;
+  font-size: 0.95rem;
+}
+.nft-ssr-media-block video {
+  width: 100%;
+  border-radius: var(--radius-sm);
+}
+.nft-ssr-title {
+  margin: 0.65rem 0 0.3rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.5vw, 2.05rem);
+  color: var(--gold-bright);
+}
+.nft-ssr-ana-line {
+  margin: 0.4rem 0 0;
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+}
+.nft-ssr-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+.nft-ssr-pager {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-subtle);
+}
+@media (max-width: 960px) {
+  .descubre-grid,
+  .descubre-result-card,
+  .nft-ssr-grid {
+    grid-template-columns: 1fr;
+  }
+}
