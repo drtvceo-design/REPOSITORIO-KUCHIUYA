@@ -1,5 +1,5 @@
 # 🔗 ÍNDICE DE SINCRONIZACIÓN: GOOGLE DRIVE, NOTEBOOKLM Y NOTAS
-**Actualizado:** `2026-12-16 16:25`
+**Actualizado:** `2026-12-16 16:35`
 
 ## 1. Hub Central de Google Drive (`6` Cuentas Gmail + Google One Familiar)
 - **Carpeta Hub Central:** `1jbN22hzWIM7zuXxFjq5vgKyLkAlGLUNc` (`00_CENTRAL_UNIFICADA_LOS_KUCHIUYAS_REDES_Y_WEBS`)

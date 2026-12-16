@@ -1,5 +1,5 @@
 # FUENTE 02 PARA NOTEBOOKLM · SERIE-PELÍCULA PILOTO 55 MIN Y 6 MESAS DE MUSA
-**Compilado:** `2026-12-16 16:25` · **Tonalidad: La menor · 85.5 BPM · 100% Kuchiuyas puros**
+**Compilado:** `2026-12-16 16:35` · **Tonalidad: La menor · 85.5 BPM · 100% Kuchiuyas puros**
 
 ---
 <!-- ORIGEN: 00_MAPA_ECOSISTEMA_MUSA.md -->

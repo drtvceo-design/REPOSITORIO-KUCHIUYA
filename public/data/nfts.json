@@ -524,7 +524,7 @@
     "rarity_tier": "Génesis Mítico",
     "image_url": "/media/nfts/KUCHIUYA-NFT-022.webp",
     "video_url": "/media/videos/kuchiuya-bailando-flow.mp4",
-    "voice_url": null,
+    "voice_url": "/media/voices/KUCHIUYA-NFT-022.mp3",
     "arc3_url": "/api/arc3.php?id=KUCHIUYA-NFT-022"
   },
   {
@@ -548,7 +548,7 @@
     "rarity_tier": "Génesis Mítico",
     "image_url": "/media/nfts/KUCHIUYA-NFT-023.webp",
     "video_url": null,
-    "voice_url": null,
+    "voice_url": "/media/voices/KUCHIUYA-NFT-023.mp3",
     "arc3_url": "/api/arc3.php?id=KUCHIUYA-NFT-023"
   },
   {
@@ -572,7 +572,7 @@
     "rarity_tier": "Génesis Mítico",
     "image_url": "/media/nfts/KUCHIUYA-NFT-024.webp",
     "video_url": null,
-    "voice_url": null,
+    "voice_url": "/media/voices/KUCHIUYA-NFT-024.mp3",
     "arc3_url": "/api/arc3.php?id=KUCHIUYA-NFT-024"
   },
   {
@@ -596,7 +596,7 @@
     "rarity_tier": "Génesis Mítico",
     "image_url": "/media/nfts/KUCHIUYA-NFT-025.webp",
     "video_url": null,
-    "voice_url": null,
+    "voice_url": "/media/voices/KUCHIUYA-NFT-025.mp3",
     "arc3_url": "/api/arc3.php?id=KUCHIUYA-NFT-025"
   },
   {
@@ -620,7 +620,7 @@
     "rarity_tier": "Génesis Mítico",
     "image_url": "/media/nfts/KUCHIUYA-NFT-026.webp",
     "video_url": null,
-    "voice_url": null,
+    "voice_url": "/media/voices/KUCHIUYA-NFT-026.mp3",
     "arc3_url": "/api/arc3.php?id=KUCHIUYA-NFT-026"
   },
   {
@@ -644,7 +644,7 @@
     "rarity_tier": "Génesis Mítico",
     "image_url": "/media/nfts/KUCHIUYA-NFT-028.webp",
     "video_url": null,
-    "voice_url": null,
+    "voice_url": "/media/voices/KUCHIUYA-NFT-028.mp3",
     "arc3_url": "/api/arc3.php?id=KUCHIUYA-NFT-028"
   },
   {
@@ -716,7 +716,7 @@
     "rarity_tier": "Crónica Ariplanteater",
     "image_url": "/media/nfts/KUCHIUYA-NFT-033.webp",
     "video_url": null,
-    "voice_url": null,
+    "voice_url": "/media/voices/KUCHIUYA-NFT-033.mp3",
     "arc3_url": "/api/arc3.php?id=KUCHIUYA-NFT-033"
   },
   {
@@ -740,7 +740,7 @@
     "rarity_tier": "Génesis Mítico",
     "image_url": "/media/nfts/KUCHIUYA-NFT-034.webp",
     "video_url": null,
-    "voice_url": null,
+    "voice_url": "/media/voices/KUCHIUYA-NFT-034.mp3",
     "arc3_url": "/api/arc3.php?id=KUCHIUYA-NFT-034"
   },
   {
@@ -764,7 +764,7 @@
     "rarity_tier": "Crónica Ariplanteater",
     "image_url": "/media/nfts/KUCHIUYA-NFT-035.webp",
     "video_url": null,
-    "voice_url": null,
+    "voice_url": "/media/voices/KUCHIUYA-NFT-035.mp3",
     "arc3_url": "/api/arc3.php?id=KUCHIUYA-NFT-035"
   },
   {
@@ -788,7 +788,7 @@
     "rarity_tier": "Crónica Ariplanteater",
     "image_url": "/media/nfts/KUCHIUYA-NFT-037.webp",
     "video_url": null,
-    "voice_url": null,
+    "voice_url": "/media/voices/KUCHIUYA-NFT-037.mp3",
     "arc3_url": "/api/arc3.php?id=KUCHIUYA-NFT-037"
   },
   {
@@ -812,7 +812,7 @@
     "rarity_tier": "Génesis Mítico",
     "image_url": "/media/nfts/KUCHIUYA-NFT-038.webp",
     "video_url": "/media/videos/satoshi-porkamoto-explica-ia.mp4",
-    "voice_url": null,
+    "voice_url": "/media/voices/KUCHIUYA-NFT-038.mp3",
     "arc3_url": "/api/arc3.php?id=KUCHIUYA-NFT-038"
   },
   {
@@ -1028,7 +1028,7 @@
     "rarity_tier": "Serie II · Producción 2026",
     "image_url": "/media/nfts/KUCHIUYA-NFT-053.webp",
     "video_url": null,
-    "voice_url": null,
+    "voice_url": "/media/voices/KUCHIUYA-NFT-053.mp3",
     "arc3_url": "/api/arc3.php?id=KUCHIUYA-NFT-053"
   },
   {

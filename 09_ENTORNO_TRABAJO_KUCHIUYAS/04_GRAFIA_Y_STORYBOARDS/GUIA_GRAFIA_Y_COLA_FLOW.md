@@ -1,5 +1,5 @@
 # 🎨 GUÍA DE GRAFÍA VISUAL, STORYBOARDS & GOOGLE FLOW ULTRA
-**Generado por `conector_flow_grafia_visual.py`:** `2026-12-16 16:25` (`$0` API)
+**Generado por `conector_flow_grafia_visual.py`:** `2026-12-16 16:35` (`$0` API)
 
 ## 1. Sistema Gráfico Canónico (*Grafía Kuchiuya & Ariplantéater*)
 - **Paleta Oficial:** Obsidiana `#0b080d` / `#120d17` · Oro Barroco `#f2b84b` · Crema Pergamino `#f8f1e4` · Carmesí Dramático `#a8202a` · Esmeralda Técnico `#2ed19e`.

@@ -1,5 +1,5 @@
 # 📡 CENTRO OMNICANAL: KUCHI TV (`55K+`), YOUTUBE & REDES SOCIALES
-**Generado por `conector_redes_kuchitv_youtube.py`:** `2026-12-16 16:25` (`$0` API · Cero auto-despliegue)
+**Generado por `conector_redes_kuchitv_youtube.py`:** `2026-12-16 16:35` (`$0` API · Cero auto-despliegue)
 
 ## 1. Mapa de Canales Oficiales
 | Canal | Destino | Formato Prioritario | Regla Editorial / Técnica |
