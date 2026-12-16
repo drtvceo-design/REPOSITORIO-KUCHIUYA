@@ -10,6 +10,7 @@ public/data/ecosystem_cache.json
 __pycache__/
 *.pyc
 07_KITS_CRECIMIENTO/*.mp4
+07_KITS_CRECIMIENTO/clips_spanish_dance/
 .env
 *.key
 *.pem

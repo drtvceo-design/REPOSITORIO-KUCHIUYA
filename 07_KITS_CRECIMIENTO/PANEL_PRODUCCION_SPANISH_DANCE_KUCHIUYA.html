@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel de Producción Beat-Sync · Fandango Porcino (140 BPM) · Los Kuchiuyas</title>
+  <style>
+    :root {
+      --bg: #0c0a0f;
+      --surface: #17131d;
+      --elevated: #211b2a;
+      --border: rgba(229, 180, 84, 0.25);
+      --border-strong: rgba(229, 180, 84, 0.65);
+      --gold: #e5b454;
+      --gold-bright: #ffd985;
+      --jade: #1ab89d;
+      --crimson: #e04638;
+      --cream: #f5ede2;
+      --muted: #b5a79a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at top right, rgba(229, 180, 84, 0.12), transparent 36%), var(--bg);
+      color: var(--cream);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.5;
+    }
+    .wrap { width: min(1320px, 95vw); margin: 0 auto; padding: 1.25rem 0 3rem; }
+    .card {
+      background: rgba(23, 19, 29, 0.92);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.15rem 1.3rem;
+      box-shadow: 0 14px 36px rgba(0,0,0,0.45);
+    }
+    header.top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    .kicker {
+      display: inline-block;
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+    }
+    h1 { margin: 0.2rem 0; font-size: clamp(1.35rem, 2.4vw, 1.95rem); color: var(--gold-bright); }
+    .sub { margin: 0; color: var(--muted); font-size: 0.92rem; }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 0.55rem; align-items: center; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.52rem 0.9rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--elevated);
+      color: var(--cream);
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.12s ease, border-color 0.15s ease;
+    }
+    .btn:hover { border-color: var(--gold); transform: translateY(-1px); }
+    .btn-gold { background: linear-gradient(135deg, #e5b454, #c58f2f); color: #161013; border-color: transparent; }
+    .btn-jade { background: rgba(26, 184, 157, 0.18); border-color: rgba(26, 184, 157, 0.55); color: #8af7e2; }
+    .btn-crimson { background: rgba(224, 70, 56, 0.18); border-color: rgba(224, 70, 56, 0.55); color: #ffb3ab; }
+    .grid-main {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    .beat-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.8rem;
+      margin-bottom: 0.8rem;
+    }
+    .beat-dots { display: flex; gap: 0.5rem; align-items: center; }
+    .beat-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid var(--border);
+      transition: transform 0.06s ease, background 0.06s ease;
+    }
+    .beat-dot.on {
+      background: var(--gold-bright);
+      box-shadow: 0 0 14px rgba(255, 217, 133, 0.85);
+      transform: scale(1.22);
+    }
+    .beat-dot.downbeat.on {
+      background: var(--jade);
+      box-shadow: 0 0 16px rgba(26, 184, 157, 0.9);
+    }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    audio { width: 100%; margin: 0.5rem 0 0.75rem; }
+    .jumps { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+    .live-vocalist {
+      display: grid;
+      grid-template-columns: 155px 1fr;
+      gap: 1rem;
+      align-items: start;
+    }
+    .live-vocalist img {
+      width: 155px;
+      height: 155px;
+      object-fit: cover;
+      border-radius: 14px;
+      border: 2px solid var(--gold);
+    }
+    .pill {
+      display: inline-block;
+      padding: 0.18rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      background: rgba(229, 180, 84, 0.16);
+      color: var(--gold-bright);
+      border: 1px solid var(--border);
+      margin-right: 0.35rem;
+    }
+    .pill-jade { background: rgba(26, 184, 157, 0.15); color: #8af7e2; border-color: rgba(26, 184, 157, 0.45); }
+    .lyric-box {
+      margin: 0.55rem 0;
+      padding: 0.6rem 0.85rem;
+      border-left: 3px solid var(--gold);
+      background: rgba(255,255,255,0.03);
+      border-radius: 0 10px 10px 0;
+      font-style: italic;
+      color: var(--gold-bright);
+    }
+    .meta-line { font-size: 0.85rem; color: var(--muted); margin: 0.35rem 0; }
+    .status-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.8rem;
+      margin-bottom: 1rem;
+    }
+    .progress-bar {
+      height: 10px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 0.45rem;
+    }
+    .progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--jade), var(--gold)); transition: width 0.2s ease; }
+    .scenes-list { display: grid; gap: 0.85rem; }
+    .scene-card {
+      display: grid;
+      grid-template-columns: 92px 1fr;
+      gap: 1rem;
+      align-items: start;
+      transition: border-color 0.18s ease, background 0.18s ease;
+    }
+    .scene-card.active-scene {
+      border-color: var(--gold-bright);
+      background: rgba(40, 31, 50, 0.96);
+      box-shadow: 0 0 0 1px rgba(255, 217, 133, 0.35), 0 14px 36px rgba(0,0,0,0.55);
+    }
+    .scene-card.done-scene { border-color: rgba(26, 184, 157, 0.55); }
+    .scene-thumb img {
+      width: 92px;
+      height: 92px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .scene-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .scene-actions { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.65rem; align-items: center; }
+    pre.prompt-box {
+      margin: 0.55rem 0 0;
+      padding: 0.6rem 0.75rem;
+      background: #0e0b12;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 8px;
+      font-size: 0.78rem;
+      white-space: pre-wrap;
+      color: #dfd6cb;
+    }
+    .check-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.42rem 0.7rem;
+      border-radius: 10px;
+      background: rgba(26, 184, 157, 0.12);
+      border: 1px solid rgba(26, 184, 157, 0.35);
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+    .toast {
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      padding: 0.7rem 1rem;
+      border-radius: 12px;
+      background: #172724;
+      border: 1px solid var(--jade);
+      color: #a9fff0;
+      font-weight: 600;
+      display: none;
+      z-index: 99;
+    }
+    @media (max-width: 920px) {
+      .grid-main, .status-strip, .live-vocalist, .scene-card { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top card">
+      <div>
+        <span class="kicker">ESTUDIO DE PRODUCCIÓN BEAT-SYNC · CERO GASTO AI STUDIO API ($0)</span>
+        <h1>Fandango Porcino · Videoclip Hiperrealista (140.0 BPM)</h1>
+        <p class="sub">Audio maestro <span class="mono">spanish-dance-kuchiuya.mp3</span> (03:27.24) · Inicio canónico con <strong>Alexandros (02_Alejandro_Magno_Macedonia.png)</strong></p>
+      </div>
+      <div class="toolbar">
+        <a class="btn btn-gold" href="https://labs.google/fx/tools/flow" target="_blank" rel="noopener noreferrer">🎬 Abrir Google Flow ULTRA</a>
+        <a class="btn btn-jade" href="https://flowmusic.app" target="_blank" rel="noopener noreferrer">🎵 Abrir Flow Music</a>
+        <button type="button" class="btn" id="btnCopyFfmpeg16">⚙ Copiar Ensamblado 16:9</button>
+        <button type="button" class="btn" id="btnCopyFfmpeg9">📱 Copiar Ensamblado 9:16</button>
+      </div>
+    </header>
+
+    <div class="grid-main">
+      <section class="card">
+        <div class="beat-row">
+          <div>
+            <span class="kicker">REPRODUCTOR &amp; METRÓNOMO EN VIVO</span>
+            <div class="mono" style="font-size:1.15rem;margin-top:0.15rem;">
+              <strong id="clockTime">00:00.00</strong> / 03:27.24 · Compás <strong id="barNum">1</strong> · Beat <strong id="beatNum">1</strong>/4
+            </div>
+          </div>
+          <div class="beat-dots" aria-label="Indicador de pulso 140 BPM">
+            <span class="beat-dot downbeat" id="dot0"></span>
+            <span class="beat-dot" id="dot1"></span>
+            <span class="beat-dot" id="dot2"></span>
+            <span class="beat-dot" id="dot3"></span>
+            <span class="pill" style="margin-left:0.4rem;">140.0 BPM</span>
+          </div>
+        </div>
+
+        <audio id="masterAudio" controls preload="metadata" src="../public/media/audio/spanish-dance-kuchiuya.mp3"></audio>
+
+        <div class="jumps">
+          <button type="button" class="btn" data-jump="0">00:00 Intro Alexandros</button>
+          <button type="button" class="btn" data-jump="40">00:40 Verso Groove</button>
+          <button type="button" class="btn" data-jump="75">01:15 Drop 1</button>
+          <button type="button" class="btn" data-jump="88">01:28 Dúo Kleópatra/Bolívar</button>
+          <button type="button" class="btn btn-gold" data-jump="120">02:00 ¡Kuchiuyas en la pista!</button>
+          <button type="button" class="btn btn-gold" data-jump="146">02:26 En el bloque candela</button>
+          <button type="button" class="btn btn-crimson" data-jump="163">02:43 Clímax 140 BPM</button>
+        </div>
+      </section>
+
+      <section class="card" id="activePanel">
+        <span class="kicker">VOCALISTA ACTIVO EN LÍNEA DE TIEMPO</span>
+        <div class="live-vocalist" style="margin-top:0.55rem;">
+          <img id="liveImg" src="../public/media/nfts/KUCHIUYA-NFT-002.webp" alt="Vocalista activo" />
+          <div>
+            <div>
+              <span class="pill" id="liveSceneId">S01</span>
+              <span class="pill pill-jade" id="liveNftId">KUCHIUYA-NFT-002</span>
+              <span class="mono" id="liveTimecode" style="font-size:0.82rem;color:var(--muted);">00:00.00 - 00:13.00</span>
+            </div>
+            <h2 id="liveVocalist" style="margin:0.35rem 0 0.2rem;font-size:1.15rem;">Alexandros «El Conquistador»</h2>
+            <div class="lyric-box" id="liveLyric">Aquí yo sea y sentado de este segundo...</div>
+            <p class="meta-line"><strong>Zoom / Gesto:</strong> <span id="liveZoom"></span></p>
+            <p class="meta-line"><strong>Ecosistema:</strong> <span id="liveEco"></span></p>
+            <div style="display:flex;flex-wrap:wrap;gap:0.45rem;margin-top:0.6rem;">
+              <button type="button" class="btn btn-gold" id="btnLiveCopyPrompt">📋 Copiar Prompt Flow</button>
+              <button type="button" class="btn btn-jade" id="btnLiveCopyPng">📁 Copiar Ruta PNG</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="status-strip">
+      <div class="card">
+        <span class="kicker">PROGRESO DE CLIPS GOOGLE FLOW</span>
+        <div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:0.2rem;">
+          <strong id="progressLabel" style="font-size:1.25rem;">0 / 16 clips listos</strong>
+          <span class="mono" style="font-size:0.8rem;color:var(--muted);">07_KITS_CRECIMIENTO/clips_spanish_dance/</span>
+        </div>
+        <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+
+      <div class="card">
+        <span class="kicker">TEMPORIZADOR ANTI-BAN FLOW (60–120s)</span>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:0.3rem;gap:0.5rem;">
+          <strong class="mono" id="cooldownDisplay" style="font-size:1.35rem;color:var(--gold-bright);">90s listo</strong>
+          <div style="display:flex;gap:0.4rem;">
+            <button type="button" class="btn btn-jade" id="btnStartCooldown">⏱ Iniciar 90s</button>
+            <button type="button" class="btn" id="btnResetCooldown">↺</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="kicker">MANDATO HIPERREALISTA &amp; ECOSISTEMA</span>
+        <p class="meta-line" style="margin-top:0.3rem;">
+          1 salida por clic en <strong>Image-to-Video</strong> con lámina PNG en <span class="mono">01_LAMINAS_PNG_ALTA_RESOLUCION</span> · 10 nodos verificados en <span class="mono">ecosystem_audit.php</span>.
+        </p>
+      </div>
+    </div>
+
+    <section class="scenes-list" id="scenesContainer"></section>
+  </div>
+
+  <div class="toast" id="toastBox">Copiado</div>
+
+  <script>
+    const TIMELINE = {"project_id": "spanish-dance-kuchiuya-140bpm", "title": "Fandango Porcino / Spanish Dance · Videoclip Hiperrealista Beat-Locked", "audio_file": "/Users/kuchimac/Desktop/kuchiuyas.com/public/media/audio/spanish-dance-kuchiuya.mp3", "duration_sec": 207.24, "duration_label": "03:27.24", "bpm": 140.0, "beat_sec": 0.4286, "bar_4beat_sec": 1.7143, "sample_rate": 44100, "style_mandate": "Hyper-realistic photography and live-action 4K cinema video of upright bipedal humanoid pigs (never quadruped wild boars, never fully human faces without porcine snout and ears, zero overlaid text/watermarks).", "ecosystem_source": "/Users/kuchimac/Desktop/kuchiuyas.com/public/api/ecosystem_audit.php", "ecosystem_nodes": ["https://kuchiuyas.com/", "https://porno.kuchiuyas.com/", "https://civitai.kuchiuyas.com/", "https://karapanza.in/", "https://boliviachic.com/", "https://www.panacea-icono.org/", "https://www.apple-war.com/", "https://info.universolife.com/", "https://drtapiavargas.com/", "https://token.drtapiavargas.com/"], "cast": [{"nft_id": "KUCHIUYA-NFT-002", "name": "Alexandros «El Conquistador»", "role": "Vocalista Principal & Ancla de Apertura/Clímax", "png_highres_path": "/Users/kuchimac/Desktop/kuchiuyas.com/06_FUENTE_ECOSISTEMA_KUCHIUYAS/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER/07_MUNDO_ARIPLANTEATER_21_ESTIRPES/Coleccion_Completa_21_Estirpes_PNG_MP4_MP3_ARC3/01_LAMINAS_PNG_ALTA_RESOLUCION/02_Alejandro_Magno_Macedonia.png", "webp_preview_rel": "../public/media/nfts/KUCHIUYA-NFT-002.webp", "visual_traits": "Ojos heterocromáticos (marrón cálido y azul hielo), cabello dorado ondulado, coraza de bronce con león dorado y capa púrpura real, hocico y orejas porcinas hiperrealistas."}, {"nft_id": "KUCHIUYA-NFT-000", "name": "Fray Lorenzo de Porsuinus", "role": "Puentes Melódicos & Arpegios Cristalinos", "png_highres_path": "/Users/kuchimac/Desktop/kuchiuyas.com/06_FUENTE_ECOSISTEMA_KUCHIUYAS/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER/07_MUNDO_ARIPLANTEATER_21_ESTIRPES/Coleccion_Completa_21_Estirpes_PNG_MP4_MP3_ARC3/01_LAMINAS_PNG_ALTA_RESOLUCION/00_Fray_Lorenzo_Toscana.png", "webp_preview_rel": "../public/media/nfts/KUCHIUYA-NFT-000.webp", "visual_traits": "Hábito oscuro franciscano, rostro porcino sereno y expresivo bañado en luz de candelabro barroco."}, {"nft_id": "KUCHIUYA-NFT-007", "name": "Pachacútec Andino", "role": "Pulso Tribal, Toms y Bajo Ancestral", "png_highres_path": "/Users/kuchimac/Desktop/kuchiuyas.com/06_FUENTE_ECOSISTEMA_KUCHIUYAS/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER/07_MUNDO_ARIPLANTEATER_21_ESTIRPES/Coleccion_Completa_21_Estirpes_PNG_MP4_MP3_ARC3/01_LAMINAS_PNG_ALTA_RESOLUCION/07_Inca_Pachacutec_Andina.png", "webp_preview_rel": "../public/media/nfts/KUCHIUYA-NFT-007.webp", "visual_traits": "Atavío imperial andino dorado y carmesí, rostro porcino escultórico con porte ceremonial."}, {"nft_id": "KUCHIUYA-NFT-005", "name": "Kuchi-Lee «Dragón de Una Pulgada»", "role": "Cortes Cinéticos, Drops & Vocoder", "png_highres_path": "/Users/kuchimac/Desktop/kuchiuyas.com/06_FUENTE_ECOSISTEMA_KUCHIUYAS/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER/07_MUNDO_ARIPLANTEATER_21_ESTIRPES/Coleccion_Completa_21_Estirpes_PNG_MP4_MP3_ARC3/01_LAMINAS_PNG_ALTA_RESOLUCION/05_Bruce_Lee_Cantonesa.png", "webp_preview_rel": "../public/media/nfts/KUCHIUYA-NFT-005.webp", "visual_traits": "Traje marcial oscuro con ribetes dorados, mirada concentrada y gesticulación veloz de cinco dedos."}, {"nft_id": "KUCHIUYA-NFT-001", "name": "Kleópatra «La Pico Vierta» VII", "role": "Vocalista Femenina Seductora & Coro II", "png_highres_path": "/Users/kuchimac/Desktop/kuchiuyas.com/06_FUENTE_ECOSISTEMA_KUCHIUYAS/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER/07_MUNDO_ARIPLANTEATER_21_ESTIRPES/Coleccion_Completa_21_Estirpes_PNG_MP4_MP3_ARC3/01_LAMINAS_PNG_ALTA_RESOLUCION/01_Cleopatra_VII_Egipto.png", "webp_preview_rel": "../public/media/nfts/KUCHIUYA-NFT-001.webp", "visual_traits": "Diadema de cobra dorada, ojos verde-ámbar con kohl dramático, collar de lapislázuli y oro, túnica lino-dorada."}, {"nft_id": "KUCHIUYA-NFT-011", "name": "El Libertador «Bivoras Molin»", "role": "Voz Masculina Grave & Manifiesto Final", "png_highres_path": "/Users/kuchimac/Desktop/kuchiuyas.com/06_FUENTE_ECOSISTEMA_KUCHIUYAS/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER/07_MUNDO_ARIPLANTEATER_21_ESTIRPES/Coleccion_Completa_21_Estirpes_PNG_MP4_MP3_ARC3/01_LAMINAS_PNG_ALTA_RESOLUCION/11_Simon_Bolivar_Libertador.png", "webp_preview_rel": "../public/media/nfts/KUCHIUYA-NFT-011.webp", "visual_traits": "Uniforme azul marino con laureles bordados en oro, charreteras doradas, manto carmesí sobre fondo andino nevado."}, {"nft_id": "KUCHIUYA-NFT-010", "name": "Frida de Khando", "role": "Vocalista Principal Coro I en Español", "png_highres_path": "/Users/kuchimac/Desktop/kuchiuyas.com/06_FUENTE_ECOSISTEMA_KUCHIUYAS/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER/07_MUNDO_ARIPLANTEATER_21_ESTIRPES/Coleccion_Completa_21_Estirpes_PNG_MP4_MP3_ARC3/01_LAMINAS_PNG_ALTA_RESOLUCION/10_Frida_Kahlo_Mestiza.png", "webp_preview_rel": "../public/media/nfts/KUCHIUYA-NFT-010.webp", "visual_traits": "Corona floral de bugambilias fucsia y cempasúchil, huipil negro bordado, rebozo carmesí, labios rojos intensos en patio azul cobalto."}], "scenes": [{"id": "S01", "start_sec": 0.0, "end_sec": 13.0, "timecode": "00:00.00 - 00:13.00", "bars": "Compases 1–8 (Intro)", "energy_rms": 0.058, "section_name": "Intro Ceremonial & Llamado del Eco", "vocalist_name": "Alexandros «El Conquistador»", "nft_id": "KUCHIUYA-NFT-002", "png_highres_path": "/Users/kuchimac/Desktop/kuchiuyas.com/06_FUENTE_ECOSISTEMA_KUCHIUYAS/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER/07_MUNDO_ARIPLANTEATER_21_ESTIRPES/Coleccion_Completa_21_Estirpes_PNG_MP4_MP3_ARC3/01_LAMINAS_PNG_ALTA_RESOLUCION/02_Alejandro_Magno_Macedonia.png", "webp_preview_rel": "../public/media/nfts/KUCHIUYA-NFT-002.webp", "lyric_exact": "Aquí yo sea y sentado de este segundo... el sobresaliente, el pa' servir mis ojos.", "camera_zoom_cue": "Push-in lento (1.00x -> 1.24x) hacia la mirada heterocromática (marrón / azul hielo) y el hocico respirando en pausa solemne antes del primer arpegio.", "ecosystem_motif": "Estandarte imperial de kuchiuyas.com al atardecer dorado; apertura canónica de las 21 Estirpes.", "flow_prompt_en": "Hyper-realistic 4K live-action cinema close-up anchored strictly to the attached portrait of the upright bipedal humanoid pig warrior Alexandros (heterochromatic brown and ice-blue eyes, golden wavy hair, realistic pink pig snout and backlit translucent pig ears, bronze lion breastplate and deep purple cloak). Slow ceremonial camera push-in toward his intense gaze and nostrils while speaking the opening spoken lines with subtle realistic mouth/snout articulation and breathing. Golden sunset rim lighting on banners in an open plain, shallow 85mm depth of field. Strictly solo character, zero text, zero watermarks, no quadruped boars, no human faces without pig snout.", "flow_music_cue": "Dejar pista pura original (sin añadir capas para preservar la respiración inicial)."}, {"id": "S02", "start_sec": 13.0, "end_sec": 26.0, "timecode": "00:13.00 - 00:26.00", "bars": "Compases 9–15 (Arpegio)", "energy_rms": 0.053, "section_name": "Arpegio Cristalino de Despertar", "vocalist_name": "Fray Lorenzo de Porsuinus", "nft_id": "KUCHIUYA-NFT-000", "png_highres_path": "/Users/kuchimac/Desktop/kuchiuyas.com/06_FUENTE_ECOSISTEMA_KUCHIUYAS/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER/07_MUNDO_ARIPLANTEATER_21_ESTIRPES/Coleccion_Completa_21_Estirpes_PNG_MP4_MP3_ARC3/01_LAMINAS_PNG_ALTA_RESOLUCION/00_Fray_Lorenzo_Toscana.png", "webp_preview_rel": "../public/media/nfts/KUCHIUYA-NFT-000.webp", "lyric_exact": "[Arpegio de campana/synth cristalino marcando pulso 140 BPM en silencio vocal]", "camera_zoom_cue": "Zoom suave a cejas y ojos reflexivos sincronizado con cada arpegio descendente; mano humana de cinco dedos elevándose lentamente al ritmo de las campanillas.", "ecosystem_motif": "Códice filosófico de Ariplanteater (naces minipig, el tiempo revela tu esencia).", "flow_prompt_en": "Hyper-realistic 4K live-action studio portrait anchored strictly to the attached image of upright bipedal humanoid pig Fray Lorenzo (realistic porcine snout and pig ears, thoughtful eyes, dark monastic robe). Smooth slow push-in toward his eyes and brow as warm golden candlelight flickers in sync with crystalline arpeggio chimes, lifting one expressive five-finger humanoid hand slowly. 50mm cinema lens, rich Baroque shadows, zero text, zero watermarks, no quadruped boars.", "flow_music_cue": "Mantener arpegio limpio original; opcional reforzar sub-bajo sutil al final del compás 15."}, {"id": "S03", "start_sec": 26.0, "end_sec": 40.0, "timecode": "00:26.00 - 00:40.00", "bars": "Compases 16–23 (Entrada Beat)", "energy_rms": 0.117, "section_name": "Entrada de Percusión Tribal & Antemano Vocal", "vocalist_name": "Pachacútec Andino", "nft_id": "KUCHIUYA-NFT-007", "png_highres_path": "/Users/kuchimac/Desktop/kuchiuyas.com/06_FUENTE_ECOSISTEMA_KUCHIUYAS/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER/07_MUNDO_ARIPLANTEATER_21_ESTIRPES/Coleccion_Completa_21_Estirpes_PNG_MP4_MP3_ARC3/01_LAMINAS_PNG_ALTA_RESOLUCION/07_Inca_Pachacutec_Andina.png", "webp_preview_rel": "../public/media/nfts/KUCHIUYA-NFT-007.webp", "lyric_exact": "Create a high-energy, beats-and-bold Spanish-language anthem with strong rhythmic drive and futuristic tribal vibes...", "camera_zoom_cue": "Micro-zooms rítmicos en cada primer beat del compás (1.71s) hacia el hocico y ojos firmes; gesticulación majestuosa de hombros y mano marcando el compás 140 BPM.", "ecosystem_motif": "Raíz andina y poder ceremonial de Bolivia Chic y Panacea Ícono.", "flow_prompt_en": "Hyper-realistic 4K live-action medium close-up anchored strictly to the attached portrait of upright bipedal humanoid pig Inca Pachacutec (realistic pig snout and porcine ears, royal Andean gold and crimson headdress, sculpted jaw). Confident rhythmic head nods and expressive five-finger hand gestures locked to a 140 BPM tribal drum pulse, natural vocalization lip-sync with commanding gaze into camera. Volumetric golden rim light over misty Andean stone plaza, crisp cinema photography, zero text, zero watermarks.", "flow_music_cue": "Capa opcional en Flow Music: toms andinos con golpe seco a 140 BPM."}, {"id": "S04", "start_sec": 40.0, "end_sec": 56.0, "timecode": "00:40.00 - 00:56.00", "bars": "Compases 24–33 (Verso Groove)", "energy_rms": 0.16, "section_name": "Verso Electropop & Bajo Analógico (Alexandros)", "vocalist_name": "Alexandros «El Conquistador»", "nft_id": "KUCHIUYA-NFT-002", "png_highres_path": "/Users/kuchimac/Desktop/kuchiuyas.com/06_FUENTE_ECOSISTEMA_KUCHIUYAS/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER/07_MUNDO_ARIPLANTEATER_21_ESTIRPES/Coleccion_Completa_21_Estirpes_PNG_MP4_MP3_ARC3/01_LAMINAS_PNG_ALTA_RESOLUCION/02_Alejandro_Magno_Macedonia.png", "webp_preview_rel": "../public/media/nfts/KUCHIUYA-NFT-002.webp", "lyric_exact": "...cinematic synth lead with vibrant analog basslines, punchy tribal percussions, syncopated electronic rhythms... tempo 140 BPM designed for dancing... like a crypto awakening on the dance floor.", "camera_zoom_cue": "Zoom dinámico alternado (1.05x -> 1.32x) centrado en la boca, hocico y cejas de Alexandros mientras articula cada sílaba rápida; destello dorado sobre el león de la coraza en cada redoble.", "ecosystem_motif": "Despertar cripto-artístico de kuchiuyas.com y civitai.kuchiuyas.com.", "flow_prompt_en": "Hyper-realistic 4K live-action close-up anchored strictly to the attached portrait of upright bipedal humanoid pig Alexandros (heterochromatic eyes, realistic pig snout and ears, bronze lion armor and purple cloak). Dynamic camera push-in zooming closer onto his expressive gaze and articulate mouth/snout lip-sync during high-energy 140 BPM beat, emphatic five-finger hand gestures matching syncopated percussion. Golden and jade rim highlights, 4K cinema realism, zero text, zero watermarks.", "flow_music_cue": "Sincronizar cortes visuales exactamente en los segundos 40.0, 46.8 y 53.7."}, {"id": "S05", "start_sec": 56.0, "end_sec": 68.0, "timecode": "00:56.00 - 01:08.00", "bars": "Compases 34–40 (Puente Vocoder Web3)", "energy_rms": 0.12, "section_name": "Puente Glitch & Vocoder Web3", "vocalist_name": "Kuchi-Lee «Dragón de Una Pulgada»", "nft_id": "KUCHIUYA-NFT-005", "png_highres_path": "/Users/kuchimac/Desktop/kuchiuyas.com/06_FUENTE_ECOSISTEMA_KUCHIUYAS/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER/07_MUNDO_ARIPLANTEATER_21_ESTIRPES/Coleccion_Completa_21_Estirpes_PNG_MP4_MP3_ARC3/01_LAMINAS_PNG_ALTA_RESOLUCION/05_Bruce_Lee_Cantonesa.png", "webp_preview_rel": "../public/media/nfts/KUCHIUYA-NFT-005.webp", "lyric_exact": "Add glitchy sound effects like wallet connection beeps, coin drops, and blockchain transaction FX. Include vocoder-style robotic backing vocals... futuristic Web3 ambiance.", "camera_zoom_cue": "Cortes de zoom staccato cada 2 beats (0.857s) enfocados en mirada intensa y movimiento quirúrgico de dedos; reflejos cian/oro Web3 en pupilas.", "ecosystem_motif": "Infraestructura blockchain y pagos creativos de token.drtapiavargas.com y karapanza.in.", "flow_prompt_en": "Hyper-realistic 4K live-action close-up anchored strictly to the attached image of upright bipedal humanoid pig martial artist Kuchi-Lee (realistic porcine snout and ears, sharp focused eyes, dark martial tunic). Crisp beat-locked camera punch-ins onto his focused eyes and fast five-finger hand gestures synced to sharp futuristic synth pulses, precise lip-sync articulation. Emerald and warm gold cyber-Baroque studio lighting, zero overlaid UI or text, zero watermarks.", "flow_music_cue": "Opcional Flow Music: micro-efectos vocoder sin cubrir la voz original."}, {"id": "S06", "start_sec": 68.0, "end_sec": 75.0, "timecode": "01:08.00 - 01:15.00", "bars": "Compases 41–44 (Subida Pre-Drop 1)", "energy_rms": 0.17, "section_name": "Riser de Tensión hacia Drop 1", "vocalist_name": "Alexandros «El Conquistador»", "nft_id": "KUCHIUYA-NFT-002", "png_highres_path": "/Users/kuchimac/Desktop/kuchiuyas.com/06_FUENTE_ECOSISTEMA_KUCHIUYAS/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER/07_MUNDO_ARIPLANTEATER_21_ESTIRPES/Coleccion_Completa_21_Estirpes_PNG_MP4_MP3_ARC3/01_LAMINAS_PNG_ALTA_RESOLUCION/02_Alejandro_Magno_Macedonia.png", "webp_preview_rel": "../public/media/nfts/KUCHIUYA-NFT-002.webp", "lyric_exact": "[Redoble ascendente de sintetizador y batería hacia la explosión del 01:15]", "camera_zoom_cue": "Dolly zoom acelerado (1.00x -> 1.45x) terminando en primerísimo plano extremo de los dos ojos distintos de Alexandros y contracción de ceño justo al golpe de 01:15.", "ecosystem_motif": "Tensión de mercado y ruptura del monopolio financiero (apple-war.com).", "flow_prompt_en": "Hyper-realistic 4K live-action extreme close-up anchored strictly to the attached portrait of upright bipedal humanoid pig Alexandros. Continuous smooth accelerating dolly push-in ending tightly on his heterochromatic eyes and upper porcine snout as wind whips his golden hair and purple cloak during a dramatic musical build-up. Intense eyebrow contraction and fierce inhale before the drop, dramatic golden backlight, zero text, zero watermarks.", "flow_music_cue": "Respetar corte exacto a 75.00s para máxima pegada del Drop 1."}, {"id": "S07", "start_sec": 75.0, "end_sec": 88.0, "timecode": "01:15.00 - 01:28.00", "bars": "Compases 45–52 (DROP 1)", "energy_rms": 0.223, "section_name": "DROP 1 · Explosión Rítmica 140 BPM", "vocalist_name": "Kuchi-Lee «Dragón de Una Pulgada»", "nft_id": "KUCHIUYA-NFT-005", "png_highres_path": "/Users/kuchimac/Desktop/kuchiuyas.com/06_FUENTE_ECOSISTEMA_KUCHIUYAS/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER/07_MUNDO_ARIPLANTEATER_21_ESTIRPES/Coleccion_Completa_21_Estirpes_PNG_MP4_MP3_ARC3/01_LAMINAS_PNG_ALTA_RESOLUCION/05_Bruce_Lee_Cantonesa.png", "webp_preview_rel": "../public/media/nfts/KUCHIUYA-NFT-005.webp", "lyric_exact": "[Drop instrumental potente: bombo + bajo analógico + percusión tribal a máxima energía]", "camera_zoom_cue": "Movimiento de cámara enérgico sincronizado al bombo cada 0.4286s; baile de torso superior, giro de hombros y expresión victoriosa en close-up medio.", "ecosystem_motif": "Reserva energética de Panacea Ícono (panacea-icono.org) en pista nocturna.", "flow_prompt_en": "Hyper-realistic 4K live-action medium close-up anchored strictly to the attached image of upright bipedal humanoid pig Kuchi-Lee dancing powerfully to an explosive 140 BPM electro-tribal drop. Tight rhythmic shoulder grooves, confident smile and sharp five-finger hand flourishes synced to heavy kick drums, subtle kinetic camera bounce and warm-gold versus obsidian strobe rim lighting. Pure live-action photography realism, zero text, zero watermarks.", "flow_music_cue": "Pista original al 100% de ganancia."}, {"id": "S08", "start_sec": 88.0, "end_sec": 100.0, "timecode": "01:28.00 - 01:40.00", "bars": "Compases 53–59 (Voz Femenina)", "energy_rms": 0.118, "section_name": "Cadencia Femenina Seductora (Kleópatra)", "vocalist_name": "Kleópatra «La Pico Vierta» VII", "nft_id": "KUCHIUYA-NFT-001", "png_highres_path": "/Users/kuchimac/Desktop/kuchiuyas.com/06_FUENTE_ECOSISTEMA_KUCHIUYAS/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER/07_MUNDO_ARIPLANTEATER_21_ESTIRPES/Coleccion_Completa_21_Estirpes_PNG_MP4_MP3_ARC3/01_LAMINAS_PNG_ALTA_RESOLUCION/01_Cleopatra_VII_Egipto.png", "webp_preview_rel": "../public/media/nfts/KUCHIUYA-NFT-001.webp", "lyric_exact": "The vocals should alternate between a confident female voice with playful, seductive phrasing...", "camera_zoom_cue": "Enfoque selectivo + zoom sensual lento hacia ojos verde-ámbar delineados y leve sonrisa picaresca del hocico; mano alzándose junto al collar de oro y lapislázuli.", "ecosystem_motif": "Elegancia cultural y moda coleccionable de boliviachic.com.", "flow_prompt_en": "Hyper-realistic 4K live-action close-up anchored strictly to the attached portrait of upright bipedal humanoid pig queen Kleopatra VII (gold cobra diadem, dramatic dark-lined green-amber eyes, realistic pink pig snout and ears, lapis and gold royal collar). Confident playful eyebrow raise and sensual lip-sync phrasing into camera with graceful five-finger hand gesture near her collarbone, smooth slow camera zoom toward her eyes. Warm golden oasis terrace sunset light, 85mm cinema realism, zero text, zero watermarks.", "flow_music_cue": "Dejar brillar la transición de voz femenina original."}, {"id": "S09", "start_sec": 100.0, "end_sec": 112.0, "timecode": "01:40.00 - 01:52.00", "bars": "Compases 60–66 (Voz Masculina)", "energy_rms": 0.163, "section_name": "Respuesta Masculina Revolucionaria (El Libertador)", "vocalist_name": "El Libertador «Bivoras Molin»", "nft_id": "KUCHIUYA-NFT-011", "png_highres_path": "/Users/kuchimac/Desktop/kuchiuyas.com/06_FUENTE_ECOSISTEMA_KUCHIUYAS/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER/07_MUNDO_ARIPLANTEATER_21_ESTIRPES/Coleccion_Completa_21_Estirpes_PNG_MP4_MP3_ARC3/01_LAMINAS_PNG_ALTA_RESOLUCION/11_Simon_Bolivar_Libertador.png", "webp_preview_rel": "../public/media/nfts/KUCHIUYA-NFT-011.webp", "lyric_exact": "...and a powerful male voice delivering chant-like responses. Include harmonic hooks and group choruses that sound like a revolutionary movement.", "camera_zoom_cue": "Contrapicado heroico con zoom firme hacia los ojos oscuros y hocico; puño y mano de cinco dedos marcando los golpes de arenga.", "ecosystem_motif": "Resistencia libertaria contra monopolios (apple-war.com) y soberanía digital.", "flow_prompt_en": "Hyper-realistic 4K live-action close-up anchored strictly to the attached portrait of upright bipedal humanoid pig El Libertador (navy and gold embroidered military collar, crimson sash, snowy Andean mountain backdrop, realistic porcine snout and backlit pig ears). Heroic camera push-in from low angle while delivering powerful chant-like vocals with intense brow and assertive five-finger fist gesture locked to the drum cadence. Crisp daylight golden rim light, cinema realism, zero text, zero watermarks.", "flow_music_cue": "Mantener coro grupal original en todo su peso."}, {"id": "S10", "start_sec": 112.0, "end_sec": 120.0, "timecode": "01:52.00 - 02:00.00", "bars": "Compases 67–70 (Pre-Coro Español)", "energy_rms": 0.108, "section_name": "Proclamación de Marcas Web3 & Pausa 02:00", "vocalist_name": "Alexandros «El Conquistador»", "nft_id": "KUCHIUYA-NFT-002", "png_highres_path": "/Users/kuchimac/Desktop/kuchiuyas.com/06_FUENTE_ECOSISTEMA_KUCHIUYAS/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER/07_MUNDO_ARIPLANTEATER_21_ESTIRPES/Coleccion_Completa_21_Estirpes_PNG_MP4_MP3_ARC3/01_LAMINAS_PNG_ALTA_RESOLUCION/02_Alejandro_Magno_Macedonia.png", "webp_preview_rel": "../public/media/nfts/KUCHIUYA-NFT-002.webp", "lyric_exact": "The lyrics should reference the Kuchiuyas, their Kuchicoin, Panas Token, and Kirkuncho portrayed as a figure of firepower in rebellion.", "camera_zoom_cue": "Zoom tenso hasta primer plano de ojos y sonrisa decidida; congelamiento limpio en la respiración dramática justo antes del estallido en español a las 02:00.", "ecosystem_motif": "Mención directa on-track a Kuchiuyas, Kuchicoin, Panas Token y Quirquincho (kuchiuyas.com).", "flow_prompt_en": "Hyper-realistic 4K live-action close-up anchored strictly to the attached portrait of upright bipedal humanoid pig Alexandros. Steady confident camera push-in capturing his crisp vocal articulation and knowing smirk, raising five-finger hand slightly before holding gaze still in anticipation of the Spanish chorus drop. Baroque gold and obsidian highlights, 4K cinema realism, zero text, zero watermarks.", "flow_music_cue": "Respetar corte de respiración en 119.5–120.0s."}, {"id": "S11", "start_sec": 120.0, "end_sec": 134.0, "timecode": "02:00.00 - 02:14.00", "bars": "Compases 71–78 (CORO I ESPAÑOL)", "energy_rms": 0.164, "section_name": "CORO I · «¡Kuchiuyas en la pista, fuego en la blockchain!»", "vocalist_name": "Frida de Khando", "nft_id": "KUCHIUYA-NFT-010", "png_highres_path": "/Users/kuchimac/Desktop/kuchiuyas.com/06_FUENTE_ECOSISTEMA_KUCHIUYAS/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER/07_MUNDO_ARIPLANTEATER_21_ESTIRPES/Coleccion_Completa_21_Estirpes_PNG_MP4_MP3_ARC3/01_LAMINAS_PNG_ALTA_RESOLUCION/10_Frida_Kahlo_Mestiza.png", "webp_preview_rel": "../public/media/nfts/KUCHIUYA-NFT-010.webp", "lyric_exact": "¡Kuchiuyas en la pista, fuego en la blockchain! ¡Panas en la wallet, Kirkancho no se cae!", "camera_zoom_cue": "Primerísimo plano vibrante sobre labios carmesí, hocico y cejas expresivas cantando el coro exacto en español; zoom rítmico por frase + gesticulación apasionada frente a muro azul cobalto.", "ecosystem_motif": "Identidad latinoamericana de porno.kuchiuyas.com, kuchiuyas.com y Panas Token.", "flow_prompt_en": "Hyper-realistic 4K live-action close-up anchored strictly to the attached portrait of upright bipedal humanoid pig artist Frida de Khando (bougainvillea and marigold flower crown, embroidered black huipil, crimson shawl, red lipstick, realistic pig snout and ears, cobalt-blue courtyard backdrop). Passionate lip-sync singing in Spanish with fierce expressive eyes and rhythmic five-finger hand choreography matching the 140 BPM chorus. Vibrant natural sunlight and warm gold contrast, zero text, zero watermarks.", "flow_music_cue": "Coro estrella ideal también para extraer corte Reel 9:16."}, {"id": "S12", "start_sec": 134.0, "end_sec": 146.0, "timecode": "02:14.00 - 02:26.00", "bars": "Compases 79–85 (Interludio Marimba)", "energy_rms": 0.095, "section_name": "Interludio Melódico de Marimba & Acero", "vocalist_name": "Fray Lorenzo de Porsuinus", "nft_id": "KUCHIUYA-NFT-000", "png_highres_path": "/Users/kuchimac/Desktop/kuchiuyas.com/06_FUENTE_ECOSISTEMA_KUCHIUYAS/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER/07_MUNDO_ARIPLANTEATER_21_ESTIRPES/Coleccion_Completa_21_Estirpes_PNG_MP4_MP3_ARC3/01_LAMINAS_PNG_ALTA_RESOLUCION/00_Fray_Lorenzo_Toscana.png", "webp_preview_rel": "../public/media/nfts/KUCHIUYA-NFT-000.webp", "lyric_exact": "[Solo rítmico de percusión melódica/marimba sin voz preparando el segundo coro en español]", "camera_zoom_cue": "Plano detalle suave recorriendo mirada y perfil del hocico en compás de espera; leve inclinación de cabeza en cada acento de marimba.", "ecosystem_motif": "Consola omnicanal y pausa táctica de info.universolife.com.", "flow_prompt_en": "Hyper-realistic 4K live-action close-up anchored strictly to the attached portrait of upright bipedal humanoid pig Fray Lorenzo. Smooth orbital camera drift and subtle push-in onto his wise eyes and porcine snout as he listens calmly and nods softly to melodic marimba percussion. Candlelit Baroque stone monastery backdrop, zero text, zero watermarks.", "flow_music_cue": "Pausa dinámica limpia antes del Coro II."}, {"id": "S13", "start_sec": 146.0, "end_sec": 155.0, "timecode": "02:26.00 - 02:35.00", "bars": "Compases 86–91 (CORO II ESPAÑOL)", "energy_rms": 0.138, "section_name": "CORO II · «¡En el bloque candela, el sistema ya se pela!»", "vocalist_name": "Kleópatra «La Pico Vierta» VII", "nft_id": "KUCHIUYA-NFT-001", "png_highres_path": "/Users/kuchimac/Desktop/kuchiuyas.com/06_FUENTE_ECOSISTEMA_KUCHIUYAS/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER/07_MUNDO_ARIPLANTEATER_21_ESTIRPES/Coleccion_Completa_21_Estirpes_PNG_MP4_MP3_ARC3/01_LAMINAS_PNG_ALTA_RESOLUCION/01_Cleopatra_VII_Egipto.png", "webp_preview_rel": "../public/media/nfts/KUCHIUYA-NFT-001.webp", "lyric_exact": "En el bloque candela, el sistema ya se pela, tengo Panas en mi app y Kirkancho con la vela...", "camera_zoom_cue": "Zoom veloz a los ojos delineados y movimiento picaresco de hombros y mano señalando a cámara en «tengo Panas en mi app».", "ecosystem_motif": "Uso real de Panas en app y comercio de karapanza.in + drtapiavargas.com.", "flow_prompt_en": "Hyper-realistic 4K live-action close-up anchored strictly to the attached portrait of upright bipedal humanoid pig queen Kleopatra VII. Dynamic camera zoom-in as she sings energetically in Spanish with playful confident smirk, pointing gracefully toward lens with five-finger hand on the downbeat. Torchlight and golden highlights flickering across gold cobra crown, 4K cinema realism, zero text, zero watermarks.", "flow_music_cue": "Alternar corte rápido con Frida (KUCHIUYA-NFT-010) si grabas toma B."}, {"id": "S14", "start_sec": 155.0, "end_sec": 163.0, "timecode": "02:35.00 - 02:43.00", "bars": "Compases 92–95 (Arenga Pre-Clímax)", "energy_rms": 0.095, "section_name": "Ascenso Épico · «Digital Nation Rising Up»", "vocalist_name": "El Libertador «Bivoras Molin»", "nft_id": "KUCHIUYA-NFT-011", "png_highres_path": "/Users/kuchimac/Desktop/kuchiuyas.com/06_FUENTE_ECOSISTEMA_KUCHIUYAS/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER/07_MUNDO_ARIPLANTEATER_21_ESTIRPES/Coleccion_Completa_21_Estirpes_PNG_MP4_MP3_ARC3/01_LAMINAS_PNG_ALTA_RESOLUCION/11_Simon_Bolivar_Libertador.png", "webp_preview_rel": "../public/media/nfts/KUCHIUYA-NFT-011.webp", "lyric_exact": "Make the production feel cinematic and intense, energetic and tribal, like a Web3 anthem for a digital nation rising up.", "camera_zoom_cue": "Zoom ascendente sostenido hacia ceño firme mientras entra el redoble de tambores hacia 02:43.", "ecosystem_motif": "Nación digital emergente de los 10 nodos auditados en ecosystem_audit.php.", "flow_prompt_en": "Hyper-realistic 4K live-action close-up anchored strictly to the attached portrait of upright bipedal humanoid pig El Libertador. Determined camera push-in toward his steady piercing eyes as wind sweeps crimson sash over gold lapels, speaking with authoritative cadence right before the 02:43 climax. Crisp Andean mountain sunlight, zero text, zero watermarks.", "flow_music_cue": "Dejar el redoble ascendente sin compresión extra."}, {"id": "S15", "start_sec": 163.0, "end_sec": 188.5, "timecode": "02:43.00 - 03:08.50", "bars": "Compases 96–110 (CLÍMAX MÁXIMO)", "energy_rms": 0.246, "section_name": "CLÍMAX TECNO-TRIBAL · Bajo Moog & Coro Total", "vocalist_name": "Alexandros «El Conquistador» (relevo Frida / Kleópatra)", "nft_id": "KUCHIUYA-NFT-002", "png_highres_path": "/Users/kuchimac/Desktop/kuchiuyas.com/06_FUENTE_ECOSISTEMA_KUCHIUYAS/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER/07_MUNDO_ARIPLANTEATER_21_ESTIRPES/Coleccion_Completa_21_Estirpes_PNG_MP4_MP3_ARC3/01_LAMINAS_PNG_ALTA_RESOLUCION/02_Alejandro_Magno_Macedonia.png", "webp_preview_rel": "../public/media/nfts/KUCHIUYA-NFT-002.webp", "lyric_exact": "Elemento técnico o efecto, percusión toms tribales, claps electrónicos, bajo analógico estilo Moog funky... voz femenina sexy con delay, voz masculina grave tipo coro tribal techno.", "camera_zoom_cue": "Máxima intensidad visual (RMS 0.246): micro-pulsos de cámara sincronizados cada compás (1.714s), zoom cerrado a ojos y gesticulación vibrante; puedes alternar en edición los clips B de Frida (010) y Kleópatra (001) en cada frase.", "ecosystem_motif": "Convergencia total del ecosistema (kuchiuyas.com, civitai.kuchiuyas.com, token.drtapiavargas.com, panacea-icono.org).", "flow_prompt_en": "Hyper-realistic 4K live-action high-energy climax shot anchored strictly to the attached portrait of upright bipedal humanoid pig Alexandros. Electrifying beat-locked upper-body dance groove and powerful rhythmic vocalization synced to 140 BPM tribal techno percussion, dynamic camera push-ins and rhythmic golden-amber versus obsidian strobe lighting reflecting off bronze armor. Intense charisma, zero text, zero watermarks, no quadruped boars.", "flow_music_cue": "Opcional en Flow Music: reforzar coro grave tribal sobre el clímax solo para versión extendida."}, {"id": "S16", "start_sec": 188.5, "end_sec": 207.24, "timecode": "03:08.50 - 03:27.24", "bars": "Compases 111–121 (Coda Final)", "energy_rms": 0.13, "section_name": "Coda Final · Remate 03:16 & Desvanecimiento", "vocalist_name": "Alexandros «El Conquistador»", "nft_id": "KUCHIUYA-NFT-002", "png_highres_path": "/Users/kuchimac/Desktop/kuchiuyas.com/06_FUENTE_ECOSISTEMA_KUCHIUYAS/00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER/07_MUNDO_ARIPLANTEATER_21_ESTIRPES/Coleccion_Completa_21_Estirpes_PNG_MP4_MP3_ARC3/01_LAMINAS_PNG_ALTA_RESOLUCION/02_Alejandro_Magno_Macedonia.png", "webp_preview_rel": "../public/media/nfts/KUCHIUYA-NFT-002.webp", "lyric_exact": "[Remate instrumental de 4 compases en 03:16-03:22 y arpegio final descendente hasta silencio en 03:27.24]", "camera_zoom_cue": "Golpe final de intensidad en 03:16 seguido de retroceso majestuoso (1.28x -> 1.00x) manteniendo la mirada heterocromática serena hasta fundido a negro en 03:27.", "ecosystem_motif": "Sello de cierre oficial Los Kuchiuyas · Ariplanteater (kuchiuyas.com).", "flow_prompt_en": "Hyper-realistic 4K live-action closing shot anchored strictly to the attached portrait of upright bipedal humanoid pig Alexandros. Sharp confident nod on the final drum hit followed by a slow majestic camera pull-back as golden sunset dust settles around his bronze armor and purple cloak, holding a calm knowing gaze into camera until fade out. Cinema 85mm depth of field, zero text, zero watermarks.", "flow_music_cue": "Respetar caída natural y cola cristalina del MP3 original."}]};
+    const STORAGE_KEY = 'kuchiuya_spanish_dance_done_v1';
+    const audio = document.getElementById('masterAudio');
+    let activeSceneId = TIMELINE.scenes[0].id;
+    let cooldownSec = 90;
+    let cooldownTimer = null;
+
+    function loadDoneMap() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}') || {};
+      } catch {
+        return {};
+      }
+    }
+
+    function saveDoneMap(map) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(map));
+      } catch {}
+    }
+
+    function showToast(msg) {
+      const box = document.getElementById('toastBox');
+      box.textContent = msg;
+      box.style.display = 'block';
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => { box.style.display = 'none'; }, 2400);
+    }
+
+    async function copyText(txt, label) {
+      try {
+        await navigator.clipboard.writeText(txt);
+        showToast(label || 'Copiado al portapapeles');
+      } catch {
+        prompt('Copia manualmente:', txt);
+      }
+    }
+
+    function formatClock(sec) {
+      const m = Math.floor(sec / 60);
+      const s = (sec % 60).toFixed(2).padStart(5, '0');
+      return `${String(m).padStart(2, '0')}:${s}`;
+    }
+
+    function updateProgressUI() {
+      const done = loadDoneMap();
+      const count = TIMELINE.scenes.filter((sc) => Boolean(done[sc.id])).length;
+      document.getElementById('progressLabel').textContent = `${count} / ${TIMELINE.scenes.length} clips listos`;
+      document.getElementById('progressFill').style.width = `${Math.round((count / TIMELINE.scenes.length) * 100)}%`;
+      document.querySelectorAll('.scene-card').forEach((el) => {
+        el.classList.toggle('done-scene', Boolean(done[el.dataset.sceneId]));
+      });
+    }
+
+    function updateActiveScene(sc) {
+      if (!sc) return;
+      activeSceneId = sc.id;
+      document.getElementById('liveSceneId').textContent = sc.id;
+      document.getElementById('liveNftId').textContent = sc.nft_id;
+      document.getElementById('liveTimecode').textContent = sc.timecode;
+      document.getElementById('liveVocalist').textContent = sc.vocalist_name;
+      document.getElementById('liveLyric').textContent = sc.lyric_exact;
+      document.getElementById('liveZoom').textContent = sc.camera_zoom_cue;
+      document.getElementById('liveEco').textContent = sc.ecosystem_motif;
+      document.getElementById('liveImg').src = sc.webp_preview_rel;
+      document.querySelectorAll('.scene-card').forEach((el) => {
+        el.classList.toggle('active-scene', el.dataset.sceneId === sc.id);
+      });
+    }
+
+    function renderScenes() {
+      const done = loadDoneMap();
+      const container = document.getElementById('scenesContainer');
+      container.innerHTML = '';
+      TIMELINE.scenes.forEach((sc) => {
+        const dur = (sc.end_sec - sc.start_sec).toFixed(2);
+        const card = document.createElement('article');
+        card.className = 'card scene-card';
+        card.dataset.sceneId = sc.id;
+        card.innerHTML = `
+          <div class="scene-thumb">
+            <img src="${sc.webp_preview_rel}" alt="${sc.vocalist_name}" />
+          </div>
+          <div>
+            <div class="scene-head">
+              <div>
+                <span class="pill">${sc.id}</span>
+                <span class="pill pill-jade">${sc.nft_id}</span>
+                <strong>${sc.section_name}</strong>
+              </div>
+              <span class="mono" style="font-size:0.84rem;color:var(--gold-bright);">${sc.timecode} (${dur}s) · ${sc.bars}</span>
+            </div>
+            <p class="meta-line" style="margin-top:0.35rem;"><strong>Vocalista:</strong> ${sc.vocalist_name} · <strong>Energía RMS:</strong> ${sc.energy_rms}</p>
+            <div class="lyric-box">${sc.lyric_exact}</div>
+            <p class="meta-line"><strong>Zoom / Expresión / Lip-Sync:</strong> ${sc.camera_zoom_cue}</p>
+            <p class="meta-line"><strong>Ecosistema:</strong> ${sc.ecosystem_motif} · <strong>Flow Music:</strong> ${sc.flow_music_cue}</p>
+            <pre class="prompt-box">${sc.flow_prompt_en}</pre>
+            <div class="scene-actions">
+              <button type="button" class="btn btn-gold" data-play-start="${sc.start_sec}">▶ Ir a este pulso</button>
+              <button type="button" class="btn" data-copy-prompt="${sc.id}">📋 Copiar Prompt Flow</button>
+              <button type="button" class="btn btn-jade" data-copy-png="${sc.id}">📁 Copiar Ruta PNG (${sc.id})</button>
+              <label class="check-pill">
+                <input type="checkbox" data-check-done="${sc.id}" ${done[sc.id] ? 'checked' : ''} />
+                <span>Clip ${sc.id}.mp4 listo</span>
+              </label>
+            </div>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+
+      container.addEventListener('click', (e) => {
+        const jumpBtn = e.target.closest('[data-play-start]');
+        if (jumpBtn) {
+          audio.currentTime = Number(jumpBtn.dataset.playStart);
+          audio.play().catch(() => {});
+          return;
+        }
+        const promptBtn = e.target.closest('[data-copy-prompt]');
+        if (promptBtn) {
+          const sc = TIMELINE.scenes.find((x) => x.id === promptBtn.dataset.copyPrompt);
+          if (sc) copyText(sc.flow_prompt_en, `✓ Prompt ${sc.id} copiado para Google Flow`);
+          return;
+        }
+        const pngBtn = e.target.closest('[data-copy-png]');
+        if (pngBtn) {
+          const sc = TIMELINE.scenes.find((x) => x.id === pngBtn.dataset.copyPng);
+          if (sc) copyText(sc.png_highres_path, `✓ Ruta PNG de ${sc.id} copiada (Cmd+Shift+G en Finder)`);
+        }
+      });
+
+      container.addEventListener('change', (e) => {
+        const cb = e.target.closest('[data-check-done]');
+        if (!cb) return;
+        const map = loadDoneMap();
+        map[cb.dataset.checkDone] = cb.checked;
+        saveDoneMap(map);
+        updateProgressUI();
+      });
+
+      updateProgressUI();
+      updateActiveScene(TIMELINE.scenes[0]);
+    }
+
+    function tickSync() {
+      const t = audio.currentTime || 0;
+      document.getElementById('clockTime').textContent = formatClock(t);
+
+      const beatDur = 60.0 / TIMELINE.bpm;
+      const phase = 0.29;
+      const beatTotal = Math.max(0, Math.floor((t - phase) / beatDur));
+      const bar = Math.floor(beatTotal / 4) + 1;
+      const beatInBar = (beatTotal % 4) + 1;
+      document.getElementById('barNum').textContent = String(bar);
+      document.getElementById('beatNum').textContent = String(beatInBar);
+
+      for (let i = 0; i < 4; i++) {
+        const d = document.getElementById(`dot${i}`);
+        if (d) d.classList.toggle('on', !audio.paused && i === beatInBar - 1);
+      }
+
+      const currentScene =
+        TIMELINE.scenes.find((sc) => t >= sc.start_sec && t < sc.end_sec) ||
+        TIMELINE.scenes[TIMELINE.scenes.length - 1];
+      if (currentScene && currentScene.id !== activeSceneId) {
+        updateActiveScene(currentScene);
+      }
+      if (!audio.paused) {
+        requestAnimationFrame(tickSync);
+      }
+    }
+
+    audio.addEventListener('play', () => requestAnimationFrame(tickSync));
+    audio.addEventListener('seeked', tickSync);
+    audio.addEventListener('pause', () => {
+      for (let i = 0; i < 4; i++) {
+        const d = document.getElementById(`dot${i}`);
+        if (d) d.classList.remove('on');
+      }
+    });
+
+    document.querySelectorAll('[data-jump]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        audio.currentTime = Number(btn.dataset.jump);
+        audio.play().catch(() => {});
+      });
+    });
+
+    document.getElementById('btnLiveCopyPrompt').addEventListener('click', () => {
+      const sc = TIMELINE.scenes.find((x) => x.id === activeSceneId);
+      if (sc) copyText(sc.flow_prompt_en, `✓ Prompt ${sc.id} copiado para Google Flow`);
+    });
+    document.getElementById('btnLiveCopyPng').addEventListener('click', () => {
+      const sc = TIMELINE.scenes.find((x) => x.id === activeSceneId);
+      if (sc) copyText(sc.png_highres_path, `✓ Ruta PNG de ${sc.id} copiada`);
+    });
+
+    document.getElementById('btnCopyFfmpeg16').addEventListener('click', () => {
+      copyText('cd /Users/kuchimac/Desktop/kuchiuyas.com && python3 scripts/ensamblar_spanish_dance_beatsync.py --format 16:9', '✓ Comando ffmpeg 16:9 copiado');
+    });
+    document.getElementById('btnCopyFfmpeg9').addEventListener('click', () => {
+      copyText('cd /Users/kuchimac/Desktop/kuchiuyas.com && python3 scripts/ensamblar_spanish_dance_beatsync.py --format 9:16', '✓ Comando ffmpeg 9:16 copiado');
+    });
+
+    function renderCooldown() {
+      const el = document.getElementById('cooldownDisplay');
+      if (cooldownSec <= 0) {
+        el.textContent = '✓ Listo para siguiente clip';
+        el.style.color = '#8af7e2';
+      } else {
+        el.textContent = `${cooldownSec}s espera segura`;
+        el.style.color = '#ffd985';
+      }
+    }
+    document.getElementById('btnStartCooldown').addEventListener('click', () => {
+      clearInterval(cooldownTimer);
+      cooldownSec = 90;
+      renderCooldown();
+      cooldownTimer = setInterval(() => {
+        cooldownSec--;
+        renderCooldown();
+        if (cooldownSec <= 0) clearInterval(cooldownTimer);
+      }, 1000);
+    });
+    document.getElementById('btnResetCooldown').addEventListener('click', () => {
+      clearInterval(cooldownTimer);
+      cooldownSec = 90;
+      document.getElementById('cooldownDisplay').textContent = '90s listo';
+    });
+
+    renderScenes();
+  </script>
+</body>
+</html>
