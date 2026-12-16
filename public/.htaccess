@@ -1,4 +1,5 @@
 DirectoryIndex index.html index.php
+ErrorDocument 404 /en-desarrollo.php
 
 <IfModule mod_rewrite.c>
     RewriteEngine On
@@ -6,6 +7,12 @@ DirectoryIndex index.html index.php
     RewriteRule ^(.*)$ https://kuchiuyas.com/$1 [R=301,L]
 
     RewriteRule ^nft/(KUCHIUYA-NFT-[0-9]{3})/?$ /nft.php?id=$1 [L,QSA,NC]
+    RewriteRule ^kuchiavatar/?$ /kuchiavatar/index.html [L,NC]
+    RewriteRule ^(musica|music|kuchimusica|kuchimusic|suno)/?$ /en-desarrollo.php?mod=musica [L,QSA,NC]
+    RewriteRule ^(kuchitv|tv|videos|cine)/?$ /en-desarrollo.php?mod=kuchitv [L,QSA,NC]
+    RewriteRule ^(dao|gobernanza)/?$ /en-desarrollo.php?mod=dao [L,QSA,NC]
+    RewriteRule ^(tienda|shop|marketplace|market)/?$ /en-desarrollo.php?mod=tienda [L,QSA,NC]
+    RewriteRule ^(juegos|duelo|albur)/?$ /en-desarrollo.php?mod=juegos [L,QSA,NC]
 </IfModule>
 
 <IfModule mod_headers.c>
