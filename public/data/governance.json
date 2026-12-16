@@ -51,8 +51,8 @@
       "id": "cultural-compliance",
       "category": "Cumplimiento Editorial",
       "status": "Sátira No Explícita",
-      "title": "Certificación Cultural & Cortafuegos",
-      "detail": "Contenido 100% artístico y satírico (albur picaresco no explícito), declaración explícita de no-valor financiero (non-security) y aislamiento total de archivos privados.",
+      "title": "Certificación Cultural & Caricatura Amigable",
+      "detail": "Tener un avatar Kuchiuya es una caricatura artística normal, simpática y sin ofensa ni ánimo de insultar: une el anagrama + albur ingenioso de tu nombre con tu característica de personalidad Kuchiuya (sátira no explícita y aislamiento estricto de datos privados).",
       "verify_label": "Leer White Paper",
       "verify_url": "/whitepaper.html"
     }
@@ -96,12 +96,13 @@
   ],
   "whitepaper": {
     "subtitle": "Documento Técnico, Filosófico, Multichain y de Seguridad del Ecosistema Los Kuchiuyas",
+    "founding_maxim": "Naces minipig —cerdito adorable— y el tiempo delata lo Kuchiuya que eres y lo que dejas mostrar: tu pecado delata tu cara de Kuchiuya y tu rostro revela tu esencia, celebrada siempre como caricatura artística normal y cero ofensiva mediante el anagrama y albur de tu nombre.",
     "chapters": [
       {
         "num": "01",
         "id": "filosofia",
-        "title": "Tesis Filosófica: Las Tres Edades y la Pirámide del Placer",
-        "body": "En Ariplanteater cada personaje atraviesa tres estadios —Inocencia (Minipig), Conflicto (Cerebro Reptil y máscara social) y Encarnación (revelación del hocico y los colmillos)— para demostrar mediante sátira barroca que el ingenio libre desarma la doble moral."
+        "title": "Fundación y Filosofía del Ecosistema: De Minipig Adorable a tu Rostro Kuchiuya",
+        "body": "El principio de todo el ecosistema nace de una verdad simbólica: naces minipig, cerdito adorable, y el tiempo delata lo Kuchiuya que eres y lo que dejas mostrar; tu pecado delata tu cara de Kuchiuya y tu rostro revela tu esencia a lo largo de las Tres Edades (Inocencia, Conflicto y Encarnación). Lejos de ser un insulto, tener tu avatar Kuchiuya es una caricatura normal, simpática y cero ofensiva que une el anagrama y albur ingenioso de tu nombre con tu característica de personalidad."
       },
       {
         "num": "02",
@@ -130,8 +131,8 @@
       {
         "num": "06",
         "id": "licencias",
-        "title": "Propiedad Intelectual, Cumplimiento Editorial y Cortafuegos",
-        "body": "Todo el catálogo se publica bajo lineamiento de sátira artística no explícita apta para redes públicas. La arquitectura mantiene un cortafuegos estricto que prohíbe mezclar expedientes privados o datos de terceros con el ecosistema creativo."
+        "title": "Propiedad Intelectual, Principio No-Ofensivo y Cortafuegos",
+        "body": "El catálogo nace bajo el principio de caricatura normalizada y festiva (anagrama + albur del nombre según tu personalidad, nunca para insultar ni denigrar), apto para redes públicas bajo sátira no explícita y con cortafuegos absoluto frente a datos privados."
       }
     ]
   },
@@ -156,6 +157,6 @@
       { "step": "KIP-3 · Votación", "desc": "Quórum mínimo del 15% y aprobación con >= 60% ponderado entre ambas cámaras." },
       { "step": "KIP-4 · Ejecución", "desc": "Publicación del resultado, actualización del Manifiesto ARC-3 / JSON y registro en el historial." }
     ],
-    "integrity_veto": "Ninguna propuesta aprobada puede vulnerar el estándar de sátira no explícita, introducir promesas financieras engañosas, exponer datos privados ni desactivar las cabeceras de seguridad del portal."
+    "integrity_veto": "Ninguna propuesta aprobada puede usarse para insultar, denigrar o atacar a personas reales (principio estricto de caricatura amigable: anagrama/albur del nombre + rasgo de personalidad sin ofensa), vulnerar el estándar no explícito, hacer promesas financieras engañosas ni debilitar la seguridad del portal."
   }
 }

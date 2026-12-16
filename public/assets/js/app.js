@@ -193,8 +193,8 @@
         fetchJson('/data/historia.json?v=20261215v2').catch(() => []),
         fetchJson('/data/filosofia.json').catch(() => null),
         fetchJson('/data/multichain.json?v=20261216v1').catch(() => []),
-        fetchJson('/data/governance.json?v=20261216v1').catch(() => null),
-        fetchJson('/data/i18n.json?v=20261216v1').catch(() => ({})),
+        fetchJson('/data/governance.json?v=20261216v3').catch(() => null),
+        fetchJson('/data/i18n.json?v=20261216v2').catch(() => ({})),
       ]);
       state.nfts = nfts;
       state.tracks = tracks;
@@ -1427,6 +1427,7 @@
           <div>
             <span class="eco-tag">WHITE PAPER v${escHtml(g.version)} · ${escHtml(g.updated_at)}</span>
             <h3>${escHtml(g.whitepaper?.subtitle || '')}</h3>
+            ${g.whitepaper?.founding_maxim ? `<p style="margin:0.45rem 0 0;color:var(--gold);font-style:italic;font-size:0.9rem;">«${escHtml(g.whitepaper.founding_maxim)}»</p>` : ''}
           </div>
           <a href="/whitepaper.html" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-gold">Abrir Versión Completa Imprimible (PDF) →</a>
         </div>

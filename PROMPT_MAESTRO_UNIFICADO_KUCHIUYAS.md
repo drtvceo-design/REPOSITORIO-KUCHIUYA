@@ -3,7 +3,8 @@
 Estandariza todos los prompts para **Google Flow** (`flow.google.com`, créditos de suscripción), **Flow Music** (`flowmusic.app`), **Google Whisk** y **Suno AI**, manteniendo **100% consistencia anatómica** (solo cerdos/jabalíes humanoides bípedos) y **$0 gasto en Google AI Studio API**.
 
 > [!IMPORTANT]
-> **Reglas operativas obligatorias:**
+> **Principio Fundacional y Reglas Operativas:**
+> 0. **Filosofía y Caricatura Sin Ofensa:** *Naces minipig, cerdito adorable, y el tiempo delata lo Kuchiuya que eres y lo que dejas mostrar: tu pecado delata tu rostro y revela tu esencia.* Tener un avatar Kuchiuya nunca busca insultar; es una caricatura amigable basada en el **anagrama + albur ingenioso del nombre unido a la característica de personalidad Kuchiuya** del personaje.
 > 1. **Cero gasto AI Studio API:** no ejecutar `gemini-api` ni llamadas pagas de video/imagen salvo orden expresa. Usar únicamente tus créditos incluidos de **Google Flow Web** (`10,050`) y **Flow Music** (`30,530`) + montaje local con `ffmpeg` (`$0`).
 > 2. **Higiene anti-bloqueo en Google Flow Web:** seleccionar **1 sola salida por clic** (evitar 2–4 variaciones paralelas), respetar **60–120 s** entre envíos y usar la cuenta creativa dedicada (`drignaciodelatv@gmail.com`).
 

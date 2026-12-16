@@ -22,10 +22,12 @@ Este proyecto impulsa un ecosistema cultural, satírico, audiovisual y multichai
 
 ---
 
-## 2. Reglas de Canon y Estándar Editorial (Checklist Obligatorio)
+## 2. Principio Fundacional Kuchiuya & Checklist de PR
+**Filosofía Fundacional:** *Naces minipig, cerdito adorable, y el tiempo delata lo Kuchiuya que eres y lo que dejas mostrar: tu pecado delata tu cara de Kuchiuya y tu rostro revela tu esencia.* Tener un avatar Kuchiuya **no tiene el propósito de insultar ni ofender**; se concibe como una **caricatura artística normal, amigable y festiva**, basada en crear el **anagrama + albur ingenioso de tu nombre junto con tu característica de personalidad Kuchiuya**.
+
 Todo PR o fork oficial integrado al repositorio debe cumplir sin excepción:
 - **100% Cerdos y Jabalíes Humanoides Bípedos:** no se aceptan animales cuadrúpedos ni rostros puramente humanos en la colección canónica ARC-3.
-- **Anagrama Matemático Verificado:** cada personaje nuevo debe incluir su anagrama comprobado letra por letra (`public/data/nfts.json` y `public/data/arc3/`).
+- **Anagrama + Personalidad Sin Ofensa:** cada personaje nuevo debe incluir su anagrama comprobado letra por letra (`public/data/nfts.json` y `public/data/arc3/`) y reflejar un rasgo de personalidad Kuchiuya con humor cordial, nunca un ataque o insulto.
 - **Sátira Picaresca No Explícita:** albur mexicano ingenioso y crítica social/financiera sin contenido sexual explícito ni discurso de odio.
 - **Cero Promesas Financieras:** todo token o NFT descrito en la plataforma es exclusivamente de uso cultural y comunitario (*non-security*).
 - **Cero Secretos ni Datos Privados:** jamás incluir claves de API, tokens, contraseñas, bases `.sqlite` ni datos ajenos privados en commits.

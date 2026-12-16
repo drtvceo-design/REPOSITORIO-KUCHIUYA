@@ -21,8 +21,11 @@ Este documento define el marco oficial de gobernanza comunitaria del ecosistema 
 
 ---
 
-## 3. Cláusula Inmutable: Veto de Integridad
+## 3. Cláusula Inmutable: Principio No-Ofensivo & Veto de Integridad
+**Filosofía y Principio Cultural Fundacional:** *Naces minipig —cerdito adorable— y el tiempo delata lo Kuchiuya que eres y lo que dejas mostrar: tu pecado delata tu cara de Kuchiuya y tu rostro revela tu esencia.* Tener un avatar Kuchiuya se entiende como una **caricatura normal, simpática y sin nada de ofensa**, cuyo espíritu es unir el **anagrama y albur ingenioso de tu nombre con tu característica de personalidad Kuchiuya** — jamás insultar.
+
 Ninguna propuesta KIP podrá ser ejecutada si:
+- Se usa para insultar, ofender o atacar a personas reales.
 - Vulnera el estándar editorial de **sátira picaresca no explícita**.
 - Introduce promesas de rendimiento financiero o publicidad engañosa.
 - Expone credenciales, secretos o datos privados ajenos al universo creativo.
