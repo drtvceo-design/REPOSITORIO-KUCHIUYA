@@ -62,5 +62,16 @@
     { "name": "Universo Life Hub", "url": "https://info.universolife.com/", "role": "Consola Omnicanal & Avatares" },
     { "name": "Portal Médico Dr. Tapia Vargas", "url": "https://drtapiavargas.com/", "role": "Ecosistema Médico VASER" },
     { "name": "Portal Token Dr. Tapia", "url": "https://token.drtapiavargas.com/", "role": "Tokenización RWA & Servicios" }
-  ]
+  ],
+  "google_maps_presence": {
+    "name": "Kuchiuyas Home",
+    "address": "Los Ceibos 151, Sucre, Chuquisaca, Bolivia",
+    "plus_code": "XPJH+3XP",
+    "latitude": -19.0197092,
+    "longitude": -65.2700848,
+    "place_id": "ChIJJzLnNgDJ-5MRhcdFIpi95P8",
+    "cid": "18439071235469330309",
+    "kg_mid": "/g/11z_2s2_6b",
+    "maps_url": "https://maps.app.goo.gl/uYN89mXekYhvn7WPA"
+  }
 }
