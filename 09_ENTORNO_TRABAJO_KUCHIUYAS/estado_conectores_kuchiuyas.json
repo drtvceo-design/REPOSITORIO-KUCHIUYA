@@ -1,0 +1,102 @@
+{
+  "updated_at_utc": "2026-12-16T20:25:56.951928+00:00",
+  "total_api_spend_usd": 0.0,
+  "judicial_firewall": "ACTIVE_ZERO_MIX",
+  "conectores": [
+    {
+      "conector": "ariplanteater_nft_chain",
+      "status": "OK",
+      "cost_usd": 0.0,
+      "anagrama_planeta_tierra_ariplanteater": true,
+      "nfts_total": 54,
+      "anagrams_math_ok": 54,
+      "anagram_mismatches": [],
+      "races": {
+        "Por-Suinus": 11,
+        "Tujskarij": 7,
+        "Dijous / Dujminios": 6,
+        "Pukakuchis": 6,
+        "Jabanchos": 8,
+        "Kuchiuyas": 16
+      },
+      "sins": {
+        "Gula": 5,
+        "Lujuria": 6,
+        "Soberbia": 16,
+        "Avaricia": 7,
+        "Ira": 9,
+        "Virtud / Albur": 5,
+        "Pereza": 4,
+        "Envidia": 2
+      },
+      "rarities": {
+        "Estirpe FullHD 1080p": 21,
+        "Génesis Mítico": 8,
+        "Crónica Ariplanteater": 5,
+        "Serie II · Producción 2026": 20
+      },
+      "piramide_niveles": 3,
+      "pecados_filosofia": 7,
+      "capitulos_historia": 6,
+      "albures_total": 90,
+      "multichain_registros": 10,
+      "chains": {
+        "Solana": 6,
+        "BNB Smart Chain": 1,
+        "Algorand": 2,
+        "Flow": 1
+      },
+      "roadmap_fases": 5
+    },
+    {
+      "conector": "instrumentos_notas_music",
+      "status": "OK",
+      "cost_usd": 0.0,
+      "tracks_suno": 7,
+      "stems_listos": 4,
+      "stems_total": 4,
+      "audios_musa_listos": 4,
+      "audios_musa_total": 4,
+      "output_md": "/Users/kuchimac/Desktop/kuchiuyas.com/09_ENTORNO_TRABAJO_KUCHIUYAS/02_INSTRUMENTOS_Y_PARTITURAS/MAPA_NOTAS_ACORDES_INSTRUMENTOS.md"
+    },
+    {
+      "conector": "flow_grafia_visual",
+      "status": "OK",
+      "cost_usd": 0.0,
+      "webp_nfts": 54,
+      "mp4_publicados": 4,
+      "planos_trailer_chelo": 22,
+      "planos_spanish_dance": 16,
+      "trabajos_cola_piloto": 8,
+      "output_md": "/Users/kuchimac/Desktop/kuchiuyas.com/09_ENTORNO_TRABAJO_KUCHIUYAS/04_GRAFIA_Y_STORYBOARDS/GUIA_GRAFIA_Y_COLA_FLOW.md"
+    },
+    {
+      "conector": "drive_notebooklm_notas",
+      "status": "OK",
+      "cost_usd": 0.0,
+      "drive_hub_id": "1jbN22hzWIM7zuXxFjq5vgKyLkAlGLUNc",
+      "cuentas_creativas": 6,
+      "cuentas_notebooklm": [
+        "drtvceo@gmail.com",
+        "delatapiaemir@gmail.com",
+        "drignaciodelatv@gmail.com"
+      ],
+      "fuentes_compiladas": [
+        "/Users/kuchimac/Desktop/kuchiuyas.com/09_ENTORNO_TRABAJO_KUCHIUYAS/03_PAQUETES_NOTEBOOKLM/01_FUENTE_NOTEBOOKLM_CANON_ARIPLANTEATER_Y_FILOSOFIA.md",
+        "/Users/kuchimac/Desktop/kuchiuyas.com/09_ENTORNO_TRABAJO_KUCHIUYAS/03_PAQUETES_NOTEBOOKLM/02_FUENTE_NOTEBOOKLM_SERIE_PILOTO_55MIN_Y_6_MESAS_MUSA.md",
+        "/Users/kuchimac/Desktop/kuchiuyas.com/09_ENTORNO_TRABAJO_KUCHIUYAS/03_PAQUETES_NOTEBOOKLM/03_INDICE_SINCRONIZACION_DRIVE_Y_NOTEBOOKLM.md"
+      ]
+    },
+    {
+      "conector": "redes_kuchitv_youtube",
+      "status": "OK",
+      "cost_usd": 0.0,
+      "canales_activos": 6,
+      "videos_catalogo": 4,
+      "tracks_catalogo": 7,
+      "reel_9x16_listo": true,
+      "batch_enero2027_listo": true,
+      "output_md": "/Users/kuchimac/Desktop/kuchiuyas.com/09_ENTORNO_TRABAJO_KUCHIUYAS/05_CALENDARIO_KUCHITV_YOUTUBE_REDES/CENTRO_OMNICANAL_KUCHITV_YOUTUBE.md"
+    }
+  ]
+}

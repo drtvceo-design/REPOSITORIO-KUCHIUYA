@@ -1,0 +1,25 @@
+{
+  "folders": [
+    {
+      "name": "00 · Ecosistema de Especialización MUSA (6 Mesas)",
+      "path": "06_ECOSISTEMA_ESPECIALIZACION_MUSA"
+    },
+    {
+      "name": "01 · Estudio Maestro Serie-Película Chelo Vargo",
+      "path": "."
+    },
+    {
+      "name": "02 · Agentes y Prompts Especialistas",
+      "path": "../.agents/agents"
+    },
+    {
+      "name": "03 · Scripts de Audio, Stems y Cola Fondo",
+      "path": "../scripts"
+    }
+  ],
+  "settings": {
+    "files.autoSave": "afterDelay",
+    "editor.wordWrap": "on",
+    "markdown.preview.breaks": true
+  }
+}

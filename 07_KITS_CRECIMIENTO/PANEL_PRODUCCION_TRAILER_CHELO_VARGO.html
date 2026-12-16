@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Panel de Producción · EL ANESTESIÓLOGO (Chelo Vargo · Tráiler 02:48 & Película 68 Min)</title>
+<style>
+  :root {
+    --bg: #08070a;
+    --panel: #111016;
+    --panel-2: #181620;
+    --gold: #d4af37;
+    --gold-soft: rgba(212, 175, 55, 0.22);
+    --crimson: #a8202a;
+    --crimson-glow: rgba(168, 32, 42, 0.35);
+    --text: #f1ede4;
+    --muted: #9e9788;
+    --ok: #34c77b;
+    --warn: #f0a830;
+    --border: rgba(212, 175, 55, 0.24);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: radial-gradient(circle at top right, #1b0c12 0%, var(--bg) 52%);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Georgia, sans-serif;
+    line-height: 1.45;
+  }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(10, 9, 13, 0.94);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 22px;
+  }
+  .top-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+  .brand h1 {
+    margin: 0;
+    font-size: 1.25rem;
+    letter-spacing: 0.04em;
+    color: var(--gold);
+    text-transform: uppercase;
+  }
+  .brand p {
+    margin: 2px 0 0;
+    font-size: 0.84rem;
+    color: var(--muted);
+  }
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+  .badge {
+    padding: 5px 10px;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    border: 1px solid var(--border);
+    background: var(--panel-2);
+    color: var(--text);
+  }
+  .badge.zero { border-color: rgba(52, 199, 123, 0.45); color: #7ef0b3; background: rgba(52,199,123,0.1); }
+  .badge.flow { border-color: var(--gold); color: var(--gold); }
+  .badge.bpm { border-color: var(--crimson); color: #ff8e96; background: rgba(168,32,42,0.18); }
+
+  .cockpit {
+    max-width: 1440px;
+    margin: 14px auto 0;
+    padding: 14px 18px;
+    background: linear-gradient(135deg, rgba(24,22,32,0.95), rgba(16,12,16,0.96));
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: 1.35fr 1fr 0.85fr;
+    gap: 14px;
+    align-items: center;
+  }
+  @media (max-width: 1050px) {
+    .cockpit { grid-template-columns: 1fr; }
+  }
+  .mode-switch {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 8px;
+  }
+  .btn {
+    cursor: pointer;
+    border: 1px solid var(--border);
+    background: var(--panel-2);
+    color: var(--text);
+    padding: 7px 12px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    transition: all 0.15s ease;
+  }
+  .btn:hover { border-color: var(--gold); color: var(--gold); }
+  .btn.active {
+    background: linear-gradient(135deg, #b88b1e, var(--gold));
+    color: #0b0a0d;
+    border-color: var(--gold);
+  }
+  .btn.crimson {
+    background: linear-gradient(135deg, #7f141c, var(--crimson));
+    border-color: #d9414d;
+    color: #fff;
+  }
+  audio {
+    width: 100%;
+    height: 36px;
+    filter: sepia(20%) saturate(130%) contrast(1.05);
+  }
+  .seg-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+  }
+  .seg-pill {
+    font-size: 0.72rem;
+    padding: 4px 8px;
+    border-radius: 6px;
+    background: #1c1925;
+    border: 1px solid rgba(255,255,255,0.1);
+    color: var(--muted);
+    cursor: pointer;
+  }
+  .seg-pill:hover, .seg-pill.active {
+    border-color: var(--gold);
+    color: var(--gold);
+    background: rgba(212, 175, 55, 0.12);
+  }
+
+  .live-banner {
+    background: rgba(8,7,10,0.72);
+    border: 1px solid var(--crimson);
+    border-radius: 10px;
+    padding: 10px 14px;
+    box-shadow: 0 0 22px var(--crimson-glow);
+  }
+  .pulse-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 6px;
+  }
+  .pulse-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--gold);
+    box-shadow: 0 0 12px var(--gold);
+    transition: transform 0.08s ease;
+  }
+  .pulse-dot.beat { transform: scale(1.6); background: #ff4757; box-shadow: 0 0 18px #ff4757; }
+  .live-shot-id { font-weight: 800; color: var(--gold); font-size: 0.92rem; }
+  .live-lyric { font-style: italic; color: #fff; font-size: 0.9rem; margin: 4px 0; }
+  .live-meta { font-size: 0.75rem; color: var(--muted); }
+
+  .timer-box {
+    background: #14121b;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+    text-align: center;
+  }
+  .timer-digits { font-size: 1.55rem; font-weight: 800; color: var(--gold); font-variant-numeric: tabular-nums; }
+  .timer-sub { font-size: 0.73rem; color: var(--muted); margin-bottom: 6px; }
+
+  main {
+    max-width: 1440px;
+    margin: 18px auto 60px;
+    padding: 0 22px;
+  }
+  .tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 10px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .tab-group { display: flex; gap: 10px; flex-wrap: wrap; }
+  .stats-strip { font-size: 0.82rem; color: var(--muted); }
+  .stats-strip strong { color: var(--gold); }
+
+  .grid-shots {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(410px, 1fr));
+    gap: 16px;
+  }
+  @media (max-width: 600px) { .grid-shots { grid-template-columns: 1fr; } }
+
+  .shot-card {
+    background: var(--panel);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: border-color 0.2s, transform 0.15s;
+  }
+  .shot-card.playing {
+    border-color: var(--gold);
+    box-shadow: 0 0 24px rgba(212,175,55,0.22);
+    transform: translateY(-2px);
+  }
+  .shot-head {
+    display: flex;
+    gap: 12px;
+    padding: 12px;
+    background: linear-gradient(90deg, rgba(168,32,42,0.16), rgba(17,16,22,0.95));
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+    align-items: center;
+  }
+  .shot-thumb {
+    width: 78px;
+    height: 78px;
+    border-radius: 10px;
+    object-fit: cover;
+    border: 1px solid var(--gold);
+    background: #000;
+    flex-shrink: 0;
+  }
+  .shot-title-block { flex: 1; min-width: 0; }
+  .shot-id-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  .shot-num { font-weight: 800; color: var(--gold); font-size: 0.96rem; }
+  .shot-char { font-weight: 700; font-size: 0.92rem; margin-top: 2px; color: #fff; }
+  .shot-act { font-size: 0.75rem; color: var(--muted); }
+  .title-card-tag {
+    display: inline-block;
+    margin-top: 5px;
+    padding: 2px 7px;
+    border-radius: 5px;
+    background: rgba(212,175,55,0.18);
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    font-size: 0.7rem;
+    font-weight: 700;
+  }
+
+  .shot-body { padding: 12px; display: flex; flex-direction: column; gap: 9px; flex: 1; }
+  .lyric-box {
+    background: rgba(255,255,255,0.03);
+    border-left: 3px solid var(--crimson);
+    padding: 7px 10px;
+    font-size: 0.82rem;
+    color: #f8e6e8;
+    font-style: italic;
+  }
+  .cam-note { font-size: 0.78rem; color: #d5cfc2; }
+  .prompt-box {
+    background: #09080c;
+    border: 1px solid rgba(255,255,255,0.09);
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.74rem;
+    color: #c9d1d9;
+    max-height: 92px;
+    overflow-y: auto;
+  }
+  .shot-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+    margin-top: auto;
+    padding-top: 4px;
+  }
+  select.status-sel {
+    margin-left: auto;
+    background: #1b1924;
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 5px 8px;
+    font-size: 0.75rem;
+  }
+  select.status-sel[data-st="done"] { border-color: var(--ok); color: #84f5b8; }
+  select.status-sel[data-st="working"] { border-color: var(--warn); color: #ffd479; }
+
+  /* Film 68-min Roadmap */
+  .film-bar {
+    display: flex;
+    height: 26px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    margin-bottom: 16px;
+  }
+  .film-seg {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    font-weight: 700;
+    cursor: pointer;
+    border-right: 1px solid rgba(0,0,0,0.45);
+    color: #0b0a0d;
+  }
+  .act-pro { background: #9b2226; color: #fff; }
+  .act-i { background: #bb8a24; }
+  .act-ii { background: #d4af37; }
+  .act-iii { background: #8f1d2c; color: #fff; }
+  .act-post { background: #4b4358; color: #fff; }
+
+  .chapters-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(430px, 1fr));
+    gap: 14px;
+  }
+  .chap-card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+  }
+  .chap-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .chap-act { font-size: 0.74rem; font-weight: 800; color: var(--gold); text-transform: uppercase; }
+  .chap-time { font-size: 0.76rem; color: #ff9aa2; font-weight: 700; }
+  .chap-title { margin: 0 0 6px; font-size: 1rem; color: #fff; }
+  .chap-meta { font-size: 0.78rem; color: var(--muted); margin-bottom: 8px; }
+  .chap-sum { font-size: 0.85rem; color: #e2ddd2; margin-bottom: 10px; }
+  .cast-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip {
+    font-size: 0.71rem;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: #1c1a24;
+    border: 1px solid rgba(212,175,55,0.3);
+    color: var(--gold);
+  }
+  .hidden { display: none !important; }
+  .toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #1c1925;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-size: 0.84rem;
+    font-weight: 700;
+    z-index: 90;
+    opacity: 0;
+    transition: opacity 0.2s;
+    pointer-events: none;
+  }
+  .toast.show { opacity: 1; }
+</style>
+</head>
+<body>
+<header>
+  <div class="top-row">
+    <div class="brand">
+      <h1>🎬 EL ANESTESIÓLOGO: El Colla que Doblegó al Beni</h1>
+      <p>Estudio Beat-Sync · Tráiler Teatral (02:48.6 · 22 Planos) &amp; Película Maestra (68 Min · Crónica de Ariplantéater)</p>
+    </div>
+    <div class="badges">
+      <span class="badge zero">💸 API AI Studio: $0</span>
+      <span class="badge flow">⚡ Google Flow ULTRA: 10,050 créditos (~22 clips I2V)</span>
+      <span class="badge bpm">🎵 85.5 / 171.0 BPM · YouTube B4bx89nx5Vg</span>
+    </div>
+  </div>
+
+  <div class="cockpit">
+    <div>
+      <div class="mode-switch">
+        <button id="btnModeTrailer" class="btn active" onclick="setAudioMode('trailer')">🎬 Tráiler Medley (02:48.6)</button>
+        <button id="btnModeFull" class="btn" onclick="setAudioMode('full')">🎸 Himno Completo (07:09.8)</button>
+        <button class="btn crimson" onclick="copyFfmpegCmd()">⌘ Copiar Comando ffmpeg</button>
+      </div>
+      <audio id="audioPlayer" controls preload="metadata"></audio>
+      <div id="segPills" class="seg-pills"></div>
+    </div>
+
+    <div class="live-banner">
+      <div class="pulse-row">
+        <div id="pulseDot" class="pulse-dot"></div>
+        <span id="liveShotLabel" class="live-shot-id">Listo · T01 (00:00.0 – 00:07.6)</span>
+      </div>
+      <div id="liveLyric" class="live-lyric">[Instrumental · Guitarra española tensa y respiración nocturna]</div>
+      <div id="liveMeta" class="live-meta">Personaje: Dr. Chelo Vargo «Dr. Mortis» (KUCHIUYA-NFT-033)</div>
+    </div>
+
+    <div class="timer-box">
+      <div class="timer-digits" id="timerDisplay">01:30</div>
+      <div class="timer-sub">Temporizador Anti-Baneo Flow (90s entre clics)</div>
+      <div style="display:flex; gap:6px; justify-content:center;">
+        <button class="btn" onclick="startAntiBanTimer()">▶ Iniciar 90s</button>
+        <button class="btn" onclick="resetAntiBanTimer()">↺ Reset</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="tabs">
+    <div class="tab-group">
+      <button id="tabBtnTrailer" class="btn active" onclick="switchTab('trailer')">🎥 Guion &amp; Producción Tráiler (22 Planos)</button>
+      <button id="tabBtnFilm" class="btn" onclick="switchTab('film')">📜 Biblia &amp; Escaleta Película (68 Min · 12 Bloques)</button>
+    </div>
+    <div class="stats-strip" id="progressStats">Progreso Flow ULTRA: <strong>0 / 22</strong> descargados</div>
+  </div>
+
+  <section id="tabTrailer">
+    <div id="shotsGrid" class="grid-shots"></div>
+  </section>
+
+  <section id="tabFilm" class="hidden">
+    <div class="film-bar" id="filmBar"></div>
+    <div class="chapters-grid" id="chaptersGrid"></div>
+  </section>
+</main>
+
+<div id="toast" class="toast"></div>
+
+<script id="timelineData" type="application/json">{"meta": {"title": "EL ANESTESIÓLOGO: El Colla que Doblegó al Beni", "subtitle": "Tráiler Teatral Oficial & Película de 68 Minutos (Crónica de Ariplantéater)", "tagline": "Donde termina el juramento hipocrático, empieza el instinto animal.", "youtube_ref": "https://youtu.be/B4bx89nx5Vg", "master_audio_rel": "../public/media/audio/el-anestesiologo-chelo-vargo.mp3", "trailer_audio_rel": "../output/trailer_chelo_vargo/audio_trailer_medley_2m51.mp3", "clean_trailer_audio_rel": "../08_PELICULA_CHELO_VARGO_EL_ANESTESIOLOGO/01_MUSICA_Y_STEMS/02_EL_ANESTESIOLOGO_TRAILER_MEDLEY_CINEMATICO_LIMPIO_2m48.mp3", "bpm_half": 85.5, "bpm_drive": 171.0, "beat_sec": 0.7018, "crossfade_sec": 0.6, "trailer_duration_sec": 168.6, "full_duration_sec": 429.8, "aspect_default": "16:9", "fps": 24, "clip_native_sec": 8.0, "api_spend_usd": 0}, "audio_medley_segments": [{"id": "SEG_A", "label": "Intro Guitarra & Solo Eléctrico", "src_start_sec": 0.0, "src_end_sec": 34.0, "raw_duration_sec": 34.0, "medley_start_sec": 0.0, "medley_end_sec": 33.4, "summary": "Guitarra española nocturna con cuerdas tensas y estallido del primer solo eléctrico de ópera rock."}, {"id": "SEG_B", "label": "Verso 1: Sucre & Chelo Vargo", "src_start_sec": 34.0, "src_end_sec": 62.0, "raw_duration_sec": 28.0, "medley_start_sec": 33.4, "medley_end_sec": 60.8, "summary": "Presentación épica en Sucre de Chelo Vargo Bergoglio, gigante de sombra donde el Kuchiuya jamás se dobla."}, {"id": "SEG_C", "label": "Suspenso & Coro 1: El Colla que Doblegó al Beni", "src_start_sec": 108.0, "src_end_sec": 140.0, "raw_duration_sec": 32.0, "medley_start_sec": 60.8, "medley_end_sec": 92.2, "summary": "Corte de acero y entrada atronadora del coro principal junto al cuatrero y su prole de espino."}, {"id": "SEG_D", "label": "Acto II: Ariplantéater & El Teniente", "src_start_sec": 165.0, "src_end_sec": 197.0, "raw_duration_sec": 32.0, "medley_start_sec": 92.2, "medley_end_sec": 123.6, "summary": "El Doctor M operando la historia con jeringa de oro y forjando estirpe de acero en El Teniente."}, {"id": "SEG_E", "label": "Clímax: Mocoví, Negra Profecía & Solo Final", "src_start_sec": 384.0, "src_end_sec": 429.0, "raw_duration_sec": 45.0, "medley_start_sec": 123.6, "medley_end_sec": 168.6, "summary": "Clímax coral en la pampa bravía, profecía eterna y solo eléctrico apoteósico hasta el acorde final."}], "shots": [{"id": "T01", "segment": "SEG_A", "start_sec": 0.0, "end_sec": 7.6, "duration_sec": 7.6, "energy": 0.075, "act_ref": "Prólogo · Trinidad 1981", "lyric_es": "[Instrumental · Guitarra española tensa y respiración nocturna]", "title_card": "", "character_name": "Dr. Chelo Vargo «Dr. Mortis»", "nft_id": "KUCHIUYA-NFT-033", "ref_image_rel": "../public/media/nfts/KUCHIUYA-NFT-033.webp", "ref_image_abs": "/Users/kuchimac/Desktop/kuchiuyas.com/public/media/nfts/KUCHIUYA-NFT-033.webp", "camera_beat_choreography": "Travelling lento (push-in 0.5x/compás) atravesando un mosquitero de tul blanco hacia el primer plano sombrío de Chelo.", "flow_prompt_en": "35mm anamorphic cinema shot, hyper-realistic bipedal humanoid wild-boar aristocrat doctor (sculpted human-porcine face, intense golden eyes, dark beard, realistic porcine snout, backlit ears, dark pinstripe silk robe), sitting in humid midnight shadow behind sheer white mosquito-netting mist in a colonial tropical mansion, warm amber lamp rim light, slow push-in toward his steady calculating gaze, atmospheric noir film grain, 24fps."}, {"id": "T02", "segment": "SEG_A", "start_sec": 7.6, "end_sec": 15.4, "duration_sec": 7.8, "energy": 0.09, "act_ref": "Acto I · Sanchanchino (Sucre)", "lyric_es": "[Instrumental · Cuerdas orquestales crecientes y campanas lejanas]", "title_card": "UNA CRÓNICA DE ARIPLANTÉATER", "character_name": "Dr. Aquiles Castro Vergara", "nft_id": "KUCHIUYA-NFT-034", "ref_image_rel": "../public/media/nfts/KUCHIUYA-NFT-034.webp", "ref_image_abs": "/Users/kuchimac/Desktop/kuchiuyas.com/public/media/nfts/KUCHIUYA-NFT-034.webp", "camera_beat_choreography": "Corte limpio al pulso 11; cámara ascendente en patio colonial de piedra blanca con reloj de bolsillo dorado.", "flow_prompt_en": "35mm cinema still-to-motion, hyper-realistic bipedal humanoid pig philosopher-chronicler with sculpted snout, wire-rimmed spectacles and dark wool coat standing beneath white colonial stone arches at dawn mist, holding an open leather-bound chronicle, slow dramatic crane tilt up as pigeons scatter through golden bell-tower light, tactile skin pores, photorealistic, 24fps."}, {"id": "T03", "segment": "SEG_A", "start_sec": 15.4, "end_sec": 23.4, "duration_sec": 8.0, "energy": 0.125, "act_ref": "Acto II · Carretera al Isiboro", "lyric_es": "[Explosión 00:18 · Entra guitarra eléctrica líder y batería de ópera rock]", "title_card": "", "character_name": "Dr. Chelo Vargo «Dr. Mortis»", "nft_id": "KUCHIUYA-NFT-033", "ref_image_rel": "../public/media/nfts/KUCHIUYA-NFT-033.webp", "ref_image_abs": "/Users/kuchimac/Desktop/kuchiuyas.com/public/media/nfts/KUCHIUYA-NFT-033.webp", "camera_beat_choreography": "Golpe de corte en el impacto del platillo; plano dentro de cabina vintage de camioneta cruzando lluvia selvática.", "flow_prompt_en": "Dynamic 35mm cinema shot triggered on a rock beat: hyper-realistic bipedal humanoid wild-boar doctor in vintage tan safari jacket driving a 1980s pickup truck through torrential tropical jungle rain at night, headlights slicing through emerald mist, reflections on wet windshield, fierce unwavering expression, warm dashboard glow, high-contrast Western noir cinematography, 24fps."}, {"id": "T04", "segment": "SEG_A", "start_sec": 23.4, "end_sec": 31.4, "duration_sec": 8.0, "energy": 0.131, "act_ref": "Acto I · Mi Roca Pradel (1953)", "lyric_es": "[Solo eléctrico · Riffs épicos de herencia y pólvora vieja]", "title_card": "", "character_name": "Don Maclovio Vargo · Guardia de Hierro", "nft_id": "KUCHIUYA-NFT-056", "ref_image_rel": "../public/media/nfts/KUCHIUYA-NFT-056.webp", "ref_image_abs": "/Users/kuchimac/Desktop/kuchiuyas.com/public/media/nfts/KUCHIUYA-NFT-056.webp", "camera_beat_choreography": "Zoom rápido sincronizado con trémolo eléctrico; contraluz sepia de archivo de guerra histórica 1953.", "flow_prompt_en": "Sepia-toned 1950s archival cinema shot, hyper-realistic bipedal humanoid elder boar patriarch with weathered tusks, military medal on tweed jacket, standing firmly on a highland stone veranda overlooking sunlit valleys, dust motes drifting in golden afternoon beams, proud stoic posture, dramatic rack focus from antique brass pocket compass to his stern eyes, 35mm film grain."}, {"id": "T05", "segment": "SEG_B", "start_sec": 31.4, "end_sec": 38.8, "duration_sec": 7.4, "energy": 0.085, "act_ref": "Acto I · Verso 1 (Sucre)", "lyric_es": "«En las venas de Sucre nació el estigma nacional... Chelo Vargo Bergoglio...»", "title_card": "DONDE TERMINA EL JURAMENTO HIPOCRÁTICO...", "character_name": "Hermanas Vargo (Maclovia & Lucrecia)", "nft_id": "KUCHIUYA-NFT-051", "ref_image_rel": "../public/media/nfts/KUCHIUYA-NFT-051.webp", "ref_image_abs": "/Users/kuchimac/Desktop/kuchiuyas.com/public/media/nfts/KUCHIUYA-NFT-051.webp", "camera_beat_choreography": "Descenso íntimo sobre los arcos de Sanchanchino; mirada severa tras velos negros aristocráticos.", "flow_prompt_en": "35mm period drama cinema shot, aristocratic bipedal humanoid pig sisters in dark Victorian lace and velvet shawls standing on an ornate stone balcony at dusk, subtle breath vapor in cool mountain air, candlelit chandelier behind tall shutters, slow dolly-in capturing watchful judgmental eyes, rich chiaroscuro lighting, photorealistic, 24fps."}, {"id": "T06", "segment": "SEG_B", "start_sec": 38.8, "end_sec": 46.6, "duration_sec": 7.8, "energy": 0.08, "act_ref": "Acto I · Verso 1 (Crescendo)", "lyric_es": "«...gigante de sombra donde el Kuchiuya sagrado jamás se dobla»", "title_card": "", "character_name": "Dr. Chelo Vargo «Dr. Mortis»", "nft_id": "KUCHIUYA-NFT-033", "ref_image_rel": "../public/media/nfts/KUCHIUYA-NFT-033.webp", "ref_image_abs": "/Users/kuchimac/Desktop/kuchiuyas.com/public/media/nfts/KUCHIUYA-NFT-033.webp", "camera_beat_choreography": "Primerísimo plano con giro de 15° a ritmo de balada épica; el protagonista articula con presencia vocal.", "flow_prompt_en": "Intense hero close-up in 35mm anamorphic cinema, hyper-realistic bipedal humanoid wild-boar doctor in tailored dark charcoal pinstripe suit and crimson tie, standing motionless while golden lightning flickers across half his sculpted face, backlit porcine ears, faint mist behind him, micro-expression of unbreakable resolve as he delivers a quiet solemn oath, ultra-detailed fur and skin texture."}, {"id": "T07", "segment": "SEG_B", "start_sec": 46.6, "end_sec": 54.2, "duration_sec": 7.6, "energy": 0.092, "act_ref": "Acto I · San Pancho Javalié", "lyric_es": "[Crescendo acústico · «El dueño del tiempo y de la conciencia»]", "title_card": "", "character_name": "Dr. Zacarías Blanco Elcano (Mentor)", "nft_id": "KUCHIUYA-NFT-070", "ref_image_rel": "../public/media/nfts/KUCHIUYA-NFT-070.webp", "ref_image_abs": "/Users/kuchimac/Desktop/kuchiuyas.com/public/media/nfts/KUCHIUYA-NFT-070.webp", "camera_beat_choreography": "Barrido circular lento alrededor de mesa de mármol clínica bajo lámpara quirúrgica vintage.", "flow_prompt_en": "35mm moody clinical drama shot, distinguished elder bipedal humanoid boar professor in crisp white medical lab coat over a dark vest, standing under an overhead vintage brass surgical lamp inside a shadowy wooden amphitheater, examining a clear glass medical vial against emerald light, slow orbital camera move, sharp focus on expressive eyes and five-fingered gloved hands, 24fps."}, {"id": "T08", "segment": "SEG_B", "start_sec": 54.2, "end_sec": 61.4, "duration_sec": 7.2, "energy": 0.095, "act_ref": "Acto I · Hospital del Puerco", "lyric_es": "[Suspenso · «...un camino de acero fino, cortante como cuchillo»]", "title_card": "...EMPIEZA EL INSTINTO ANIMAL", "character_name": "Enf. Rosa Dávalos Bustos", "nft_id": "KUCHIUYA-NFT-009", "ref_image_rel": "../public/media/nfts/KUCHIUYA-NFT-009.webp", "ref_image_abs": "/Users/kuchimac/Desktop/kuchiuyas.com/public/media/nfts/KUCHIUYA-NFT-009.webp", "camera_beat_choreography": "Zoom tenso hasta silencio de corte (01:48 del máster); giro de cabeza bajo ventilador de techo lento.", "flow_prompt_en": "Atmospheric 1981 tropical hospital noir shot, hyper-realistic bipedal humanoid pale pink Landrace pig nurse with soft expressive eyes and vintage white nurse cap, standing in a dim green-tiled hospital corridor while slow ceiling fan blades cast rhythmic shadows across her face, glancing back nervously down the misty hallway, shallow depth of field, 35mm cinema grain."}, {"id": "T09", "segment": "SEG_C", "start_sec": 61.4, "end_sec": 69.2, "duration_sec": 7.8, "energy": 0.168, "act_ref": "Acto II · Coro 1 (El Teniente)", "lyric_es": "«¡El Colla que doblegó al Beni!»", "title_card": "", "character_name": "Dr. Chelo Vargo «Dr. Mortis»", "nft_id": "KUCHIUYA-NFT-033", "ref_image_rel": "../public/media/nfts/KUCHIUYA-NFT-033.webp", "ref_image_abs": "/Users/kuchimac/Desktop/kuchiuyas.com/public/media/nfts/KUCHIUYA-NFT-033.webp", "camera_beat_choreography": "Explosión coral sincronizada con contrapicado heroico en pampa amazónica iluminada por antorchas y relámpagos.", "flow_prompt_en": "Epic 35mm Western-Amazonian climax shot, powerful bipedal humanoid wild-boar doctor in billowing dark trench coat over white medical shirt standing silhouette-lit on a muddy jungle ranch ridge at twilight storm, rain droplets exploding around him, fierce commanding stance and impassioned vocal delivery synced to thunderous rock-opera music, dramatic golden-crimson rim light."}, {"id": "T10", "segment": "SEG_C", "start_sec": 69.2, "end_sec": 77.0, "duration_sec": 7.8, "energy": 0.166, "act_ref": "Acto II · Alianza de Mocoví", "lyric_es": "«¡El amigo del cuatrero! De la Revolución Agraria al barro del mando...»", "title_card": "", "character_name": "Joshe «El Chato» Cruz Diebruni", "nft_id": "KUCHIUYA-NFT-053", "ref_image_rel": "../public/media/nfts/KUCHIUYA-NFT-053.webp", "ref_image_abs": "/Users/kuchimac/Desktop/kuchiuyas.com/public/media/nfts/KUCHIUYA-NFT-053.webp", "camera_beat_choreography": "Travelling lateral rápido siguiendo sombrero ancho entre niebla del río Mamoré y fogatas.", "flow_prompt_en": "35mm gritty Amazonian Western shot, hyper-realistic bipedal humanoid borderland pig tracker in worn leather hat, mud-splattered poncho and boots standing beside glowing riverside campfires in Mocovi savanna mist, coiled cattle rope in five-fingered hand, sharp vigilant eyes scanning the dark treeline, tracking side dolly at energetic rock tempo, photorealistic, 24fps."}, {"id": "T11", "segment": "SEG_C", "start_sec": 77.0, "end_sec": 84.8, "duration_sec": 7.8, "energy": 0.164, "act_ref": "Acto II · Asedio a la Estancia", "lyric_es": "«...en su lucha incansable por la tierra y el acero...»", "title_card": "", "character_name": "Marcial Fabricano Torogil", "nft_id": "KUCHIUYA-NFT-049", "ref_image_rel": "../public/media/nfts/KUCHIUYA-NFT-049.webp", "ref_image_abs": "/Users/kuchimac/Desktop/kuchiuyas.com/public/media/nfts/KUCHIUYA-NFT-049.webp", "camera_beat_choreography": "Paneo en contrapicado sobre líder agitador frente a estandartes y multitud nocturna en la hacienda.", "flow_prompt_en": "35mm dramatic crowd shot, hyper-realistic bipedal humanoid slick opportunist pig agitator wearing a woven poncho and straw hat over a crisp tailored collar, gesturing fiercely before flickering bonfires and a dense sea of backlit rural humanoid pig silhouettes holding wooden torches along a misty jungle clearing, dynamic low-angle push-in, smoky orange and teal cinema palette."}, {"id": "T12", "segment": "SEG_C", "start_sec": 84.8, "end_sec": 92.2, "duration_sec": 7.4, "energy": 0.167, "act_ref": "Acto II · Prole Karamázov", "lyric_es": "«...vio nacer a su prole, linaje de espino, apóstoles de una tragedia estilo Karamázov»", "title_card": "", "character_name": "Estirpe Jabancho · Linaje de Espino", "nft_id": "KUCHIUYA-NFT-023", "ref_image_rel": "../public/media/nfts/KUCHIUYA-NFT-023.webp", "ref_image_abs": "/Users/kuchimac/Desktop/kuchiuyas.com/public/media/nfts/KUCHIUYA-NFT-023.webp", "camera_beat_choreography": "Plano secuencia de mesa larga iluminada por candelabros; figuras de hermanos enfrentados en silencio.", "flow_prompt_en": "35mm baroque family-drama shot, noble hyper-realistic bipedal humanoid wild-boar heir standing at the head of a long dark mahogany dining table lit by flickering tall candelabra inside an aristocratic estate, tall shadows of siblings stretching across stone walls, intense Dostoevskian tension in eyes and posture, slow steady dolly back, museum-grade cinematic lighting."}, {"id": "T13", "segment": "SEG_D", "start_sec": 92.2, "end_sec": 100.0, "duration_sec": 7.8, "energy": 0.145, "act_ref": "Acto II · Ariplantéater", "lyric_es": "«En Ariplantéater —ese mundo herido de furia— el Doctor M operaba la historia...»", "title_card": "LA SOBERBIA ES EL ÚNICO ANESTÉSICO", "character_name": "Dr. Chelo Vargo «Dr. Mortis»", "nft_id": "KUCHIUYA-NFT-033", "ref_image_rel": "../public/media/nfts/KUCHIUYA-NFT-033.webp", "ref_image_abs": "/Users/kuchimac/Desktop/kuchiuyas.com/public/media/nfts/KUCHIUYA-NFT-033.webp", "camera_beat_choreography": "Giro lento sobre mapa topográfico antiguo del continente Sudachonia con fichas de ajedrez.", "flow_prompt_en": "35mm neo-noir thriller shot, hyper-realistic bipedal humanoid wild-boar doctor in dark tailored waistcoat leaning over a candlelit antique parchment map of South America marked with brass chess pieces and compasses, gloved hand sliding a golden chess king across the Beni river contour, brooding expression, dramatic overhead tungsten spotlight, 24fps."}, {"id": "T14", "segment": "SEG_D", "start_sec": 100.0, "end_sec": 107.8, "duration_sec": 7.8, "energy": 0.155, "act_ref": "Acto II · La Jeringa de Oro", "lyric_es": "«...con una jeringa de oro y mirada de hielo, dictando la dosis exacta del destino»", "title_card": "", "character_name": "Dr. Elmer Vargo (Cuarto Hijo · 1996)", "nft_id": "KUCHIUYA-NFT-011", "ref_image_rel": "../public/media/nfts/KUCHIUYA-NFT-011.webp", "ref_image_abs": "/Users/kuchimac/Desktop/kuchiuyas.com/public/media/nfts/KUCHIUYA-NFT-011.webp", "camera_beat_choreography": "Macro en cámara lenta a reflejo dorado en cristal quirúrgico seguido de subida a ojos decididos.", "flow_prompt_en": "35mm crisp 1990s surgical thriller shot, young hyper-realistic bipedal humanoid wild-boar surgeon-pilot wearing sterile surgical scrubs, cap and half-lowered mask in a cool steel-blue operating theater, holding an antique gold-rimmed glass medical ampoule up to bright overhead theatre lights, emerald vital-monitor pulse glowing in background, razor-sharp focus, 24fps."}, {"id": "T15", "segment": "SEG_D", "start_sec": 107.8, "end_sec": 115.6, "duration_sec": 7.8, "energy": 0.17, "act_ref": "Acto II · Duelo en El Teniente", "lyric_es": "«...forjó en El Teniente una estirpe de acero sin pedir permiso ni clemencia»", "title_card": "", "character_name": "Masa Kuchiuya · Estancia El Teniente", "nft_id": "KUCHIUYA-NFT-022", "ref_image_rel": "../public/media/nfts/KUCHIUYA-NFT-022.webp", "ref_image_abs": "/Users/kuchimac/Desktop/kuchiuyas.com/public/media/nfts/KUCHIUYA-NFT-022.webp", "camera_beat_choreography": "Plano abierto de duelo Western: caballo alazán negro galopa al vacío dejando a un solo jinete frente a cien.", "flow_prompt_en": "35mm sweeping Western-Amazonian standoff at blue-hour dawn, a sleek black stallion galloping away into swirling mist across muddy pasture while a crowd of hyper-realistic bipedal humanoid peasant pigs freezes in awe opposite one lone immovable wild-boar patriarch silhouette at center frame, wind whipping tall grass, golden rim light breaking storm clouds."}, {"id": "T16", "segment": "SEG_D", "start_sec": 115.6, "end_sec": 123.6, "duration_sec": 8.0, "energy": 0.181, "act_ref": "Acto II · Red de Poder y Astucia", "lyric_es": "[Puente épico · Las dos alas del clan entre ley, fuego y bata blanca]", "title_card": "OCHO SOMBRAS · UN SOLO APELLIDO", "character_name": "Gral. Aquiles Baeza Bergoglio", "nft_id": "KUCHIUYA-NFT-035", "ref_image_rel": "../public/media/nfts/KUCHIUYA-NFT-035.webp", "ref_image_abs": "/Users/kuchimac/Desktop/kuchiuyas.com/public/media/nfts/KUCHIUYA-NFT-035.webp", "camera_beat_choreography": "Travelling rápido en salón jurídico oscuro con firma de sello rojo y mirada de complicidad estratégica.", "flow_prompt_en": "35mm political-noir thriller shot, calculating hyper-realistic bipedal humanoid pig legal strategist in crisp olive military-dress coat and polished brass buttons standing in an oak-paneled archive room, stamping a thick wax seal onto legal parchment while casting a shrewd knowing smirk toward camera, dramatic Venetian-blind shadows, photorealistic, 24fps."}, {"id": "T17", "segment": "SEG_E", "start_sec": 123.6, "end_sec": 131.6, "duration_sec": 8.0, "energy": 0.205, "act_ref": "Acto III · El Sacerdote & Los Dijous", "lyric_es": "«¡El Colla que doblegó al Beni! Hoy nos aparece...»", "title_card": "", "character_name": "Osmaro Melayev · Dinastía Dijous", "nft_id": "KUCHIUYA-NFT-007", "ref_image_rel": "../public/media/nfts/KUCHIUYA-NFT-007.webp", "ref_image_abs": "/Users/kuchimac/Desktop/kuchiuyas.com/public/media/nfts/KUCHIUYA-NFT-007.webp", "camera_beat_choreography": "Corte rítmico cada 2 beats sobre altar andino-político y bóveda financiera sombría.", "flow_prompt_en": "35mm grand satirical-epic shot, commanding hyper-realistic bipedal humanoid Andean solar-priest pig wearing an embroidered ceremonial crimson-and-gold poncho and traditional hat, raising both arms before soaring stone steps and swirling incense smoke while shadowy minipig bankers watch from gilded upper galleries, monumental scale, golden torches, 24fps."}, {"id": "T18", "segment": "SEG_E", "start_sec": 131.6, "end_sec": 139.6, "duration_sec": 8.0, "energy": 0.221, "act_ref": "Acto III · Cabalgata en Mocoví", "lyric_es": "«...junto al cuatrero de Mocoví en la pampa bravía»", "title_card": "", "character_name": "Joshe Cruz & Chelo · Pampa Bravía", "nft_id": "KUCHIUYA-NFT-053", "ref_image_rel": "../public/media/nfts/KUCHIUYA-NFT-053.webp", "ref_image_abs": "/Users/kuchimac/Desktop/kuchiuyas.com/public/media/nfts/KUCHIUYA-NFT-053.webp", "camera_beat_choreography": "Tracking shot paralelo a galope bajo cielo rojo de tormenta sobre llanura inundada de Mocoví.", "flow_prompt_en": "High-octane 35mm cinema tracking shot: two hyper-realistic bipedal humanoid pig riders —a rugged borderland tracker in leather hat and a towering wild-boar patriarch in dark coat— galloping side by side on dark horses through shallow glowing floodwaters of the Beni savanna under a crimson lightning sky, water spraying in slow-motion sparks, epic Western-opera energy."}, {"id": "T19", "segment": "SEG_E", "start_sec": 139.6, "end_sec": 147.4, "duration_sec": 7.8, "energy": 0.215, "act_ref": "Acto III · Pandemia & Profecía", "lyric_es": "«gritando al cielo su negra profecía... ¡Por toda la eternidad todavía!»", "title_card": "LA MUERTE NO CIERRA SU HISTORIA", "character_name": "Dr. Chelo Vargo «Dr. Mortis»", "nft_id": "KUCHIUYA-NFT-033", "ref_image_rel": "../public/media/nfts/KUCHIUYA-NFT-033.webp", "ref_image_abs": "/Users/kuchimac/Desktop/kuchiuyas.com/public/media/nfts/KUCHIUYA-NFT-033.webp", "camera_beat_choreography": "Doble exposición cinematográfica: monitor cardíaco en terapia intensiva fundido con campanas de Sucre bajo lluvia.", "flow_prompt_en": "35mm poetic tragic cinema shot, aged hyper-realistic bipedal humanoid wild-boar doctor lying beside glowing green ICU vital monitors reflected on rain-streaked glass, his eyes snapping open with fierce unbroken spirit as spectral golden light from colonial Sucre bell-towers dissolves into storm clouds above him, haunting emotional depth, 24fps."}, {"id": "T20", "segment": "SEG_E", "start_sec": 147.4, "end_sec": 155.0, "duration_sec": 7.6, "energy": 0.244, "act_ref": "Clímax · Las Ocho Sombras", "lyric_es": "[Solo eléctrico pico 06:48 · Ocho sombras imperiales en el Beni]", "title_card": "", "character_name": "Los 8 Hijos de la Prole del Beni", "nft_id": "KUCHIUYA-NFT-071", "ref_image_rel": "../public/media/nfts/KUCHIUYA-NFT-071.webp", "ref_image_abs": "/Users/kuchimac/Desktop/kuchiuyas.com/public/media/nfts/KUCHIUYA-NFT-071.webp", "camera_beat_choreography": "Push-in vertiginoso en formación V de ocho figuras entre humo dorado y reflectores.", "flow_prompt_en": "35mm blockbuster climax shot, eight hyper-realistic bipedal humanoid wild-boar and pig heirs walking forward in ominous V-formation through golden haze and muddy savanna road —some in crisp white medical coats, others in dark ranching leather— backlit by blazing stadium-amber storm light synchronized to soaring rock guitar solo, slow-motion dust and embers rising."}, {"id": "T21", "segment": "SEG_E", "start_sec": 155.0, "end_sec": 162.0, "duration_sec": 7.0, "energy": 0.239, "act_ref": "Clímax · Coro Rock-Ópera & Post-Créditos Tease", "lyric_es": "[Solo eléctrico pico 06:56 · Estallido sinfónico final & rugido del Sur]", "title_card": "", "character_name": "Lord Melena Eléctrica & El León del Sur", "nft_id": "KUCHIUYA-NFT-052", "ref_image_rel": "../public/media/nfts/KUCHIUYA-NFT-052.webp", "ref_image_abs": "/Users/kuchimac/Desktop/kuchiuyas.com/public/media/nfts/KUCHIUYA-NFT-052.webp", "camera_beat_choreography": "Ráfaga de 3 micro-pulsos en cámara alrededor de guitarra incendiaria en la pampa nocturna.", "flow_prompt_en": "Explosive 35mm rock-opera finale shot, hyper-realistic bipedal humanoid pig virtuoso guitarist with wild windswept mane in black leather frock coat shredding an electric Gibson guitar on a rain-slicked wooden ranch porch while crimson lightning fractures the night sky behind him, flying sparks and dramatic stage-quality chiaroscuro lighting, 24fps."}, {"id": "T22", "segment": "SEG_E", "start_sec": 162.0, "end_sec": 168.6, "duration_sec": 6.6, "energy": 0.143, "act_ref": "Título Final", "lyric_es": "[Acorde sinfónico conclusivo · Silencio de acero]", "title_card": "EL ANESTESIÓLOGO · EL COLLA QUE DOBLEGÓ AL BENI · PELÍCULA 68 MIN · PRÓXIMAMENTE", "character_name": "Dr. Chelo Vargo «Dr. Mortis»", "nft_id": "KUCHIUYA-NFT-033", "ref_image_rel": "../public/media/nfts/KUCHIUYA-NFT-033.webp", "ref_image_abs": "/Users/kuchimac/Desktop/kuchiuyas.com/public/media/nfts/KUCHIUYA-NFT-033.webp", "camera_beat_choreography": "Congelado monumental hacia negro absoluto mientras el último acorde de guitarra se apaga.", "flow_prompt_en": "Final iconic 35mm cinema portrait, hyper-realistic bipedal humanoid wild-boar aristocrat doctor standing alone in dramatic silhouette against glowing embers and mist, subtle breath exhale into cold night air as camera slowly pulls back into deep velvet darkness, razor-sharp golden rim light along his brow and tusks, timeless legendary aura."}], "film_68min_acts": [{"id": "PROLOGO", "act": "Prólogo", "title": "El Velo de Tul y los Tres Golpes de Joshe", "time_range": "00:00 – 04:00", "duration_min": 4, "setting": "Mansión Vargo · Trinidad, Beni (1981, 03:15 AM)", "cast": ["KUCHIUYA-NFT-033", "KUCHIUYA-NFT-009", "KUCHIUYA-NFT-053"], "ost_track": "22_Suno_El_Kuchiuya_Nace_Del_Pecado_Humano.m4a + Flow Cue 1", "summary": "Bajo un mosquitero de tul asfixiante, Chelo y Rosa representan el Barroco Carnal mezclado con sátira burocrática a la Paulovich hasta que tres golpes de Joshe anuncian la toma de El Teniente."}, {"id": "CAP_01", "act": "Acto I", "title": "Cap. 1 · Mi Roca Pradel y los Mausers del Viejo Maclovio", "time_range": "04:00 – 10:00", "duration_min": 6, "setting": "Sucre / Sanchanchino · 1953", "cast": ["KUCHIUYA-NFT-056", "KUCHIUYA-NFT-051", "KUCHIUYA-NFT-035", "KUCHIUYA-NFT-033"], "ost_track": "30_Suno_Desde_El_Polvo_Hasta_El_Cielo.m4a + Flow Cue 2", "summary": "La herencia guerrera de Don Maclovio, la presión de Maclovia y Lucrecia, el molde de los bastardos Nepomuceno y Aquiles Baeza, y el primer disparo que marca para siempre al joven Chelo."}, {"id": "CAP_02", "act": "Acto I", "title": "Cap. 2 · San Pancho Javalié y «El Anestesiólogo Dios»", "time_range": "10:00 – 16:00", "duration_min": 6, "setting": "Universidad de Sanchanchino · Años 70", "cast": ["KUCHIUYA-NFT-070", "KUCHIUYA-NFT-034", "KUCHIUYA-NFT-033"], "ost_track": "Flow Cue 3: Operating Room Time Freeze", "summary": "Auge de las facciones radicales en el claustro frente al dogma clínico del Dr. Zacarías Blanco Elcano: el anestesiólogo como soberano absoluto del tiempo y la conciencia."}, {"id": "CAP_03", "act": "Acto I", "title": "Cap. 3 · Bajada al Infierno Verde y el Nacimiento de «Dr. Mortis»", "time_range": "16:00 – 22:00", "duration_min": 6, "setting": "Hospital del Puerco & Pezuña Blindada · Trinidad, 1978–1981", "cast": ["KUCHIUYA-NFT-033", "KUCHIUYA-NFT-009", "KUCHIUYA-NFT-053"], "ost_track": "06_Suno_El_Espejo_No_Miente.wav", "summary": "Chelo desciende al Beni como cirujano implacable. Tras un ajuste de cuentas nocturno surge el apodo de Dr. Mortis y su alianza indestructible con el cuatrero de Mocoví, Joshe Cruz Diebruni."}, {"id": "CAP_04", "act": "Acto II", "title": "Cap. 4 · La Ford F-150 y el Desfile de los Cadáveres Políticos", "time_range": "22:00 – 28:00", "duration_min": 6, "setting": "Carretera nocturna al Isiboro Sécure · Noviembre 1981", "cast": ["KUCHIUYA-NFT-033", "KUCHIUYA-NFT-053"], "ost_track": "Flow Cue 4: Isiboro Dust & Diesel Caravan", "summary": "En el vacío del Narco-Estado, Chelo rechaza llamar a los coroneles de La Paz y decide resolver el cerco personalmente sin pagar comisiones sobre su tierra ni sus pistas."}, {"id": "CAP_05", "act": "Acto II", "title": "Cap. 5 · Marcial Fabricano y el Caballo Espantado", "time_range": "28:00 – 34:00", "duration_min": 6, "setting": "Tranca y Claro de El Teniente · Alba de 1981", "cast": ["KUCHIUYA-NFT-049", "KUCHIUYA-NFT-022", "KUCHIUYA-NFT-033"], "ost_track": "04_Suno_Himno_Somos_Cerdos_Si_Pero_No_Del_Corral.wav", "summary": "Los peones desertan ante cien Kuchiuyas del Museo del Óxido liderados por Marcial Fabricano. Chelo espanta su propio caballo alazán negro demostrando que no existe retirada posible."}, {"id": "CAP_06", "act": "Acto II", "title": "Cap. 6 · El Duelo en El Teniente · Precisión contra Masa", "time_range": "34:00 – 41:00", "duration_min": 7, "setting": "Hacienda El Teniente & Mocoví · 1981–1985", "cast": ["KUCHIUYA-NFT-033", "KUCHIUYA-NFT-053", "KUCHIUYA-NFT-045"], "ost_track": "el-anestesiologo-chelo-vargo.mp3 (Secciones B–D)", "summary": "Estalla el himno '¡El Colla que doblegó al Beni!'. Chelo recupera la estancia por sangre y astucia, consolidando el eje inquebrantable entre la bata clínica y la pampa de Mocoví."}, {"id": "CAP_07", "act": "Acto II", "title": "Cap. 7 · La Prole de Espino · Ocho Hijos Estilo Karamázov", "time_range": "41:00 – 48:00", "duration_min": 7, "setting": "Quirófano 1996 (Elmer Vargo) & Haciendas", "cast": ["KUCHIUYA-NFT-023", "KUCHIUYA-NFT-011", "KUCHIUYA-NFT-033"], "ost_track": "07_Suno_La_Verdad_Material.wav", "summary": "Retrato coral de los ocho hijos en el Beni divididos entre ciencia y pampa. En 1996, el cuarto hijo Dr. Elmer Vargo ejecuta una colecistectomía por incisión de Kocher con precisión patrimonial."}, {"id": "CAP_08", "act": "Acto III", "title": "Cap. 8 · El Reinado del Sacerdote y los Banqueros Dijous", "time_range": "48:00 – 54:00", "duration_min": 6, "setting": "Palacio & Bóvedas de Sudachonia · Siglo XXI", "cast": ["KUCHIUYA-NFT-007", "KUCHIUYA-NFT-026", "KUCHIUYA-NFT-055"], "ost_track": "16_Suno_Elite_Indomable.m4a", "summary": "Osmaro Melayev organiza políticamente a las masas Kuchiuyas mientras los Dijous financian ambos bandos desde las sombras, anunciando el choque generacional del siglo XXI."}, {"id": "CAP_09", "act": "Acto III", "title": "Cap. 9 · La Pandemia y el Último Monitor Vital", "time_range": "54:00 – 60:00", "duration_min": 6, "setting": "Terapia Intensiva & Campanarios de Sucre · 2020–2021", "cast": ["KUCHIUYA-NFT-033", "KUCHIUYA-NFT-034"], "ost_track": "Flow Cue 5: Karamazov Eight Shadows Requiem", "summary": "La pandemia abate el cuerpo del patriarca, pero el recuerdo de su beata madre en Sucre y el eco de su voluntad se niegan a extinguirse: Chelo murió en la pandemia pero el alma no cierra."}, {"id": "CAP_10", "act": "Acto III", "title": "Cap. 10 · Las Ocho Sombras Imperiales · Profecía en Mocoví", "time_range": "60:00 – 66:00", "duration_min": 6, "setting": "Pampa de Mocoví bajo tormenta roja", "cast": ["KUCHIUYA-NFT-071", "KUCHIUYA-NFT-033", "KUCHIUYA-NFT-053", "KUCHIUYA-NFT-052"], "ost_track": "01_EL_ANESTESIOLOGO_REMASTER_CINEMATICO_LIMPIO.mp3 (Clímax 05:31–07:09)", "summary": "Los ocho hijos marchan sobre el lodo del Beni entre medicina y pradera mientras las sombras de Chelo y Diego/Joshe galopan en la tempestad lanzando su profecía eterna."}, {"id": "POST_CREDITOS", "act": "Post-Créditos", "title": "El Rugido desde Alchantamina", "time_range": "66:00 – 68:00", "duration_min": 2, "setting": "Frontera Sur de Sudachonia", "cast": ["KUCHIUYA-NFT-018", "KUCHIUYA-NFT-032"], "ost_track": "01_Suno_Te_Quiero_Pelucon_Milei_Remix.wav + Flow Cue 6", "summary": "Xelvir Gadon Mirra, el León Porcino de Alchantamina, posa la bota sobre el mapa de Sudachonia anunciando la tormenta libertaria del Libro II."}]}</script>
+<script>
+const DATA = JSON.parse(document.getElementById("timelineData").textContent);
+const STORAGE_KEY = "chelo_vargo_trailer_status_v1";
+let audioMode = "trailer";
+let timerSeconds = 90;
+let timerHandle = null;
+let lastBeatIdx = -1;
+
+const audioEl = document.getElementById("audioPlayer");
+const pulseDot = document.getElementById("pulseDot");
+
+function showToast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(t._tid);
+  t._tid = setTimeout(() => t.classList.remove("show"), 2200);
+}
+
+function fmtTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = (sec % 60).toFixed(1).padStart(4, "0");
+  return String(m).padStart(2, "0") + ":" + s;
+}
+
+function getStatusMap() {
+  try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); }
+  catch (e) { return {}; }
+}
+
+function saveStatus(id, val) {
+  const map = getStatusMap();
+  map[id] = val;
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(map));
+  updateProgress();
+}
+
+function updateProgress() {
+  const map = getStatusMap();
+  const done = DATA.shots.filter(s => map[s.id] === "done").length;
+  const working = DATA.shots.filter(s => map[s.id] === "working").length;
+  document.getElementById("progressStats").innerHTML =
+    `Progreso Flow ULTRA: <strong>${done} / ${DATA.shots.length}</strong> descargados · ${working} generando`;
+}
+
+function setAudioMode(mode) {
+  audioMode = mode;
+  document.getElementById("btnModeTrailer").classList.toggle("active", mode === "trailer");
+  document.getElementById("btnModeFull").classList.toggle("active", mode === "full");
+  const src = mode === "trailer" ? DATA.meta.trailer_audio_rel : DATA.meta.master_audio_rel;
+  audioEl.src = src;
+  audioEl.load();
+  renderSegments();
+}
+
+function renderSegments() {
+  const wrap = document.getElementById("segPills");
+  wrap.innerHTML = "";
+  DATA.audio_medley_segments.forEach(seg => {
+    const b = document.createElement("button");
+    b.className = "seg-pill";
+    const t = audioMode === "trailer" ? seg.medley_start_sec : seg.src_start_sec;
+    b.textContent = `${seg.id} (${fmtTime(t)})`;
+    b.title = seg.label + " — " + seg.summary;
+    b.onclick = () => {
+      audioEl.currentTime = t;
+      audioEl.play().catch(() => {});
+    };
+    wrap.appendChild(b);
+  });
+}
+
+function jumpToShot(sec) {
+  if (audioMode !== "trailer") {
+    setAudioMode("trailer");
+  }
+  audioEl.currentTime = sec;
+  audioEl.play().catch(() => {});
+}
+
+function copyText(txt, label) {
+  navigator.clipboard.writeText(txt).then(
+    () => showToast("Copiado: " + label),
+    () => showToast("Copia manual requerida")
+  );
+}
+
+function copyFfmpegCmd() {
+  copyText("python3 scripts/ensamblar_trailer_chelo_vargo.py --build-animatic --aspect 16:9", "Comando ffmpeg 16:9");
+}
+
+function startAntiBanTimer() {
+  clearInterval(timerHandle);
+  timerSeconds = 90;
+  renderTimer();
+  timerHandle = setInterval(() => {
+    timerSeconds -= 1;
+    if (timerSeconds <= 0) {
+      clearInterval(timerHandle);
+      timerSeconds = 0;
+      renderTimer();
+      showToast("Listo para enviar siguiente clip en Google Flow ULTRA");
+    } else {
+      renderTimer();
+    }
+  }, 1000);
+}
+
+function resetAntiBanTimer() {
+  clearInterval(timerHandle);
+  timerSeconds = 90;
+  renderTimer();
+}
+
+function renderTimer() {
+  const m = String(Math.floor(timerSeconds / 60)).padStart(2, "0");
+  const s = String(timerSeconds % 60).padStart(2, "0");
+  document.getElementById("timerDisplay").textContent = m + ":" + s;
+}
+
+function switchTab(name) {
+  document.getElementById("tabTrailer").classList.toggle("hidden", name !== "trailer");
+  document.getElementById("tabFilm").classList.toggle("hidden", name !== "film");
+  document.getElementById("tabBtnTrailer").classList.toggle("active", name === "trailer");
+  document.getElementById("tabBtnFilm").classList.toggle("active", name === "film");
+}
+
+function renderShots() {
+  const grid = document.getElementById("shotsGrid");
+  const stMap = getStatusMap();
+  grid.innerHTML = "";
+  DATA.shots.forEach(sh => {
+    const st = stMap[sh.id] || "pending";
+    const card = document.createElement("article");
+    card.className = "shot-card";
+    card.id = "card-" + sh.id;
+    const titleTag = sh.title_card ? `<div class="title-card-tag">TÍTULO: ${sh.title_card}</div>` : "";
+    card.innerHTML = `
+      <div class="shot-head">
+        <img class="shot-thumb" src="${sh.ref_image_rel}" alt="${sh.character_name}" loading="lazy" />
+        <div class="shot-title-block">
+          <div class="shot-id-line">
+            <span class="shot-num">${sh.id} · ${fmtTime(sh.start_sec)} – ${fmtTime(sh.end_sec)} (${sh.duration_sec}s)</span>
+            <button class="btn" style="padding:4px 8px;font-size:0.72rem;" onclick="jumpToShot(${sh.start_sec})">▶ Escuchar</button>
+          </div>
+          <div class="shot-char">${sh.character_name} · <span style="color:var(--gold)">${sh.nft_id}</span></div>
+          <div class="shot-act">${sh.act_ref} · Energía ${sh.energy}</div>
+          ${titleTag}
+        </div>
+      </div>
+      <div class="shot-body">
+        <div class="lyric-box">${sh.lyric_es}</div>
+        <div class="cam-note">🎥 <strong>Cámara/Ritmo:</strong> ${sh.camera_beat_choreography}</div>
+        <div class="prompt-box">${sh.flow_prompt_en}</div>
+        <div class="shot-actions">
+          <button class="btn active" onclick='copyText(${JSON.stringify(sh.flow_prompt_en)}, "Prompt ${sh.id}")'>📋 Copiar Prompt Flow ULTRA</button>
+          <button class="btn" onclick='copyText(${JSON.stringify(sh.ref_image_abs)}, "Ruta Imagen ${sh.nft_id}")'>🖼 Copiar Ruta Ref</button>
+          <select class="status-sel" data-st="${st}" onchange="this.dataset.st=this.value; saveStatus('${sh.id}', this.value);">
+            <option value="pending" ${st==="pending"?"selected":""}>Pendiente</option>
+            <option value="working" ${st==="working"?"selected":""}>Generando en Flow</option>
+            <option value="done" ${st==="done"?"selected":""}>Descargado (${sh.id}.mp4)</option>
+          </select>
+        </div>
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+  updateProgress();
+}
+
+function renderFilm() {
+  const bar = document.getElementById("filmBar");
+  const grid = document.getElementById("chaptersGrid");
+  bar.innerHTML = "";
+  grid.innerHTML = "";
+  DATA.film_68min_acts.forEach(ch => {
+    const seg = document.createElement("div");
+    let cls = "act-i";
+    if (ch.act === "Prólogo") cls = "act-pro";
+    else if (ch.act === "Acto II") cls = "act-ii";
+    else if (ch.act === "Acto III") cls = "act-iii";
+    else if (ch.act === "Post-Créditos") cls = "act-post";
+    seg.className = "film-seg " + cls;
+    seg.style.width = ((ch.duration_min / 68) * 100).toFixed(2) + "%";
+    seg.textContent = ch.id.replace("CAP_", "C");
+    seg.title = `${ch.title} (${ch.time_range})`;
+    seg.onclick = () => document.getElementById("chap-" + ch.id).scrollIntoView({ behavior: "smooth", block: "center" });
+    bar.appendChild(seg);
+
+    const card = document.createElement("article");
+    card.className = "chap-card";
+    card.id = "chap-" + ch.id;
+    const chips = ch.cast.map(c => `<span class="chip">${c}</span>`).join("");
+    card.innerHTML = `
+      <div class="chap-head">
+        <span class="chap-act">${ch.act}</span>
+        <span class="chap-time">⏱ ${ch.time_range} (${ch.duration_min} min)</span>
+      </div>
+      <h3 class="chap-title">${ch.title}</h3>
+      <div class="chap-meta">📍 ${ch.setting} &nbsp;|&nbsp; 🎵 ${ch.ost_track}</div>
+      <p class="chap-sum">${ch.summary}</p>
+      <div class="cast-chips">${chips}</div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+audioEl.addEventListener("timeupdate", () => {
+  const t = audioEl.currentTime;
+  const beatIdx = Math.floor(t / DATA.meta.beat_sec);
+  if (beatIdx !== lastBeatIdx) {
+    lastBeatIdx = beatIdx;
+    pulseDot.classList.add("beat");
+    setTimeout(() => pulseDot.classList.remove("beat"), 110);
+  }
+  if (audioMode === "trailer") {
+    const active = DATA.shots.find(s => t >= s.start_sec && t < s.end_sec) || DATA.shots[DATA.shots.length - 1];
+    if (active) {
+      document.getElementById("liveShotLabel").textContent =
+        `${active.id} (${fmtTime(active.start_sec)} – ${fmtTime(active.end_sec)}) · ${active.act_ref}`;
+      document.getElementById("liveLyric").textContent = active.lyric_es;
+      document.getElementById("liveMeta").textContent =
+        `Personaje: ${active.character_name} (${active.nft_id})`;
+      document.querySelectorAll(".shot-card.playing").forEach(el => el.classList.remove("playing"));
+      const activeCard = document.getElementById("card-" + active.id);
+      if (activeCard) activeCard.classList.add("playing");
+    }
+  } else {
+    document.getElementById("liveShotLabel").textContent = `Máster Completo · ${fmtTime(t)} / 07:09.8`;
+    document.getElementById("liveLyric").textContent = "Reproduciendo himno completo original (37_Suno_Relato_Epico_Cinematico.mp3)";
+    document.getElementById("liveMeta").textContent = "Cambia a 'Tráiler Medley (02:48.6)' para sincronía plano por plano.";
+  }
+});
+
+setAudioMode("trailer");
+renderShots();
+renderFilm();
+</script>
+</body>
+</html>

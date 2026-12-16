@@ -1,0 +1,81 @@
+[
+  {
+    "id": "JOB_MUS_01",
+    "title": "Tema Genérico Serie-Película (La menor · 85.5 BPM)",
+    "engine": "flow_music_web",
+    "status": "queued",
+    "ref_nft": "",
+    "output_rel": "01_MUSICA_Y_STEMS/flow_music_tema_generico_aminor.mp3",
+    "prompt": "Universal cinematic Western-Amazonian orchestral theme in A minor at 85.5 BPM, wide transparent studio mix, zero vocal clutter, zero wall of noisy distortion. Solo nylon Spanish guitar, deep cello ostinato, noble French horns, dry taiko drums, clean baritone electric guitar motif at climax."
+  },
+  {
+    "id": "JOB_IMG_01",
+    "title": "Keyframe Piloto 1 · Patriarca Anestesiólogo (1981)",
+    "engine": "gemini_api_image",
+    "status": "queued",
+    "ref_nft": "KUCHIUYA-NFT-033",
+    "ref_image_rel": "public/media/nfts/KUCHIUYA-NFT-033.webp",
+    "output_rel": "03_COLA_SEGUNDO_PLANO_FLOW_Y_GEMINI/salidas_segundo_plano/KF_01_PATRIARCA_1981.png",
+    "prompt": "35mm anamorphic cinema frame, 16:9 widescreen, hyper-realistic bipedal humanoid wild-boar aristocrat doctor of Ariplanteater in humid midnight colonial bedroom mist behind sheer white mosquito netting, amber lamp rim light, carved wooden shadows, moody film grain, no text."
+  },
+  {
+    "id": "JOB_IMG_02",
+    "title": "Keyframe Piloto 2 · Amigo Leal Cuatrero de Mocoví (1981)",
+    "engine": "gemini_api_image",
+    "status": "queued",
+    "ref_nft": "KUCHIUYA-NFT-053",
+    "ref_image_rel": "public/media/nfts/KUCHIUYA-NFT-053.webp",
+    "output_rel": "03_COLA_SEGUNDO_PLANO_FLOW_Y_GEMINI/salidas_segundo_plano/KF_02_AMIGO_PAMPA_MOCOVI.png",
+    "prompt": "35mm anamorphic cinema frame, 16:9 widescreen, hyper-realistic bipedal humanoid borderland pig tracker of Ariplanteater wearing weathered wide-brim leather hat and mud-dusted poncho beside a glowing savanna campfire in misty floodplains, coiled rope in five-fingered hand, noir lighting."
+  },
+  {
+    "id": "JOB_IMG_03",
+    "title": "Keyframe Piloto 3 · Cuarto Hijo Cirujano y Piloto (1996)",
+    "engine": "gemini_api_image",
+    "status": "queued",
+    "ref_nft": "KUCHIUYA-NFT-011",
+    "ref_image_rel": "public/media/nfts/KUCHIUYA-NFT-011.webp",
+    "output_rel": "03_COLA_SEGUNDO_PLANO_FLOW_Y_GEMINI/salidas_segundo_plano/KF_03_CUARTO_HIJO_QUIROFANO_1996.png",
+    "prompt": "35mm anamorphic cinema frame, 16:9 widescreen, young hyper-realistic bipedal humanoid wild-boar surgeon-pilot in sterile green scrubs under cool overhead operating theater lamps, five-fingered gloved hands steady above emerald glowing vital monitor, crisp 1996 film aesthetic, no text."
+  },
+  {
+    "id": "JOB_IMG_04",
+    "title": "Keyframe Piloto 4 · Presagio Terapia Intensiva (2020)",
+    "engine": "gemini_api_image",
+    "status": "queued",
+    "ref_nft": "KUCHIUYA-NFT-033",
+    "ref_image_rel": "public/media/nfts/KUCHIUYA-NFT-033.webp",
+    "output_rel": "03_COLA_SEGUNDO_PLANO_FLOW_Y_GEMINI/salidas_segundo_plano/KF_04_PANDEMIA_2020.png",
+    "prompt": "35mm anamorphic cinema frame, 16:9 widescreen, venerable 87-year-old silver-bristled bipedal humanoid wild-boar elder beside rain-streaked glass reflecting emerald vital monitors and faint golden cathedral bell haze in deep tragic chiaroscuro, photorealistic, no text."
+  },
+  {
+    "id": "JOB_VID_01",
+    "title": "Tráiler B Plano 1 · Apertura Mosquitero Trópico",
+    "engine": "flow_ultra_web",
+    "status": "queued",
+    "ref_nft": "KUCHIUYA-NFT-033",
+    "ref_image_rel": "public/media/nfts/KUCHIUYA-NFT-033.webp",
+    "output_rel": "output/trailer_chelo_vargo/clips/T01.mp4",
+    "prompt": "35mm anamorphic slow push-in through white mosquito-netting mist toward hyper-realistic bipedal humanoid wild-boar patriarch in pinstripe silk robe illuminated by warm amber lamp, 24fps."
+  },
+  {
+    "id": "JOB_VID_02",
+    "title": "Tráiler B Plano 2 · Mocoví Fogata y Lazo",
+    "engine": "flow_ultra_web",
+    "status": "queued",
+    "ref_nft": "KUCHIUYA-NFT-053",
+    "ref_image_rel": "public/media/nfts/KUCHIUYA-NFT-053.webp",
+    "output_rel": "output/trailer_chelo_vargo/clips/T10.mp4",
+    "prompt": "35mm gritty tracking side dolly around hyper-realistic bipedal humanoid pig tracker in worn leather hat beside riverside campfire smoke and savanna mist at night, 24fps."
+  },
+  {
+    "id": "JOB_VID_03",
+    "title": "Tráiler B Plano 3 · Las 8 Sombras en Formación V",
+    "engine": "flow_ultra_web",
+    "status": "queued",
+    "ref_nft": "KUCHIUYA-NFT-071",
+    "ref_image_rel": "public/media/nfts/KUCHIUYA-NFT-071.webp",
+    "output_rel": "output/trailer_chelo_vargo/clips/T20.mp4",
+    "prompt": "35mm blockbuster climax push-in, eight hyper-realistic bipedal humanoid wild-boar and pig heirs walking forward in ominous V-formation through golden storm haze and mud road, 24fps."
+  }
+]

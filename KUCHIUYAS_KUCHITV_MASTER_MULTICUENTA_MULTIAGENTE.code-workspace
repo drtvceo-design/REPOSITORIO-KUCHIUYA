@@ -19,6 +19,18 @@
     {
       "name": "04_PLUGIN_ECOSISTEMA_DIGITAL_PANACEA",
       "path": "/Users/kuchimac/.gemini/config/plugins/ecosistema-digital-panacea"
+    },
+    {
+      "name": "05_ESTUDIO_MUSA_SERIE_PILOTO_CHELO_VARGO",
+      "path": "/Users/kuchimac/Desktop/kuchiuyas.com/08_PELICULA_CHELO_VARGO_EL_ANESTESIOLOGO"
+    },
+    {
+      "name": "06_ENTORNO_TRABAJO_NOTAS_MUSICA_NOTEBOOKLM_REDES",
+      "path": "/Users/kuchimac/Desktop/kuchiuyas.com/09_ENTORNO_TRABAJO_KUCHIUYAS"
+    },
+    {
+      "name": "07_PLUGIN_ESTUDIO_ARIPLANTEATER_MUSA",
+      "path": "/Users/kuchimac/.gemini/config/plugins/kuchiuyas-estudio-ariplanteater-musa"
     }
   ],
   "settings": {
@@ -31,8 +43,9 @@
     },
     "search.followSymlinks": false,
     "kuchiuyas.ecosistema": {
-      "actualizado": "2026-12-15",
+      "actualizado": "2026-12-16",
       "cortafuegosJudicial": "ESTRICTO_CERO_MEZCLA_CON_00_DESPACHO_UNICO_TODOS_LOS_CASOS_Y_LITIGIOS",
+      "pluginEstudioMusa": "kuchiuyas-estudio-ariplanteater-musa",
       "canalesOficiales": {
         "web": "https://kuchiuyas.com/",
         "facebook_kuchitv": "https://www.facebook.com/kuchiuya/",
@@ -66,6 +79,22 @@
         "arquitecto-universolife",
         "coordinador-nocturno-ava"
       ],
+      "orquestadoresMusa": {
+        "directoraCreativa": "agente-musa-creatividad-kuchiuya",
+        "lineasOrquestadoras": [
+          "orquestador-canon-razas-anagramas-albur",
+          "orquestador-serie-pelicula-el-anestesiologo",
+          "orquestador-web-nft-blockchain-dao",
+          "orquestador-flow-musica-notebooklm-kuchitv"
+        ],
+        "especialistasSeriePelicula": [
+          "agente-chelo-vargo-vergoglio",
+          "agente-diego-cruz-mocovi",
+          "agente-prole-8-hijos-beni",
+          "agente-antagonistas-y-eras-ariplanteater",
+          "agente-director-musical-cinematico-chelo"
+        ]
+      },
       "gobernanzaMultiModelo": {
         "antigravity": "AGENTS.md",
         "gemini": "GEMINI.md",

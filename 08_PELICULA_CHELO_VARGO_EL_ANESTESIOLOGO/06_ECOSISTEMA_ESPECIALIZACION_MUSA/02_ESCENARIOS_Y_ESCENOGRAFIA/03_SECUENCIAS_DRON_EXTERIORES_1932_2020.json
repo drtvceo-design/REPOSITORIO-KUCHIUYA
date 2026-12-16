@@ -1,0 +1,74 @@
+{
+  "project": "El Anestesiologo - Serie Piloto 55 min (Ariplanteater / Sudachonia)",
+  "director_creativo": "MUSA",
+  "musical_clock": {
+    "key": "A minor",
+    "bpm": 85.5,
+    "beat_sec": 0.7018
+  },
+  "sequences": [
+    {
+      "id": "SEQ-DRON-01",
+      "location": "Sucre (Sanchanchino)",
+      "eras": ["1932-1935", "1952-1953", "1968-1975", "2020"],
+      "shots": ["A: Cenital tejas coloniales", "B: Descenso entre campanarios blancos", "C: Calle empedrada / claustro San Pancho Javalie"],
+      "prompt_flow": "35mm anamorphic aerial drone establishing shot over colonial whitewashed highland city of Sucre at golden dawn (2800m altitude), gliding over terracotta clay-tile roofs, white church bell towers, stone colonial arches and dry Andean hills surrounding the valley, warm chiaroscuro morning sun, subtle chimney smoke, zero modern signs, zero text, 24fps."
+    },
+    {
+      "id": "SEQ-DRON-02",
+      "location": "Haciendas Senoriales de Sucre y Chuquisaca (Ref. Hacienda El Romeral -> Mi Roca Pradel)",
+      "eras": ["1932-1935", "1952-1953", "1975", "2020"],
+      "shots": ["A: Rio pedregoso, ovejas y cerros de Chuquisaca", "B: Orbita sobre casona 2 plantas rojo terracota/blanco y espadana 3 vanos", "C: Rasante por balaustrada con copones, pileta celeste y porton"],
+      "prompt_flow": "35mm anamorphic aerial drone orbit over a stately two-story Bolivian republican country hacienda in a Chuquisaca dry valley: deep terracotta-red stucco walls with crisp white quoined corners, white molded stringcourse separating two floors, French balconies with red balusters, steeply pitched red four-hip roof with white dentil cornice, red-and-white perimeter balustrade with white spheres surrounding a lawn with a rustic stone fountain over a light-blue pool, adjacent three-arch brick bell-gable with bronze bell and an ancient walnut tree beside yellow wildflower meadows, steep mountain slopes and a wide stony riverbed with grazing sheep below. Golden afternoon Andean sunlight, zero text, zero watermarks, 24fps."
+    },
+    {
+      "id": "SEQ-DRON-03",
+      "location": "La Paz (La Hoya de los Colmillos Altos)",
+      "eras": ["1952", "1970s", "1985", "2006-2019", "2020"],
+      "shots": ["A: Picada vertical sobre hoyada y nevado", "B: Neblina entre edificios de ladrillo y marmol", "C: Descenso a plaza ministerial y Parlamento del Charco"],
+      "prompt_flow": "35mm anamorphic dramatic high-angle drone shot descending into the steep vertical canyon city of La Paz at 3600m under cool mist, towering snow-capped mountain peak in background, dense terracotta brick canyons, stone plazas and cold marble government facades caught in shafts of highland light, moody political noir atmosphere, zero text, 24fps."
+    },
+    {
+      "id": "SEQ-DRON-04",
+      "location": "El Chapare (Corredor Verde Andes -> Amazonia)",
+      "eras": ["1970", "1981", "1996"],
+      "shots": ["A: Salida de neblina andina", "B: Cornisa verde esmeralda y cascadas", "C: Apertura hacia rios caudalosos del llano"],
+      "prompt_flow": "35mm anamorphic continuous aerial drone plunge moving out of cold misty Andean mountain pass down into emerald lush Chapare cloud forest, winding cliffside road curling beside steep jungle waterfalls and wide muddy-green tropical rivers emerging toward the eastern plains, humid volumetric mist, dramatic passage of time, zero text, 24fps."
+    },
+    {
+      "id": "SEQ-DRON-05",
+      "location": "El Beni (Pampas Rojas y Rio Mamore)",
+      "eras": ["1970", "1981", "1996", "2020"],
+      "shots": ["A: Horizonte plano electrico", "B: Rasante sobre meandros del Mamore", "C: Pastizales inundables e islas de monte"],
+      "prompt_flow": "35mm anamorphic sweeping aerial drone shot across vast flooded Amazonian savannas of Beni at fiery crimson-gold sunset, winding amber meanders of the Mamore river reflecting thunderheads, palm islands, flocks of white egrets rising from tall grass, epic South American frontier scale, zero text, 24fps."
+    },
+    {
+      "id": "SEQ-DRON-06",
+      "location": "Trinidad (Capital Tropical de Sudachonia)",
+      "eras": ["1981", "1996", "2020"],
+      "shots": ["A: Orbita sobre plaza con palmeras reales", "B: Calles mojadas tras lluvia tropical", "C: Empalme hacia cinturon hospitalario"],
+      "prompt_flow": "35mm anamorphic low aerial drone glide over wet-after-rain tropical town of Trinidad in Beni, towering royal palms framing a central square, weathered dark clay-tile roofs, shaded wooden-pillared verandas and red dirt outer avenues shining under humid amber afternoon light, zero text, 24fps."
+    },
+    {
+      "id": "SEQ-DRON-07",
+      "location": "Hospital Materno Infantil de Trinidad (Hospital de la Pezuna Blindada)",
+      "eras": ["1981", "1996", "2020"],
+      "shots": ["A: Orbita L de teja oscura, arbol frondoso y palmera", "B: Explanada de cemento, cordon rojo y ambulancia 4x4 blanca", "C: Entrada hacia portico de 3 arcos crema y galeria sombreada con ventiladores"],
+      "prompt_flow": "35mm anamorphic exterior aerial drone approach descending toward a low single-story tropical L-shaped maternity hospital in Trinidad Beni: protruding cream-beige entrance portico with three wide segmental arches resting on thick round columns, weathered dark tropical terracotta-tile roofs behind, a giant shady tree on the left, a tall slender palm behind the corner, red-flowering tropical bushes, worn grey concrete forecourt edged with red brick curb, and a vintage white 4x4 ambulance with red stripe parked before a deep shaded pediatric gallery. Diffuse humid overcast tropical daylight, cinematic realism, zero legible signage, zero text, 24fps."
+    },
+    {
+      "id": "SEQ-DRON-08",
+      "location": "Carcel de Mocovi (Penal Rural de Mocovi)",
+      "eras": ["1981", "1996"],
+      "shots": ["A: Perimetro aislado en pampa inundable", "B: Orbita por garitas bajo nubes de tormenta", "C: Camino de barro rojo laterita hacia el porton"],
+      "prompt_flow": "35mm anamorphic tense aerial drone orbit around a remote rural prison compound isolated in the flooded Beni flatlands of Mocovi, weathered perimeter walls, watchtowers silhouette against gathering purple storm clouds, muddy red-laterite access road with rainwater puddles, austere humid tropical noir lighting, zero text, 24fps."
+    },
+    {
+      "id": "SEQ-DRON-09",
+      "location": "Haciendas y Estancias del Beni (El Teniente & Pista Roja de Mocovi)",
+      "eras": ["1981", "1996", "2020"],
+      "shots": ["A: Tropa de ganado y jinetes en polvo rojo", "B: Corrales de madera y casa-estancia", "C: Pista roja de tierra con avioneta monomotor blanca y oro (Dr. Elmer Vargo 1996)"],
+      "prompt_flow": "35mm anamorphic low-altitude aerial drone chase across sunlit red-earth pastures of a classic Beni cattle estancia at golden hour: timber corrals, shaded wide-porch ranch house, cattle kicking up warm red dust alongside upright bipedal humanoid pig horsemen in wide leather hats, sweeping directly onto a red-dirt jungle airstrip beside a white-and-gold single-engine propeller plane ready for takeoff under storm-lit twilight, zero text, 24fps."
+    }
+  ]
+}

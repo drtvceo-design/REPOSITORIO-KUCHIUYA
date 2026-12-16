@@ -38,5 +38,21 @@
     "bpm": "128 BPM",
     "duration": "3:27",
     "audio_url": "/media/audio/spanish-dance-kuchiuya.mp3"
+  },
+  {
+    "id": "el-anestesiologo-tema-cinematico",
+    "title": "El Anestesiólogo · Tema Cinematográfico Limpio (Obertura)",
+    "subtitle": "Serie-Película Ariplantéater · La menor · Master -15 LUFS",
+    "bpm": "85.5 BPM",
+    "duration": "2:56",
+    "audio_url": "/media/audio/el-anestesiologo-tema-cinematico.mp3"
+  },
+  {
+    "id": "el-anestesiologo-chelo-vargo",
+    "title": "El Anestesiólogo · El Colla que Doblegó al Beni (Relato Completo)",
+    "subtitle": "Balada Épica de Sudachonia (1952–2020) · Suno AI",
+    "bpm": "85.5 BPM",
+    "duration": "7:10",
+    "audio_url": "/media/audio/el-anestesiologo-chelo-vargo.mp3"
   }
 ]

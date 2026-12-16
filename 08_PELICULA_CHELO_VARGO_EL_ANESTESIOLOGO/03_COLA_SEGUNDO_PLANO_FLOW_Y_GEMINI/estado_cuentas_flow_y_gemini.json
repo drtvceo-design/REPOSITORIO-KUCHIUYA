@@ -1,0 +1,75 @@
+{
+  "checked_at_utc": "2026-12-16T19:19:07.982332+00:00",
+  "gemini_api_accounts": [
+    {
+      "slot": 1,
+      "label": "Cuenta 1 · Principal",
+      "env_var": "GEMINI_API_KEY",
+      "configured": true,
+      "status": "ACTIVA",
+      "http_status": 200,
+      "model_count": 73,
+      "has_tts": true,
+      "has_image": true,
+      "has_video_veo": false,
+      "has_lyria": true,
+      "note": "Listo para ejecucion en segundo plano"
+    },
+    {
+      "slot": 2,
+      "label": "Cuenta 2 · Extra",
+      "env_var": "GEMINI_API_KEY_CUENTA2",
+      "configured": true,
+      "status": "ACTIVA",
+      "http_status": 200,
+      "model_count": 73,
+      "has_tts": true,
+      "has_image": true,
+      "has_video_veo": false,
+      "has_lyria": true,
+      "note": "Listo para ejecucion en segundo plano"
+    },
+    {
+      "slot": 3,
+      "label": "Cuenta 3 · Extra",
+      "env_var": "GEMINI_API_KEY_CUENTA3",
+      "configured": true,
+      "status": "ACTIVA",
+      "http_status": 200,
+      "model_count": 73,
+      "has_tts": true,
+      "has_image": true,
+      "has_video_veo": false,
+      "has_lyria": true,
+      "note": "Listo para ejecucion en segundo plano"
+    },
+    {
+      "slot": 4,
+      "label": "Cuenta 4 · Extra",
+      "env_var": "GEMINI_API_KEY_CUENTA4",
+      "configured": true,
+      "status": "ACTIVA",
+      "http_status": 200,
+      "model_count": 73,
+      "has_tts": true,
+      "has_image": true,
+      "has_video_veo": false,
+      "has_lyria": true,
+      "note": "Listo para ejecucion en segundo plano"
+    }
+  ],
+  "flow_web_accounts": [
+    {
+      "engine": "Google Flow ULTRA (Video & Imagen)",
+      "url": "https://labs.google/fx/tools/flow",
+      "account": "drignaciodelatv@gmail.com",
+      "chrome_tab_hint": "Tab 33"
+    },
+    {
+      "engine": "Google Flow Music (Música / Bandas)",
+      "url": "https://www.flowmusic.app/",
+      "account": "drtvceo@gmail.com",
+      "chrome_tab_hint": "Tab 34"
+    }
+  ]
+}

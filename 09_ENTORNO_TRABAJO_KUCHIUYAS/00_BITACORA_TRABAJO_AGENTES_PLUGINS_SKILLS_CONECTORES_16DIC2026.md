@@ -1,0 +1,52 @@
+# 📓 BITÁCORA MAESTRA DE TRABAJO: AGENTES, PLUGINS, SKILLS Y CONECTORES
+**Fecha de consolidación:** `2026-12-16` · **Versión / Release:** `v2.3.0`  
+**Alcance:** Ecosistema **Los Kuchiuyas & Ariplantéater** (`kuchiuyas.com`) + Estudio **MUSA · Serie-Película *El Anestesiólogo*** (`08_` & `09_`)  
+**Regla de Higiene:** Cero mezcla con expedientes externos · Cero secretos expuestos · `$0` gasto API automático · Flujo Web/Redes autorizado con `deploy.sh`.
+
+---
+
+## 1. Plugins Globales Activos (`~/.gemini/config/plugins/`)
+
+| Plugin (`dir`) | Rol Principal | Componentes | Estado Verificado |
+| :--- | :--- | :--- | :--- |
+| **`kuchiuyas-estudio-ariplanteater-musa`** *(Nuevo)* | Estudio integral MUSA: Ariplantéater, filosofía, música/instrumentos, grafía/Flow, Drive/NotebookLM, Kuchi TV y YouTube | `5` skills · `4` agentes orquestadores · `6` scripts conectores · `rules/AGENTS.md` | Activo (`disabled: false`, `GetAllPlugins` OK) |
+| **`boveda-saga-kuchiuya-multicuenta`** | Recolección central en la Bóveda (`29,390` activos), bautizo NFT `ARC-3` y rotación multicuenta | `3` skills · `1` agente (`recolector-productor-multicuenta-kuchiuya`) · `rules/AGENTS.md` | Activo |
+| **`ecosistema-digital-panacea`** | Distribución nocturna omnicanal, crónicas en `porno.kuchiuyas.com` (`SSH`/`WP-CLI`) y Hostinger | `4` skills · `9` agentes de redes/web · `README.md` | Activo |
+
+---
+
+## 2. Arquitectura Multiagente: Directora Creativa + 4 Líneas de Orquestadores + Especialistas
+
+| Nivel | Identificador de Agente | Ruta | Dominio Exacto |
+| :--- | :--- | :--- | :--- |
+| **Directora Creativa** | `agente-musa-creatividad-kuchiuya` (**MUSA**, `7` pilares, voz `Vindemiatrix`) | [`.agents/agents/agente-musa-creatividad-kuchiuya.md`](file:///Users/kuchimac/Desktop/kuchiuyas.com/.agents/agents/agente-musa-creatividad-kuchiuya.md) | Guion, escenografía, música `La menor / 85.5 BPM`, Ariplantéater (`PLANETA TIERRA`), Bolivia en Sudachonia, `6` razas, filosofía, NFT/Blockchain DAO y psicologia/neurociencias (respuestas siempre también en audio). |
+| **Orquestador Línea 1** | `orquestador-canon-razas-anagramas-albur` | [`agents/orquestador-canon-razas-anagramas-albur.md`](file:///Users/kuchimac/.gemini/config/plugins/kuchiuyas-estudio-ariplanteater-musa/agents/orquestador-canon-razas-anagramas-albur.md) | Cosmología de `10` continentes, *Minipigs → Kuchiuyas*, `6` razas, anagramas matemáticos exactos, albur fino sin ofensa y *Pirámide del Placer*. |
+| **Orquestador Línea 2** | `orquestador-serie-pelicula-el-anestesiologo` | [`agents/orquestador-serie-pelicula-el-anestesiologo.md`](file:///Users/kuchimac/.gemini/config/plugins/kuchiuyas-estudio-ariplanteater-musa/agents/orquestador-serie-pelicula-el-anestesiologo.md) | Coordina las `6` Mesas del Piloto `55 min` y los `5` especialistas de `.agents/agents/`. |
+| **Orquestador Línea 3** | `orquestador-web-nft-blockchain-dao` | [`agents/orquestador-web-nft-blockchain-dao.md`](file:///Users/kuchimac/.gemini/config/plugins/kuchiuyas-estudio-ariplanteater-musa/agents/orquestador-web-nft-blockchain-dao.md) | Alinea `kuchiuyas.com`, Roadmap (`Fases 1–5`), White Paper v2.0, Gobernanza Bicameral `50/50`, `54` NFTs `ARC-3`, Algorand/Solana/BNB y Flow EVM `747`. |
+| **Orquestador Línea 4** | `orquestador-flow-musica-notebooklm-kuchitv` | [`agents/orquestador-flow-musica-notebooklm-kuchitv.md`](file:///Users/kuchimac/.gemini/config/plugins/kuchiuyas-estudio-ariplanteater-musa/agents/orquestador-flow-musica-notebooklm-kuchitv.md) | Orquesta conectores `$0` API, Google Flow ULTRA (`Tab 39`), Flow Music (`Tab 40`), Drive/NotebookLM, Kuchi TV y YouTube (`@KUCHIUYA`). |
+| **Especialistas `.agents/`** | `agente-chelo-vargo-vergoglio` · `agente-diego-cruz-mocovi` · `agente-prole-8-hijos-beni` · `agente-antagonistas-y-eras-ariplanteater` · `agente-director-musical-cinematico-chelo` | [`.agents/agents/`](file:///Users/kuchimac/Desktop/kuchiuyas.com/.agents/agents) | Custodia de Chelo (`4` edades), Diego Cruz (`3` edades), prole de `8` hijos en el Beni (`#4 Dr. Elmer Vargo` `1996`), eras `1932–2020` y `4` stems limpios `ffmpeg`. |
+
+---
+
+## 3. Las 5 Skills y 6 Conectores Python (`$0` API)
+
+| # | Skill (`SKILL.md`) | Script Conector (`scripts/`) | Entregable que Sincroniza |
+| :---: | :--- | :--- | :--- |
+| **1** | `kuchiuyas-ariplanteater-filosofia-nft-psicologia` | `conector_ariplanteater_nft_chain.py` | Valida `54/54` anagramas matemáticos, `PLANETA TIERRA = ARIPLANTÉATER`, `6` razas, `90` albures, `10` registros multichain y `5` fases Roadmap. |
+| **2** | `kuchiuyas-instrumentos-notas-flow-music` | `conector_instrumentos_notas_music.py` | Genera [`MAPA_NOTAS_ACORDES_INSTRUMENTOS.md`](file:///Users/kuchimac/Desktop/kuchiuyas.com/09_ENTORNO_TRABAJO_KUCHIUYAS/02_INSTRUMENTOS_Y_PARTITURAS/MAPA_NOTAS_ACORDES_INSTRUMENTOS.md) (`La menor · 85.5 BPM`, `7` pistas Jukebox web, `4/4` stems limpios y audios MUSA). |
+| **3** | `kuchiuyas-google-flow-grafia-visual` | `conector_flow_grafia_visual.py` | Genera [`GUIA_GRAFIA_Y_COLA_FLOW.md`](file:///Users/kuchimac/Desktop/kuchiuyas.com/09_ENTORNO_TRABAJO_KUCHIUYAS/04_GRAFIA_Y_STORYBOARDS/GUIA_GRAFIA_Y_COLA_FLOW.md) (`54` `.webp`, `4` `.mp4`, `22` planos tráiler *Chelo*, `16` escenas *Spanish Dance*, `8` trabajos en cola). |
+| **4** | `kuchiuyas-drive-notebooklm-notas` | `conector_drive_notebooklm_notas.py` | Compila fuentes para **NotebookLM** (`drtvceo`, `delatapiaemir`, `drignaciodelatv`) e índice del Hub Drive `1jbN22hzWIM7zuXxFjq5vgKyLkAlGLUNc` en [`03_PAQUETES_NOTEBOOKLM/`](file:///Users/kuchimac/Desktop/kuchiuyas.com/09_ENTORNO_TRABAJO_KUCHIUYAS/03_PAQUETES_NOTEBOOKLM). |
+| **5** | `kuchiuyas-redes-kuchitv-youtube` | `conector_redes_kuchitv_youtube.py` | Genera [`CENTRO_OMNICANAL_KUCHITV_YOUTUBE.md`](file:///Users/kuchimac/Desktop/kuchiuyas.com/09_ENTORNO_TRABAJO_KUCHIUYAS/05_CALENDARIO_KUCHITV_YOUTUBE_REDES/CENTRO_OMNICANAL_KUCHITV_YOUTUBE.md) y articula el [`00_PLAN_LANZAMIENTO_HISTORIAS_NOVELAS_PELICULAS_SERIES_IA.md`](file:///Users/kuchimac/Desktop/kuchiuyas.com/09_ENTORNO_TRABAJO_KUCHIUYAS/05_CALENDARIO_KUCHITV_YOUTUBE_REDES/00_PLAN_LANZAMIENTO_HISTORIAS_NOVELAS_PELICULAS_SERIES_IA.md). |
+| **6** | Orquestador Central (`hub_conectores_kuchiuyas.py`) | `hub_conectores_kuchiuyas.py --sync-all` | Ejecuta los `5` conectores en cadena y emite [`estado_conectores_kuchiuyas.json`](file:///Users/kuchimac/Desktop/kuchiuyas.com/09_ENTORNO_TRABAJO_KUCHIUYAS/estado_conectores_kuchiuyas.json). |
+
+---
+
+## 4. Entregables de la Jornada (`16/12/2026`)
+- **Estudio MUSA (`08_PELICULA_CHELO_VARGO_EL_ANESTESIOLOGO/`):**
+  - `6` Mesas de Especialización + Cerebro Maestro Ariplantéater (`00_CEREBRO_MAESTRO...md`).
+  - `4` Sets Análogos de Bolivia en Sudachonia (`01_DISENO_MUSA...md`), `5` Líneas de Tiempo paralelas por escenario + entorno histórico (`02_LINEAS_DE_TIEMPO...md`) y **`9` Secuencias Aéreas Tipo Dron** (`03_SECUENCIAS_DRON...md` + `.json`, incluyendo arquitectura observada de *Hacienda El Romeral* y *Hospital Materno Infantil de Trinidad*).
+  - `7` audios generados en `02_AUDIOS_MUSA_Y_PRODUCTOS_DUALES/` (`01` Opinión MUSA, `02` Producto A Tema Genérico, `03` Producto B Tráiler Narrado, `04` Audio Final Ecosistema, `05` Audio Escenografía Análoga, `06` Audio 5 Líneas de Tiempo, `07` Audio 9 Secuencias Dron) con voz humana real `Vindemiatrix` (`gemini-3.8-flash-tts`), integrados en `04_LINEA_DE_TRABAJO_ESTUDIO_CHELO_VARGO.html` (`Tab 38` Chrome).
+- **Entorno Unificado (`09_ENTORNO_TRABAJO_KUCHIUYAS/`):** Cuaderno vivo de notas, paquetes NotebookLM (`25 KB` + `21 KB`), mapas musicales/gráficos y plan de lanzamiento omnicanal en `4` verticales IA + `4` olas.
+- **Publicación Web (`https://kuchiuyas.com/`, Release `v2.3.0`):**
+  - Añadidas al Jukebox oficial (`public/data/tracks.json`) las `2` pistas de *El Anestesiólogo*: `el-anestesiologo-tema-cinematico.mp3` (`85.5 BPM` · `2:56`) y `el-anestesiologo-chelo-vargo.mp3` (`85.5 BPM` · `7:10`), llegando a **`7` pistas oficiales**.
+  - Actualizada `Fase 4 · Ene–Mar 2027` en `public/data/governance.json` incorporando el lanzamiento del Piloto `55 min` de *El Anestesiólogo*.

@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Línea de Trabajo Maestra · EL ANESTESIÓLOGO (Música A minor · Personajes · 8 Hijos · 1952–2020)</title>
+<style>
+  :root {
+    --bg: #07060a;
+    --panel: #121018;
+    --panel-2: #191622;
+    --gold: #d4af37;
+    --crimson: #a8202a;
+    --crimson-soft: rgba(168, 32, 42, 0.2);
+    --text: #f3efe6;
+    --muted: #9e9788;
+    --ok: #34c77b;
+    --border: rgba(212, 175, 55, 0.25);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: radial-gradient(circle at top left, #1c0c13 0%, var(--bg) 50%);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Georgia, sans-serif;
+    line-height: 1.48;
+  }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(9, 8, 12, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 22px;
+  }
+  .wrap { max-width: 1440px; margin: 0 auto; }
+  .head-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+  .head-top h1 {
+    margin: 0;
+    font-size: 1.22rem;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .head-top p { margin: 2px 0 0; font-size: 0.83rem; color: var(--muted); }
+  .badges { display: flex; flex-wrap: wrap; gap: 8px; }
+  .badge {
+    padding: 5px 10px;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    border: 1px solid var(--border);
+    background: var(--panel-2);
+  }
+  .badge.zero { border-color: rgba(52,199,123,0.5); color: #84f5b8; background: rgba(52,199,123,0.1); }
+  .badge.key { border-color: var(--gold); color: var(--gold); }
+  .badge.canon { border-color: var(--crimson); color: #ff98a0; background: var(--crimson-soft); }
+
+  .nav-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+  }
+  .btn {
+    cursor: pointer;
+    border: 1px solid var(--border);
+    background: var(--panel-2);
+    color: var(--text);
+    padding: 7px 13px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    transition: all 0.15s ease;
+  }
+  .btn:hover { border-color: var(--gold); color: var(--gold); }
+  .btn.active {
+    background: linear-gradient(135deg, #b88b1e, var(--gold));
+    color: #0b0a0d;
+    border-color: var(--gold);
+  }
+
+  main { max-width: 1440px; margin: 20px auto 64px; padding: 0 22px; }
+  .hidden { display: none !important; }
+
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 16px;
+  }
+  .audio-switch { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+  audio { width: 100%; height: 38px; margin: 6px 0 10px; }
+
+  .telemetry {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 10px;
+    margin-top: 10px;
+  }
+  .tele-box {
+    background: #0d0b11;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 8px;
+    padding: 10px 12px;
+  }
+  .tele-box span { display: block; font-size: 0.72rem; color: var(--muted); }
+  .tele-box strong { font-size: 0.96rem; color: var(--gold); }
+
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(430px, 1fr));
+    gap: 14px;
+  }
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    gap: 14px;
+  }
+  @media (max-width: 600px) {
+    .grid-2, .grid-3 { grid-template-columns: 1fr; }
+  }
+
+  .prompt-pre {
+    background: #08070b;
+    border: 1px solid rgba(255,255,255,0.09);
+    border-radius: 8px;
+    padding: 10px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.75rem;
+    color: #cfd7e0;
+    white-space: pre-wrap;
+    margin: 8px 0 10px;
+  }
+
+  .char-card {
+    background: var(--panel);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .char-head {
+    display: flex;
+    gap: 12px;
+    padding: 12px;
+    background: linear-gradient(90deg, rgba(168,32,42,0.18), rgba(18,16,24,0.96));
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+    align-items: center;
+  }
+  .char-img {
+    width: 72px;
+    height: 72px;
+    border-radius: 10px;
+    object-fit: cover;
+    border: 1px solid var(--gold);
+    flex-shrink: 0;
+  }
+  .agent-tag {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 6px;
+    background: rgba(212,175,55,0.14);
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    margin-bottom: 4px;
+  }
+  .char-title { font-weight: 800; font-size: 0.95rem; color: #fff; }
+  .char-sub { font-size: 0.76rem; color: var(--muted); }
+  .char-body { padding: 12px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .name-edit {
+    width: 100%;
+    background: #0a090e;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--gold);
+    padding: 6px 8px;
+    font-size: 0.82rem;
+    font-weight: 700;
+  }
+
+  .era-strip {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 8px;
+    margin-bottom: 14px;
+  }
+  .era-pill {
+    flex: 1 0 155px;
+    background: var(--panel-2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px;
+    cursor: pointer;
+    text-align: left;
+  }
+  .era-pill:hover { border-color: var(--gold); }
+  .era-pill strong { color: var(--gold); display: block; font-size: 0.9rem; }
+  .era-pill span { font-size: 0.74rem; color: var(--muted); }
+
+  .era-card {
+    background: var(--panel);
+    border-left: 4px solid var(--gold);
+    border-top: 1px solid var(--border);
+    border-right: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px;
+    margin-bottom: 12px;
+  }
+  .era-card.pandemic { border-left-color: var(--crimson); background: linear-gradient(90deg, rgba(168,32,42,0.14), var(--panel)); }
+  .era-meta { display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.77rem; color: #ffd479; margin: 6px 0; }
+
+  .sprint-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    background: #0d0b12;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 8px;
+    margin-bottom: 8px;
+  }
+  .toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #1c1925;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 0.84rem;
+    opacity: 0;
+    transition: opacity 0.2s;
+    pointer-events: none;
+    z-index: 90;
+  }
+  .toast.show { opacity: 1; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="head-top">
+      <div>
+        <h1>🎬 LÍNEA DE TRABAJO · EL ANESTESIÓLOGO: EL COLLA QUE DOBLEGÓ AL BENI</h1>
+        <p>Estudio de Audio Limpio (La menor · 85.5 BPM) · Modelos de Personajes · Prole de 8 Hijos · Línea Histórica 1952 → 2020 Pandemia</p>
+      </div>
+      <div class="badges">
+        <span class="badge zero">💸 AI Studio API: $0</span>
+        <span class="badge key">🎼 Tonalidad: La menor (A minor) · 85.5 BPM</span>
+        <span class="badge canon">👨‍👩‍👧‍👦 Prole Beni: 8 Hijos · 1952–2020</span>
+      </div>
+    </div>
+    <div class="nav-tabs">
+      <button id="tbtn-musa" class="btn active" onclick="showTab('musa')">🎙️ 0. MUSA Creatividad · Piloto 55 Min &amp; 2 Productos</button>
+      <button id="tbtn-audio" class="btn" onclick="showTab('audio')">🎧 1. Música Limpia &amp; Stems (A minor)</button>
+      <button id="tbtn-chars" class="btn" onclick="showTab('chars')">🎭 2. Personajes &amp; 8 Hijos (Modelos Flow)</button>
+      <button id="tbtn-timeline" class="btn" onclick="showTab('timeline')">⏳ 3. Línea Histórica (1952 → 2020)</button>
+      <button id="tbtn-agents" class="btn" onclick="showTab('agents')">🤖 4. Escuadrón 6 Agentes (MUSA + 5) &amp; Sprints</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- TAB 0: MUSA CREATIVIDAD & PRODUCTOS DUALES -->
+  <section id="tab-musa">
+    <div class="card" style="border-color:var(--crimson); background:linear-gradient(135deg, rgba(168,32,42,0.16), rgba(18,16,24,0.98));">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;">
+        <div>
+          <span class="agent-tag">MUSA · GUIONISTA · CINE · MÚSICA · ARIPLANTÉATER (PLANETA TIERRA · SUDACHONIA) · FILOSOFÍA · NFT/BLOCKCHAIN · PSICOLOGÍA &amp; NEUROCIENCIAS</span>
+          <h2 style="margin:4px 0; color:var(--gold);">🎙️ La Verdad Honesta sobre la Historia, Piloto de 55 Min y 2 Productos Musicales</h2>
+          <p style="margin:0; font-size:0.85rem; color:#e5dfd2;">Voz femenina sexy, sensual y profesional · 100% Serie-Película Kuchiuya pura creada orgánicamente sin identificar a personas reales.</p>
+        </div>
+        <span class="badge zero">🎙️ Voz Real Humana: Vindemiatrix (gemini-3.8-flash-tts) · Video Veo $0</span>
+      </div>
+
+      <div class="grid-2" style="margin-top:14px;">
+        <div class="tele-box" style="border-color:var(--crimson); background:linear-gradient(135deg, rgba(168,32,42,0.22), rgba(212,175,55,0.12), rgba(18,16,24,0.96));">
+          <span style="color:#ff98a0; font-weight:700;">🚁 NUEVO · AUDIO 07 DE MUSA (9 SECUENCIAS AÉREAS DRON · ROMERAL + TRINIDAD + BENI)</span>
+          <strong style="font-size:0.94rem; color:#fff; display:block; margin:4px 0;">Sucre, Hacienda El Romeral, La Paz, Chapare, Beni, Trinidad, Hospital Materno, Mocoví y Estancias</strong>
+          <audio id="musaDroneAudio" controls preload="metadata" src="02_AUDIOS_MUSA_Y_PRODUCTOS_DUALES/07_MUSA_SECUENCIAS_DRON_EXTERIORES_ROMERAL_TRINIDAD_BENI.mp3"></audio>
+          <span style="font-size:0.74rem; color:#e5dfd2;">Voz humana real <code>Vindemiatrix</code> · WhatsApp en <code>02_AUDIOS_MUSA_Y_PRODUCTOS_DUALES/07_MUSA_SECUENCIAS_DRON..._WHATSAPP.m4a</code></span>
+        </div>
+
+        <div class="tele-box" style="border-color:var(--gold); background:linear-gradient(135deg, rgba(212,175,55,0.20), rgba(168,32,42,0.16), rgba(18,16,24,0.96));">
+          <span style="color:#ffd479; font-weight:700;">⏳ AUDIO 06 DE MUSA (5 LÍNEAS DE TIEMPO POR ESCENARIO + PERSONAJES DE ÉPOCA)</span>
+          <strong style="font-size:0.94rem; color:#fff; display:block; margin:4px 0;">Sucre, Haciendas, Bolivia/La Paz, Beni y Hospitales (1932–2020) con Entorno Histórico Kuchiuya</strong>
+          <audio id="musaTimelineScenoAudio" controls preload="metadata" src="02_AUDIOS_MUSA_Y_PRODUCTOS_DUALES/06_MUSA_LINEAS_DE_TIEMPO_POR_ESCENARIO_Y_PERSONAJES_DE_EPOCA.mp3"></audio>
+          <span style="font-size:0.74rem; color:#e5dfd2;">Voz humana real <code>Vindemiatrix</code> · WhatsApp en <code>02_AUDIOS_MUSA_Y_PRODUCTOS_DUALES/06_MUSA_LINEAS_DE_TIEMPO..._WHATSAPP.m4a</code></span>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top:14px;">
+        <div class="tele-box" style="border-color:var(--crimson); background:linear-gradient(135deg, rgba(168,32,42,0.18), rgba(18,16,24,0.96));">
+          <span style="color:#ff98a0; font-weight:700;">🎭 NUEVO · AUDIO 05 DE MUSA (ESCENOGRAFÍA ANÁLOGA BOLIVIA → SUDACHONIA)</span>
+          <strong style="font-size:0.94rem; color:#fff; display:block; margin:4px 0;">Idea de MUSA: Sucre, La Paz, Haciendas y Beni (`1932–2020`) con 4 Sets y Match-Cuts</strong>
+          <audio id="musaScenoAudio" controls preload="metadata" src="02_AUDIOS_MUSA_Y_PRODUCTOS_DUALES/05_MUSA_ESCENOGRAFIA_ESCENARIOS_ANALOGOS_BOLIVIA_SUDACHONIA.mp3"></audio>
+          <span style="font-size:0.74rem; color:#e5dfd2;">Voz humana real <code>Vindemiatrix</code> · WhatsApp en <code>02_AUDIOS_MUSA_Y_PRODUCTOS_DUALES/05_MUSA_ESCENOGRAFIA..._WHATSAPP.m4a</code></span>
+        </div>
+
+        <div class="tele-box" style="border-color:var(--gold); background:linear-gradient(135deg, rgba(212,175,55,0.14), rgba(18,16,24,0.96));">
+          <span style="color:var(--gold); font-weight:700;">🌟 AUDIO FINAL DE MUSA · ECOSISTEMA DE ESPECIALIZACIÓN COMPLETO (VOZ HUMANA REAL VINDEMIATRIX)</span>
+          <strong style="font-size:0.94rem; color:#fff; display:block; margin:4px 0;">Guía de MUSA por Capas: Las 6 Mesas de Trabajo + Motores Flow y Gemini en Segundo Plano</strong>
+          <audio id="musaFinalAudio" controls preload="metadata" src="02_AUDIOS_MUSA_Y_PRODUCTOS_DUALES/04_MUSA_AUDIO_FINAL_ECOSISTEMA_COMPLETO_SERIE_PILOTO.mp3"></audio>
+          <span style="font-size:0.74rem; color:#e5dfd2;">Audio maestro claro, sensual y profesional + versión WhatsApp en <code>02_AUDIOS_MUSA_Y_PRODUCTOS_DUALES/04_MUSA_AUDIO_FINAL_ECOSISTEMA_COMPLETO_SERIE_PILOTO_WHATSAPP.m4a</code></span>
+        </div>
+      </div>
+
+      <div class="grid-3" style="margin-top:14px;">
+        <div class="tele-box" style="border-color:var(--gold);">
+          <span style="color:var(--gold); font-weight:700;">1 · AUDIO DE MUSA (OPINIÓN Y OPCIONES)</span>
+          <strong style="font-size:0.86rem; color:#fff; display:block; margin:4px 0;">Diagnóstico sin filtros &amp; 4 caminos claros</strong>
+          <audio id="musaAudio" controls preload="metadata" src="02_AUDIOS_MUSA_Y_PRODUCTOS_DUALES/01_MUSA_OPINION_HONESTA_Y_OPCIONES_SERIE_PILOTO.mp3"></audio>
+          <span style="font-size:0.72rem;">Versión WhatsApp lista en <code>02_AUDIOS_MUSA_Y_PRODUCTOS_DUALES/..._WHATSAPP.m4a</code></span>
+        </div>
+
+        <div class="tele-box" style="border-color:rgba(212,175,55,0.4);">
+          <span style="color:var(--gold); font-weight:700;">2 · PRODUCTO A (TEMA MUSICAL GENÉRICO)</span>
+          <strong style="font-size:0.86rem; color:#fff; display:block; margin:4px 0;">Tema Cinemático Limpio (La menor · 85.5 BPM)</strong>
+          <audio id="prodAAudio" controls preload="metadata" src="02_AUDIOS_MUSA_Y_PRODUCTOS_DUALES/02_PRODUCTO_A_TEMA_MUSICAL_CINEMATICO_GENERICO_3m20.mp3"></audio>
+          <span style="font-size:0.72rem;">Mejores momentos musicales + cama instrumental sin sobrecarga.</span>
+        </div>
+
+        <div class="tele-box" style="border-color:var(--crimson);">
+          <span style="color:#ff98a0; font-weight:700;">3 · PRODUCTO B (TRÁILER NARRADO)</span>
+          <strong style="font-size:0.86rem; color:#fff; display:block; margin:4px 0;">Tráiler que Describe la Historia (Sidechain Ducking)</strong>
+          <audio id="prodBAudio" controls preload="metadata" src="02_AUDIOS_MUSA_Y_PRODUCTOS_DUALES/03_PRODUCTO_B_TRAILER_NARRADO_SERIE_PILOTO_2m20.mp3"></audio>
+          <span style="font-size:0.72rem;">Voz narrativa femenina de MUSA + cama instrumental + solo de guitarra final.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3 style="margin-top:0; color:var(--gold);">⚖️ Dictamen Honesto de MUSA</h3>
+        <p style="font-size:0.85rem; margin-top:0;"><strong>Lo que es oro puro:</strong> El <em>Espejo Moral Kuchiuya</em> + <em>«donde termina el juramento, empieza el instinto»</em> + arco de tres generaciones (<code>1952 → 2020</code>) + tu acierto estratégico de hacer <strong>100% Kuchiuyas puros sin identificar personas reales</strong> (blindaje total y alcance global).</p>
+        <p style="font-size:0.85rem; margin-bottom:0;"><strong>Los 3 riesgos que corregimos:</strong><br/>
+        1) <em>Canción cargada:</em> dividida en Producto A (tema genérico) y Producto B (tráiler narrado).<br/>
+        2) <em>Piloto de 55 min saturado:</em> centrar el Piloto en <strong>1 noche decisiva + 2 flashbacks a 1953</strong> (3 pilares + semilla de los 8 hijos), reservando los otros hijos/eras para los Episodios 2–8.<br/>
+        3) <em>Filtros de plataforma:</em> sustituir crudeza literal por cine negro atmosférico.</p>
+      </div>
+
+      <div class="card">
+        <h3 style="margin-top:0; color:var(--gold);">🎬 Piloto 55 Min (Serie-Película Kuchiuya)</h3>
+        <ul style="font-size:0.84rem; padding-left:18px; margin:0 0 10px;">
+          <li><strong>Acto I (00–13 min):</strong> Madrugada del trópico, presentación del Patriarca Anestesiólogo y su amigo rastreador de la pampa.</li>
+          <li><strong>Acto II (13–27 min):</strong> Flashback <code>1953</code> — Reforma Agraria, el padre veterano y la cicatriz fundacional.</li>
+          <li><strong>Acto III (27–43 min):</strong> Carretera nocturna, código de lealtad y duelo psicológico al amanecer.</li>
+          <li><strong>Acto IV (43–55 min):</strong> Semilla de los <strong>8 hijos</strong> (presagio del 4° hijo cirujano) + relámpago hacia los monitores de <code>2020</code>.</li>
+        </ul>
+        <div style="font-size:0.8rem; color:#ffd479;"><strong>4 Opciones:</strong> 1) Generar Tema Genérico en Flow Music · 2) Lanzar clips del Tráiler Narrado (Producto B) · 3) Bautizar los 8 hijos ficticios · 4) Escribir escaleta escena por escena del Piloto 55 min.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-top:0; color:var(--gold);">🏛️ Ecosistema de Especialización de MUSA: 6 Mesas Conectadas (Construcción por Capas)</h3>
+      <p style="font-size:0.84rem; color:var(--muted); margin-top:0;">En lugar de apresurar un borrador único de <code>55</code> minutos, cada especialidad trabaja su capa y alimenta a las demás dentro de <code>06_ECOSISTEMA_ESPECIALIZACION_MUSA/</code>:</p>
+      <div class="grid-3">
+        <div class="tele-box" style="border-color:var(--gold);">
+          <span style="color:var(--gold); font-weight:700;">MESA 1 · GUION FINAL</span>
+          <strong style="color:#fff; font-size:0.86rem; display:block; margin:4px 0;">Piloto 55 Min (5 Actos + Prólogo)</strong>
+          <span style="font-size:0.76rem;">Escaleta minuto a minuto (<code>00:00–55:00</code>) y formato Master Scene en <a href="06_ECOSISTEMA_ESPECIALIZACION_MUSA/01_GUION_FINAL/00_PLANTILLA_GUION_PILOTO_55MIN.md" style="color:#ffd479;">00_PLANTILLA_GUION_PILOTO_55MIN.md</a>.</span>
+        </div>
+        <div class="tele-box">
+          <span style="color:var(--gold); font-weight:700;">MESA 2 · ESCENARIOS Y ESCENOGRAFÍA</span>
+          <strong style="color:#fff; font-size:0.86rem; display:block; margin:4px 0;">9 Secuencias Dron + 5 Líneas de Tiempo + 4 Sets</strong>
+          <span style="font-size:0.76rem;">Romeral, Trinidad, Chapare, Mocoví y Beni en <a href="06_ECOSISTEMA_ESPECIALIZACION_MUSA/02_ESCENARIOS_Y_ESCENOGRAFIA/03_SECUENCIAS_DRON_EXTERIORES_BOLIVIA_SUDACHONIA_1932_2020.md" style="color:#ffd479;">03_SECUENCIAS_DRON...</a>, <a href="06_ECOSISTEMA_ESPECIALIZACION_MUSA/02_ESCENARIOS_Y_ESCENOGRAFIA/02_LINEAS_DE_TIEMPO_POR_ESCENARIO_Y_ENTORNO_HISTORICO_1932_2020.md" style="color:#ffd479;">02_LINEAS_DE_TIEMPO...</a> y <a href="06_ECOSISTEMA_ESPECIALIZACION_MUSA/02_ESCENARIOS_Y_ESCENOGRAFIA/01_DISENO_MUSA_ESCENARIOS_ANALOGOS_BOLIVIA_SUDACHONIA_1932_2020.md" style="color:#ffd479;">01_DISENO_MUSA...</a>.</span>
+        </div>
+        <div class="tele-box">
+          <span style="color:var(--gold); font-weight:700;">MESA 3 · NARRATIVA Y LIBRO</span>
+          <strong style="color:#fff; font-size:0.86rem; display:block; margin:4px 0;">Crónicas de Sudachonia (7 Capítulos)</strong>
+          <span style="font-size:0.76rem;">Prosa barroca, subtexto filosófico e introspección literaria en <a href="06_ECOSISTEMA_ESPECIALIZACION_MUSA/03_NARRATIVA_Y_LIBRO/00_ARQUITECTURA_LIBRO_CRONICAS_SUDACHONIA.md" style="color:#ffd479;">00_ARQUITECTURA_LIBRO_CRONICAS_SUDACHONIA.md</a>.</span>
+        </div>
+        <div class="tele-box" style="border-color:var(--crimson);">
+          <span style="color:#ff98a0; font-weight:700;">MESA 4 · PERSONAJES Y PSICOLOGÍA</span>
+          <strong style="color:#fff; font-size:0.86rem; display:block; margin:4px 0;">100% Kuchiuyas · Neurobiología y Rostro</strong>
+          <span style="font-size:0.76rem;">Chelo, Diego Cruz, 8 hijos en el Beni (4° Dr. Elmer Vargo 1996) y Pirámide del Placer en <a href="06_ECOSISTEMA_ESPECIALIZACION_MUSA/04_DESCRIPCION_PERSONAJES_Y_PSICOLOGIA/00_MATRIZ_NEUROPSICOLOGICA_PERSONAJES.md" style="color:#ffd479;">00_MATRIZ_NEUROPSICOLOGICA_PERSONAJES.md</a>.</span>
+        </div>
+        <div class="tele-box">
+          <span style="color:var(--gold); font-weight:700;">MESA 5 · ESCENAS MAESTRAS Y STORYBOARD</span>
+          <strong style="color:#fff; font-size:0.86rem; display:block; margin:4px 0;">6 Escenas Ancla · 85.5 BPM</strong>
+          <span style="font-size:0.76rem;">Planos sincronizados al compás en <code>La menor</code> y prompts Flow ULTRA en <a href="06_ECOSISTEMA_ESPECIALIZACION_MUSA/05_ESCENAS_MAESTRAS_Y_STORYBOARD/00_TABLERO_ESCENAS_CENTRALES.md" style="color:#ffd479;">00_TABLERO_ESCENAS_CENTRALES.md</a>.</span>
+        </div>
+        <div class="tele-box" style="border-color:var(--ok);">
+          <span style="color:#8bf3b5; font-weight:700;">MESA 6 · MOTORES EN SEGUNDO PLANO</span>
+          <strong style="color:#fff; font-size:0.86rem; display:block; margin:4px 0;">Flow ULTRA + Flow Music + 4 Gemini API</strong>
+          <span style="font-size:0.76rem;">Cola lista con 8 trabajos en <a href="03_COLA_SEGUNDO_PLANO_FLOW_Y_GEMINI/cola_piloto_55min.json" style="color:#8bf3b5;">cola_piloto_55min.json</a> bajo candado de gasto.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-top:0; color:var(--gold);">🎼 Prompt Maestro Genérico Universal para Flow Music (Misma Tonalidad La menor · 85.5 BPM · Cero Sobrecarga)</h3>
+      <div class="prompt-pre" id="genericFlowPrompt">Universal cinematic Western-Amazonian orchestral theme in A minor at 85.5 BPM, wide transparent studio mix, zero vocal clutter, zero wall of noisy distortion. Opens with intimate solo Spanish nylon guitar and warm contrabass pulse, builds into noble low French horns and weeping solo cello, punctuated by dry deep taiko drums and a clean soaring electric baritone guitar motif at the climax. Designed as a timeless main title theme for a 55-minute epic animated-realism series pilot, dramatic pauses, 24-bit film score mastering.</div>
+      <button class="btn active" onclick="copyTxt(document.getElementById('genericFlowPrompt').textContent, 'Prompt Genérico Universal Flow Music')">📋 Copiar Prompt Genérico Universal (La menor · 85.5 BPM)</button>
+    </div>
+  </section>
+
+  <!-- TAB 1: AUDIO STUDIO -->
+  <section id="tab-audio" class="hidden">
+    <div class="card">
+      <h2 style="margin-top:0; color:var(--gold);">🎛 Comparador A/B de Pistas Procesadas (De-Clutter Cinematográfico)</h2>
+      <p style="font-size:0.86rem; color:var(--muted); margin-top:0;">
+        La pista original está comprimida a <code>-13.2 LUFS</code> con acumulación en <code>310 Hz</code> y <code>3.2 kHz</code>. Usa estos 4 stems limpios generados localmente sin pérdida de tonalidad (<strong>La menor · 85.5 BPM</strong>) o lanza los prompts inferiores en <strong>Flow Music (30,610 créditos)</strong> para un rearreglo orquestal más aireado.
+      </p>
+      <div class="audio-switch" id="audioButtons"></div>
+      <audio id="studioAudio" controls preload="metadata"></audio>
+      <div id="audioStatusLabel" style="font-size:0.82rem; color:#ffd479; font-weight:600;"></div>
+
+      <div class="telemetry">
+        <div class="tele-box"><span>Tonalidad &amp; Tempo Exacto</span><strong>La menor (A minor) · 85.5 / 171 BPM</strong></div>
+        <div class="tele-box"><span>Limpieza Muro Guitarras</span><strong>-3.8 dB @ 310 Hz · -2.8 dB @ 3.2 kHz</strong></div>
+        <div class="tele-box"><span>Aire Orquestal &amp; Graves</span><strong>+2.0 dB @ 68 Hz · +1.8 dB @ 10.5 kHz</strong></div>
+        <div class="tele-box"><span>Loudness Medido (Remaster / Bed)</span><strong>-14.9 LUFS (Remaster) / -18 LUFS (Bed)</strong></div>
+      </div>
+    </div>
+
+    <h3 style="color:var(--gold); margin:18px 0 10px;">🎼 Prompts para Flow Music / Suno (Misma Tonalidad La menor · Menos Cargada · 100% Cinemática)</h3>
+    <div class="grid-2" id="flowMusicPrompts"></div>
+  </section>
+
+  <!-- TAB 2: CHARACTER MODELS -->
+  <section id="tab-chars" class="hidden">
+    <div class="card" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;">
+      <div style="display:flex; flex-wrap:wrap; gap:8px;" id="charFilters"></div>
+      <div style="font-size:0.8rem; color:var(--muted);">Los nombres editables de los <strong>8 hijos</strong> se guardan en este navegador (<code>localStorage</code>).</div>
+    </div>
+    <div class="grid-3" id="charGrid"></div>
+  </section>
+
+  <!-- TAB 3: TIMELINE 1952 - 2020 -->
+  <section id="tab-timeline" class="hidden">
+    <div class="era-strip" id="eraStrip"></div>
+    <div id="eraCards"></div>
+  </section>
+
+  <!-- TAB 4: AGENTS & WORKFLOW -->
+  <section id="tab-agents" class="hidden">
+    <h2 style="margin-top:0; color:var(--gold);">🤖 Escuadrón de 6 Agentes Especialistas: MUSA + 5 Ejes (<code>.agents/agents/</code>)</h2>
+    <div class="card" style="border-color:var(--ok); background:linear-gradient(135deg, rgba(46,204,113,0.10), rgba(18,16,24,0.96)); margin-bottom:16px;">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px;">
+        <h3 style="margin:0; color:#8bf3b5;">⚡ Motores Activos en Segundo Plano (Verificados sin Exponer Claves)</h3>
+        <span class="badge zero">Cero Veo Pago Automático · Flow Web Prioritario</span>
+      </div>
+      <div class="grid-3" style="margin-top:12px;">
+        <div class="tele-box" style="border-color:var(--ok);">
+          <span style="color:#8bf3b5; font-weight:700;">4 CUENTAS GEMINI API · ACTIVA</span>
+          <strong style="color:#fff; font-size:0.86rem; display:block; margin:4px 0;">HTTP 200 · 73 modelos cada una</strong>
+          <span style="font-size:0.76rem;"><code>GEMINI_API_KEY</code> + <code>CUENTA2</code> + <code>CUENTA3</code> + <code>CUENTA4</code> listas para TTS (<code>Vindemiatrix</code>), Imagen y Lyria en segundo plano.</span>
+        </div>
+        <div class="tele-box" style="border-color:var(--gold);">
+          <span style="color:var(--gold); font-weight:700;">GOOGLE FLOW ULTRA · TAB 39 (FONDO)</span>
+          <strong style="color:#fff; font-size:0.86rem; display:block; margin:4px 0;">drignaciodelatv@gmail.com · 10,050 créditos</strong>
+          <span style="font-size:0.76rem;"><code>PANACEA ICONO · ULTRA</code> activo en segundo plano para video e imagen de las escenas aprobadas en Mesa 5.</span>
+        </div>
+        <div class="tele-box" style="border-color:var(--gold);">
+          <span style="color:var(--gold); font-weight:700;">FLOW MUSIC · TAB 40 (FONDO)</span>
+          <strong style="color:#fff; font-size:0.86rem; display:block; margin:4px 0;">drtvceo@gmail.com · 30,610 créditos</strong>
+          <span style="font-size:0.76rem;"><code>visualchampion3</code> activo en segundo plano para el rearreglo del Tema Genérico (<code>La menor · 85.5 BPM</code>).</span>
+        </div>
+      </div>
+      <div class="prompt-pre" id="bgOrchestratorCmd" style="margin-top:12px;">python3 /Users/kuchimac/Desktop/kuchiuyas.com/scripts/orquestador_segundo_plano_flow_y_gemini.py --check --init-queue</div>
+      <button class="btn active" onclick="copyTxt(document.getElementById('bgOrchestratorCmd').textContent, 'Comando Orquestador Segundo Plano')">📋 Copiar Comando Orquestador en Segundo Plano</button>
+    </div>
+    <div class="grid-2" id="agentsGrid"></div>
+    <div class="card" style="margin-top:16px;">
+      <h3 style="margin-top:0; color:var(--gold);">✅ Checklist de Sprints de Producción</h3>
+      <div id="sprintChecklist"></div>
+    </div>
+  </section>
+</main>
+
+<div id="toast" class="toast"></div>
+
+<script>
+const AUDIO_TRACKS = [
+  {
+    id: "remaster",
+    label: "01 · Remaster Cinemático Limpio (-14.9 LUFS)",
+    src: "01_MUSICA_Y_STEMS/01_EL_ANESTESIOLOGO_REMASTER_CINEMATICO_LIMPIO.mp3",
+    desc: "Pista completa (07:09.8) desembarrada en 310 Hz y 3.2 kHz con escena estéreo amplia."
+  },
+  {
+    id: "medley",
+    label: "02 · Tráiler Medley Limpio (02:48.6)",
+    src: "01_MUSICA_Y_STEMS/02_EL_ANESTESIOLOGO_TRAILER_MEDLEY_CINEMATICO_LIMPIO_2m48.mp3",
+    desc: "Corte oficial de 5 bloques con crossfades de 0.6s directo desde el remaster limpio."
+  },
+  {
+    id: "bed",
+    label: "03 · Bed Instrumental Cine (Voz en Off)",
+    src: "01_MUSICA_Y_STEMS/03_EL_ANESTESIOLOGO_BED_INSTRUMENTAL_CINE.mp3",
+    desc: "Atenuación Mid/Side de voz principal conservando subgraves (<140 Hz) para narración drtapia-voz."
+  },
+  {
+    id: "vocal",
+    label: "04 · Guía Vocal Center (Lip-Sync)",
+    src: "01_MUSICA_Y_STEMS/04_EL_ANESTESIOLOGO_GUIA_VOCAL_CENTER.mp3",
+    desc: "Canal central enfocado (170 Hz – 5.2 kHz) para referencia de fraseo y gesticulación."
+  },
+  {
+    id: "orig",
+    label: "Original Sin Procesar (-13.2 LUFS)",
+    src: "../public/media/audio/el-anestesiologo-chelo-vargo.mp3",
+    desc: "Referencia original para comparación A/B."
+  }
+];
+
+const FLOW_MUSIC_PROMPTS = [
+  {
+    title: "1 · Tema Principal Orquestal-Western Limpio (Sin Muro de Distorsión)",
+    prompt: "Epic cinematic Western-noir orchestral rock score in A minor at 85 BPM, spacious transparent mix with huge dynamic range, NO wall of distortion guitars. Opens with a crystal-clear solo nylon Spanish guitar arpeggio, followed by deep solo cello ostinato, warm low French horns, dry thunderous cinematic taiko drums with dramatic breathing pauses, and a clean weeping baritone electric guitar lead. Ennio Morricone meets dark Latin-American symphony, clear vocal/dialogue headroom, 24-bit cinema soundtrack aesthetic."
+  },
+  {
+    title: "2 · Tráiler Epic Score Cut (02:48 · 3 Actos Dinámicos)",
+    prompt: "2 minute 48 second theatrical movie trailer score in A minor at 85.5 BPM (double-time 171 BPM accents). Act 1: tense solo classical guitar, subtle tropical night pulse and colonial bell resonance. Act 2: deep brass swells, taut strings ostinato, heavy rhythmic ranch percussion. Act 3: soaring anthemic minor-key orchestra, heroic baritone choir hums (wordless), electric guitar climax and sudden steel-quiet final chord. Clean wide stereo separation, theatrical IMAX trailer dynamics."
+  },
+  {
+    title: "3 · Suite Nocturna Trinidad & Mocoví (Bed de Diálogo 1981)",
+    prompt: "Dark atmospheric ambient Amazonian Western score in A minor at 85 BPM, minimal uncrowded arrangement designed underneath spoken movie narration. Warm muted upright contrabass, delicate nylon guitar harmonics, moody Rhodes pad, sparse wooden percussion, distant thunder texture. Zero busy drums, zero harsh high frequencies, spacious cinematic tension."
+  },
+  {
+    title: "4 · Réquiem Pandemia 2020 & Legado de los 8 Hijos",
+    prompt: "Emotional tragic cinema requiem in A minor at 85 BPM. Lonely resonant grand piano playing slow chords (Am - F - Dm - E7), mournful solo cello melody, subtle distant cathedral bell tolling, gradually rising warm string section into a bittersweet proud resolution. Pure acoustic clarity, zero distortion, Hans Zimmer & Gustavo Santaolalla intimacy."
+  }
+];
+
+const CHARACTERS = [
+  { group: "chelo", agent: "agente-chelo-vargo-vergoglio", name: "CHELO-1953 · Chelo Joven (14–20 años)", role: "Revolución Agraria · Mi Roca Pradel (Sucre)", img: "../public/media/nfts/KUCHIUYA-NFT-033.webp", nft: "KUCHIUYA-NFT-033", prompt: "35mm sepia-warm 1953 period cinema shot, young adolescent hyper-realistic bipedal humanoid wild-boar heir (14-20 years old, budding tusks, smooth dark bristles, intense dry eyes), wearing crisp 1950s highland school-ranch tweed jacket and white collar, hiding behind carved colonial stone pillar gripping a vintage wooden sporting carbine at midday, dry Andean dust beams, photorealistic, 24fps." },
+  { group: "chelo", agent: "agente-chelo-vargo-vergoglio", name: "CHELO-1970 · Médico en Sucre (35 años)", role: "Facultad San Pancho Javalié · Discípulo clínico", img: "../public/media/nfts/KUCHIUYA-NFT-033.webp", nft: "KUCHIUYA-NFT-033", prompt: "35mm moody 1970s clinical cinema shot, prime-adult hyper-realistic bipedal humanoid wild-boar physician (35 years old, sculpted snout, neatly parted dark hair, calm clinical gaze), crisp tailored white medical coat over dark tie, holding a leather anesthesia case inside a shadowy limestone university cloister filled with cigar haze, high-contrast chiaroscuro, 24fps." },
+  { group: "chelo", agent: "agente-chelo-vargo-vergoglio", name: "CHELO-1981 · El Patrón / Dr. Mortis (48 años)", role: "Trinidad & El Teniente · Soberbia clínica", img: "../public/media/nfts/KUCHIUYA-NFT-033.webp", nft: "KUCHIUYA-NFT-033", prompt: "35mm anamorphic 1981 Western-noir shot, imposing 48-year-old hyper-realistic bipedal humanoid wild-boar patriarch (broad cement-gray shoulders, dark beard, gold-capped lower tusks, intense golden eyes), wearing a tailored dark pinstripe suit or tan safari field jacket in humid midnight mist, glowing amber lantern rim light, unwavering aristocratic authority, 24fps." },
+  { group: "chelo", agent: "agente-chelo-vargo-vergoglio", name: "CHELO-2020 · Patriarca en Pandemia (87 años)", role: "Terapia Intensiva · Muerte y Profecía Eterna", img: "../public/media/nfts/KUCHIUYA-NFT-033.webp", nft: "KUCHIUYA-NFT-033", prompt: "35mm tragic poetic 2020 cinema close-up, venerable 87-year-old hyper-realistic bipedal humanoid wild-boar elder patriarch (silver-streaked bristles, weathered tusks, deep unbroken golden eyes), lying in dramatic shadow beside glowing emerald ICU vital monitors reflected on rain-streaked glass, spectral cathedral golden haze above, quiet proud defiance, 24fps." },
+
+  { group: "diego", agent: "agente-diego-cruz-mocovi", name: "DIEGO-1981 · Diego «El Chato» Cruz (34 años)", role: "Cuatrero leal de Guayaramerín & Mocoví", img: "../public/media/nfts/KUCHIUYA-NFT-053.webp", nft: "KUCHIUYA-NFT-053", prompt: "35mm gritty 1981 Amazonian Western shot, 34-year-old hyper-realistic bipedal humanoid borderland mestizo pig tracker, weathered leather wide-brim hat, mud-splattered khaki shirt, coiled cattle rope over shoulder, scanning misty riverside savanna beside a glowing campfire at night, sharp loyal watchful eyes, 24fps." },
+  { group: "diego", agent: "agente-diego-cruz-mocovi", name: "DIEGO-1996 · Capataz Mayor en Mocoví (49 años)", role: "Guardián de las estancias y rutas del Beni", img: "../public/media/nfts/KUCHIUYA-NFT-053.webp", nft: "KUCHIUYA-NFT-053", prompt: "35mm sunlit 1990s savanna drama shot, 49-year-old hyper-realistic bipedal humanoid ranch foreman pig (gray-flecked snout bristles, sun-tanned wrinkles), leather vest over linen shirt, leaning against wooden corral rails at golden hour holding a vintage two-way radio while cattle dust rises in Mocovi plains, 24fps." },
+  { group: "diego", agent: "agente-diego-cruz-mocovi", name: "DIEGO-2020 · Jinete Mítico (73 años)", role: "Cabalga la pampa bravía junto a Chelo en la tormenta", img: "../public/media/nfts/KUCHIUYA-NFT-053.webp", nft: "KUCHIUYA-NFT-053", prompt: "35mm mythic storm-lit cinema shot, 73-year-old legendary hyper-realistic bipedal humanoid elder pig horseman in soaked poncho and battered leather hat, riding a dark horse across glowing flooded Mocovi plains beneath crimson lightning alongside an imposing wild-boar patriarch silhouette, slow-motion water spray, 24fps." },
+
+  { group: "hijos", slotKey: "HIJO-01", editable: true, agent: "agente-prole-8-hijos-beni", name: "HIJO #1 · Primogénito Terrateniente", role: "Heredero mayor de las estancias del Beni (32 en 1996 / 56 en 2020)", img: "../public/media/nfts/KUCHIUYA-NFT-023.webp", nft: "KUCHIUYA-NFT-023", prompt: "35mm cinema portrait, eldest 32-year-old hyper-realistic bipedal humanoid wild-boar ranch heir, broad tailored linen shirt, polished brass belt buckle, sharp golden eyes matching Dr. Chelo Vargo, standing before endless golden Beni ranch fences at dusk, 24fps." },
+  { group: "hijos", slotKey: "HIJO-02", editable: true, agent: "agente-prole-8-hijos-beni", name: "HIJO #2 · Estratega Financiero", role: "Administrador de libros y fletes fluviales del Mamoré", img: "../public/media/nfts/KUCHIUYA-NFT-056.webp", nft: "KUCHIUYA-NFT-056", prompt: "35mm cinema portrait, 30-year-old hyper-realistic bipedal humanoid wild-boar financial strategist in dark charcoal vest and spectacles, studying ranch ledgers under warm desk lamp beside a river map of Trinidad, calculating steady gaze, 24fps." },
+  { group: "hijos", slotKey: "HIJO-03", editable: true, agent: "agente-prole-8-hijos-beni", name: "HIJO #3 · Hija Mayor Guardiana del Linaje", role: "Temple férreo heredado de la tía Maclovia (Trinidad / Sucre)", img: "../public/media/nfts/KUCHIUYA-NFT-051.webp", nft: "KUCHIUYA-NFT-051", prompt: "35mm cinema portrait, regal 28-year-old hyper-realistic bipedal humanoid aristocratic wild-boar daughter in crisp dark mourning-cut silk blouse, poised severe posture inside colonial courtyard arches, candlelit chiaroscuro, 24fps." },
+  { group: "hijos", slotKey: "HIJO-04", editable: false, agent: "agente-prole-8-hijos-beni", name: "HIJO #4 · Dr. Elmer Vargo (CANÓNICO)", role: "Médico Cirujano y Piloto · Quirófano 1996 (incisión de Kocher)", img: "../public/media/nfts/KUCHIUYA-NFT-011.webp", nft: "KUCHIUYA-NFT-011", prompt: "35mm crisp 1996 surgical cinema shot, 26-year-old hyper-realistic bipedal humanoid wild-boar surgeon and aviation pilot wearing sterile green scrubs, surgical cap and lowered mask under cool steel-blue operating theater lamps, five-fingered gloved hands with clockwork precision, glowing emerald monitor behind him, 24fps." },
+  { group: "hijos", slotKey: "HIJO-05", editable: true, agent: "agente-prole-8-hijos-beni", name: "HIJO #5 · El Centauro de Mocoví", role: "Forjado a caballo junto a Diego Cruz en la pampa abierta", img: "../public/media/nfts/KUCHIUYA-NFT-053.webp", nft: "KUCHIUYA-NFT-053", prompt: "35mm Western cinema shot, rugged 24-year-old hyper-realistic bipedal humanoid wild-boar horseman in worn riding boots and wide hat, riding through sunlit tall grass of Mocovi beside elder ranch trackers, 24fps." },
+  { group: "hijos", slotKey: "HIJO-06", editable: true, agent: "agente-prole-8-hijos-beni", name: "HIJO #6 · El Letrado del Tablero", role: "Astucia jurídica frente a pleitos agrarios y salones", img: "../public/media/nfts/KUCHIUYA-NFT-035.webp", nft: "KUCHIUYA-NFT-035", prompt: "35mm political-noir portrait, 22-year-old hyper-realistic bipedal humanoid wild-boar jurist in navy bespoke suit, holding leather legal portfolio inside sunlit marble courthouse corridor, sharp strategic eyes, 24fps." },
+  { group: "hijos", slotKey: "HIJO-07", editable: true, agent: "agente-prole-8-hijos-beni", name: "HIJO #7 · El Cronista / Bohemio Culto", role: "Puente con Sanchanchino, la literatura y la música", img: "../public/media/nfts/KUCHIUYA-NFT-034.webp", nft: "KUCHIUYA-NFT-034", prompt: "35mm atmospheric portrait, 20-year-old hyper-realistic bipedal humanoid wild-boar writer-musician holding a Spanish guitar and worn notebook under warm cafe tungsten lights, thoughtful poetic eyes, 24fps." },
+  { group: "hijos", slotKey: "HIJO-08", editable: true, agent: "agente-prole-8-hijos-beni", name: "HIJO #8 · El Benjamín de la Pandemia 2020", role: "Cierra los ojos del patriarca en 2020 y custodia el archivo", img: "../public/media/nfts/KUCHIUYA-NFT-071.webp", nft: "KUCHIUYA-NFT-071", prompt: "35mm poignant 2020 cinema close-up, 42-year-old hyper-realistic bipedal humanoid youngest wild-boar heir standing in dark coat beside glowing ICU glass window during rainstorm, holding an antique family pocket watch, grief and iron resolve, 24fps." },
+
+  { group: "antagonistas", agent: "agente-antagonistas-y-eras-ariplanteater", name: "Don Maclovio & Guardianes 1953", role: "Benemérito del Chaco · Armería de Sucre", img: "../public/media/nfts/KUCHIUYA-NFT-056.webp", nft: "KUCHIUYA-NFT-056", prompt: "Sepia-toned 1953 archival shot, elder aristocratic bipedal humanoid wild-boar Chaco war veteran with brass medal on tweed coat standing firmly on stone estate balcony, golden dust beams, 24fps." },
+  { group: "antagonistas", agent: "agente-antagonistas-y-eras-ariplanteater", name: "Marcial Fabricano Torogil", role: "El Falso Profeta (1981 · Envidia · El Teniente)", img: "../public/media/nfts/KUCHIUYA-NFT-049.webp", nft: "KUCHIUYA-NFT-049", prompt: "35mm dramatic crowd shot, slick opportunist bipedal humanoid pig agitator wearing straw hat and woven poncho over tailored collar, gesturing before flickering bonfires and torchlit rural pig crowd in misty jungle clearing, 24fps." },
+  { group: "antagonistas", agent: "agente-antagonistas-y-eras-ariplanteater", name: "Enf. Rosa Dávalos Bustos", role: "Kuchiuya Landrace · Hospital del Puerco (1981)", img: "../public/media/nfts/KUCHIUYA-NFT-009.webp", nft: "KUCHIUYA-NFT-009", prompt: "Atmospheric 1981 tropical hospital noir shot, pale pink bipedal humanoid Landrace pig nurse in vintage white uniform standing beneath slow ceiling fan blades in dim green-tiled corridor, 24fps." },
+  { group: "antagonistas", agent: "agente-antagonistas-y-eras-ariplanteater", name: "Osmaro Melayev & Dinastía Dijous", role: "Sacerdote Andino & Banqueros (2006–2019)", img: "../public/media/nfts/KUCHIUYA-NFT-007.webp", nft: "KUCHIUYA-NFT-007", prompt: "35mm grand satirical-epic shot, commanding bipedal humanoid Andean solar-priest pig in embroidered crimson-gold poncho raising both arms before stone steps while shadowy minipig bankers watch from gilded balconies, 24fps." },
+  { group: "antagonistas", agent: "agente-antagonistas-y-eras-ariplanteater", name: "Xelvir Gadon Mirra (Post-Créditos)", role: "León Porcino de Alchantamina", img: "../public/media/nfts/KUCHIUYA-NFT-018.webp", nft: "KUCHIUYA-NFT-018", prompt: "35mm stylized post-credits teaser, wild-maned libertarian bipedal humanoid boar silhouette carrying a vintage rusted chainsaw on his shoulder standing over a burning map of South America, smoky amber backlight, 24fps." }
+];
+
+const TIMELINE_ERAS = [
+  { id: "ERA0", years: "1932 – 1935", chelo: "0–2 años", diego: "—", hijos: "—", title: "Prólogo Genético · Guerra del Chaco", desc: "Don Maclovio Vargo combate en Boquerón y Km 7. Regresa a Sucre como Benemérito y levanta la Armería familiar con Mausers y Lugers.", cue: "Cap. 1 · Guitarra y metal viejo" },
+  { id: "ERA1", years: "1952 – 1953", chelo: "19–20 años (14 en memoria)", diego: "5–6 años", hijos: "—", title: "Revolución Agraria & Mi Roca Pradel", desc: "La turba armada con pututus toma la hacienda en Sucre. Bajo la mirada de Maclovia y Lucrecia, y flanqueado por Nepomuceno y Aquiles Baeza, Chelo dispara por primera vez. Exilio hacia el Beni.", cue: "Cap. 1 · Sanchanchino Bells 1953" },
+  { id: "ERA2", years: "1960 – 1975", chelo: "27–42 años", diego: "13–28 años", hijos: "Nacen los primeros mayores", title: "San Pancho Javalié & Operación Cóndor", desc: "Chelo estudia Medicina bajo el Dr. Zacarías Blanco Elcano ('dueño del tiempo y la conciencia'), venera en silencio a su beata madre en Sucre y desprecia los sótanos radicales.", cue: "Cap. 2 · Operating Room Time Freeze" },
+  { id: "ERA3", years: "1978 – 1982", chelo: "45–49 (48 en 1981)", diego: "31–35 (34 en 1981)", hijos: "Crece la prole en Trinidad", title: "Trinidad, Diego Cruz & Duelo en El Teniente", desc: "Hospital del Puerco y Pezuña Blindada. Nace 'Dr. Mortis'. Pacto de hierro con Diego 'El Chato' Cruz de Mocoví. Invasión de Marcial Fabricano a El Teniente: Chelo espanta su caballo negro y doblega el Beni.", cue: "Prólogo & Caps. 3–6 · Coro 1 (01:55)" },
+  { id: "ERA4", years: "1985 – 1999", chelo: "52–66 años", diego: "38–52 años", hijos: "8 Hijos activos (#4 Dr. Elmer 1996)", title: "Consolidación en el Beni & Los 8 Hijos", desc: "La prole de ocho hijos estilo Karamázov se divide entre estancias, derecho, música y medicina. En 1996 el cuarto hijo Dr. Elmer Vargo (26) realiza una colecistectomía por incisión de Kocher con pulso heredado.", cue: "Cap. 7 · La Verdad Material" },
+  { id: "ERA5", years: "2006 – 2019", chelo: "73–86 años", diego: "59–72 años", hijos: "8 Hijos adultos en tablero", title: "El Reinado del Sacerdote & Los Dijous", desc: "Ascenso de Osmaro Melayev y alianza con los banqueros Dijous. El viejo feudo resiste el cerco político del nuevo siglo.", cue: "Cap. 8 · Élite Indomable" },
+  { id: "ERA6", years: "2020 – 2021", chelo: "87 años (MUERE)", diego: "73 años", hijos: "Las 8 Sombras Imperiales", title: "La Pandemia · Muerte de Chelo & Profecía en Mocoví", desc: "Chelo muere en terapia intensiva durante la pandemia ('Chelo murió en la pandemia pero el alma no cierra'), evocando las campanas de su madre en Sucre. Los 8 hijos marchan por el Beni mientras Chelo y Diego Cruz cabalgan la pampa bravía.", cue: "Caps. 9–10 · Clímax 06:01–07:09", pandemic: true }
+];
+
+const AGENTS = [
+  { id: "agente-musa-creatividad-kuchiuya", title: "MUSA · Guionista, Ariplantéater (Sudachonia), Filosofía, NFT/Blockchain, Psicología & Neurociencias", file: ".agents/agents/agente-musa-creatividad-kuchiuya.md", scope: "Famosa guionista, música cinematográfica y experta integral en Ariplantéater (anagrama de Planeta Tierra · Bolivia en Sudachonia), las 6 razas y personajes Kuchiuyas, filosofía del Espejo Moral, NFT/Blockchain (ARC-3 / SPL / DAO) y psicología/neurociencias sin mezcla judicial." },
+  { id: "agente-chelo-vargo-vergoglio", title: "Dr. Chelo Vargo Vergoglio (KUCHIUYA-NFT-033)", file: ".agents/agents/agente-chelo-vargo-vergoglio.md", scope: "Custodia las 4 edades del protagonista (1953, 1970, 1981, 2020 pandemia), su filosofía clínica (Sade/Freud/Becker/Jung) y diálogos." },
+  { id: "agente-diego-cruz-mocovi", title: "Diego «El Chato» / Joshe Cruz (KUCHIUYA-NFT-053)", file: ".agents/agents/agente-diego-cruz-mocovi.md", scope: "Custodia al amigo cuatrero leal de Guayaramerín y Mocoví en sus 3 edades (1981, 1996, 2020) y sus secuencias de acción en pampa." },
+  { id: "agente-prole-8-hijos-beni", title: "La Prole: Los 8 Hijos en el Beni", file: ".agents/agents/agente-prole-8-hijos-beni.md", scope: "Custodia exactamente los 8 hijos (HIJO-01 a HIJO-08, con #4 Dr. Elmer Vargo en 1996), nombres editables y dinámica estilo Karamázov." },
+  { id: "agente-antagonistas-y-eras-ariplanteater", title: "Antagonistas & Eras (1952 → 2020)", file: ".agents/agents/agente-antagonistas-y-eras-ariplanteater.md", scope: "Custodia núcleo Sucre 1953, Rosa Dávalos, Marcial Fabricano, Osmaro Melayev, Dijous, Xelvir y continuidad histórica." },
+  { id: "agente-director-musical-cinematico-chelo", title: "Director Musical Cinematográfico (La menor · 85.5 BPM)", file: ".agents/agents/agente-director-musical-cinematico-chelo.md", scope: "Custodia los 4 stems limpios en 01_MUSICA_Y_STEMS/, la limpieza de carga sonora y los prompts Flow Music en A minor." }
+];
+
+const SPRINTS = [
+  { id: "sp1", text: "Sprint 1 · Audicionar 01_REMASTER y generar Tema Orquestal Limpio en Flow Music (A minor · 85.5 BPM)" },
+  { id: "sp2", text: "Sprint 2 · Confirmar nombres de pila de los 8 hijos en el Beni (#4 Dr. Elmer Vargo ya fijo)" },
+  { id: "sp3", text: "Sprint 3 · Generar los 22 planos del Tráiler Oficial (02:48) en Google Flow ULTRA (90s entre clics)" },
+  { id: "sp4", text: "Sprint 4 · Redactar diálogos por era (1952 → 2020 Pandemia) con los 4 agentes de personajes" },
+  { id: "sp5", text: "Sprint 5 · Ensamblar Tráiler y Capítulos 16:9 + 9:16 con ffmpeg ($0 API)" }
+];
+
+const audioEl = document.getElementById("studioAudio");
+let activeTrackId = "remaster";
+let charFilter = "all";
+
+function toast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(t._id);
+  t._id = setTimeout(() => t.classList.remove("show"), 2200);
+}
+
+function copyTxt(txt, label) {
+  navigator.clipboard.writeText(txt).then(
+    () => toast("Copiado: " + label),
+    () => toast("Copia manual")
+  );
+}
+
+function showTab(name) {
+  ["musa", "audio", "chars", "timeline", "agents"].forEach(k => {
+    document.getElementById("tab-" + k).classList.toggle("hidden", k !== name);
+    document.getElementById("tbtn-" + k).classList.toggle("active", k === name);
+  });
+}
+
+function selectTrack(id) {
+  activeTrackId = id;
+  const tr = AUDIO_TRACKS.find(x => x.id === id);
+  document.querySelectorAll("#audioButtons .btn").forEach(b => {
+    b.classList.toggle("active", b.dataset.tid === id);
+  });
+  audioEl.src = tr.src;
+  audioEl.load();
+  document.getElementById("audioStatusLabel").textContent = "Pista activa: " + tr.label + " — " + tr.desc;
+}
+
+function renderAudio() {
+  const wrap = document.getElementById("audioButtons");
+  AUDIO_TRACKS.forEach(tr => {
+    const b = document.createElement("button");
+    b.className = "btn";
+    b.dataset.tid = tr.id;
+    b.textContent = tr.label;
+    b.onclick = () => selectTrack(tr.id);
+    wrap.appendChild(b);
+  });
+  selectTrack("remaster");
+
+  const pWrap = document.getElementById("flowMusicPrompts");
+  FLOW_MUSIC_PROMPTS.forEach(item => {
+    const div = document.createElement("div");
+    div.className = "card";
+    div.innerHTML = `
+      <h4 style="margin:0 0 6px; color:var(--gold);">${item.title}</h4>
+      <div class="prompt-pre">${item.prompt}</div>
+      <button class="btn active" onclick='copyTxt(${JSON.stringify(item.prompt)}, ${JSON.stringify(item.title)})'>📋 Copiar Prompt Flow Music (A minor · 85.5 BPM)</button>
+    `;
+    pWrap.appendChild(div);
+  });
+}
+
+function getSavedNames() {
+  try { return JSON.parse(localStorage.getItem("chelo_8_hijos_names_v1") || "{}"); }
+  catch (e) { return {}; }
+}
+
+function saveChildName(slotKey, val) {
+  const map = getSavedNames();
+  map[slotKey] = val;
+  localStorage.setItem("chelo_8_hijos_names_v1", JSON.stringify(map));
+  toast("Guardado " + slotKey);
+}
+
+function renderChars() {
+  const filters = [
+    { id: "all", label: "Todos (" + CHARACTERS.length + ")" },
+    { id: "chelo", label: "Chelo Vargo (4 Edades)" },
+    { id: "diego", label: "Diego Cruz (3 Edades)" },
+    { id: "hijos", label: "La Prole: 8 Hijos en el Beni" },
+    { id: "antagonistas", label: "Núcleo 1953 & Antagonistas" }
+  ];
+  const fWrap = document.getElementById("charFilters");
+  fWrap.innerHTML = "";
+  filters.forEach(f => {
+    const b = document.createElement("button");
+    b.className = "btn" + (charFilter === f.id ? " active" : "");
+    b.textContent = f.label;
+    b.onclick = () => { charFilter = f.id; renderChars(); };
+    fWrap.appendChild(b);
+  });
+
+  const savedNames = getSavedNames();
+  const grid = document.getElementById("charGrid");
+  grid.innerHTML = "";
+  CHARACTERS.filter(c => charFilter === "all" || c.group === charFilter).forEach(c => {
+    const card = document.createElement("article");
+    card.className = "char-card";
+    const editableHtml = c.editable
+      ? `<input class="name-edit" value="${(savedNames[c.slotKey] || "").replace(/"/g, "&quot;")}" placeholder="Escribir nombre de pila para ${c.slotKey}..." onchange="saveChildName('${c.slotKey}', this.value)" />`
+      : "";
+    card.innerHTML = `
+      <div class="char-head">
+        <img class="char-img" src="${c.img}" alt="${c.name}" />
+        <div>
+          <span class="agent-tag">${c.agent}</span>
+          <div class="char-title">${c.name}</div>
+          <div class="char-sub">${c.role} · <strong style="color:var(--gold)">${c.nft}</strong></div>
+        </div>
+      </div>
+      <div class="char-body">
+        ${editableHtml}
+        <div class="prompt-pre" style="margin:0;">${c.prompt}</div>
+        <button class="btn active" onclick='copyTxt(${JSON.stringify(c.prompt)}, ${JSON.stringify(c.name)})'>📋 Copiar Prompt Modelo Flow ULTRA</button>
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+function renderTimeline() {
+  const strip = document.getElementById("eraStrip");
+  const cards = document.getElementById("eraCards");
+  TIMELINE_ERAS.forEach(e => {
+    const pill = document.createElement("button");
+    pill.className = "era-pill";
+    pill.innerHTML = `<strong>${e.years}</strong><span>Chelo: ${e.chelo}</span>`;
+    pill.onclick = () => document.getElementById("era-" + e.id).scrollIntoView({ behavior: "smooth", block: "center" });
+    strip.appendChild(pill);
+
+    const card = document.createElement("article");
+    card.className = "era-card" + (e.pandemic ? " pandemic" : "");
+    card.id = "era-" + e.id;
+    card.innerHTML = `
+      <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;">
+        <h3 style="margin:0; color:var(--gold);">${e.years} — ${e.title}</h3>
+        <span style="font-size:0.78rem; color:#ff9aa2; font-weight:700;">🎼 ${e.cue}</span>
+      </div>
+      <div class="era-meta">
+        <span>👤 Chelo Vargo: <strong>${e.chelo}</strong></span>
+        <span>🤠 Diego Cruz: <strong>${e.diego}</strong></span>
+        <span>👨‍👩‍👧‍👦 8 Hijos: <strong>${e.hijos}</strong></span>
+      </div>
+      <p style="margin:4px 0 0; font-size:0.88rem; color:#e6e1d6;">${e.desc}</p>
+    `;
+    cards.appendChild(card);
+  });
+}
+
+function renderAgents() {
+  const wrap = document.getElementById("agentsGrid");
+  AGENTS.forEach(a => {
+    const d = document.createElement("div");
+    d.className = "card";
+    d.innerHTML = `
+      <span class="agent-tag">${a.id}</span>
+      <h4 style="margin:4px 0; color:#fff;">${a.title}</h4>
+      <p style="font-size:0.84rem; color:#dad4c8; margin:4px 0 8px;">${a.scope}</p>
+      <code style="font-size:0.75rem; color:var(--gold);">${a.file}</code>
+    `;
+    wrap.appendChild(d);
+  });
+
+  const spState = (() => {
+    try { return JSON.parse(localStorage.getItem("chelo_sprints_v1") || "{}"); }
+    catch (e) { return {}; }
+  })();
+  const spWrap = document.getElementById("sprintChecklist");
+  SPRINTS.forEach(s => {
+    const row = document.createElement("label");
+    row.className = "sprint-row";
+    const chk = document.createElement("input");
+    chk.type = "checkbox";
+    chk.checked = !!spState[s.id];
+    chk.onchange = () => {
+      spState[s.id] = chk.checked;
+      localStorage.setItem("chelo_sprints_v1", JSON.stringify(spState));
+    };
+    const span = document.createElement("span");
+    span.textContent = s.text;
+    row.appendChild(chk);
+    row.appendChild(span);
+    spWrap.appendChild(row);
+  });
+}
+
+renderAudio();
+renderChars();
+renderTimeline();
+renderAgents();
+</script>
+</body>
+</html>
