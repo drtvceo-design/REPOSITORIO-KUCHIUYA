@@ -10,7 +10,7 @@
 
 ## 2. Canon de Personajes, 6 Razas de Ariplanteater y Kuchi TV (Enero 2027)
 - **6 Razas Canónicas:** *Kuchiuyas*, *Jabanchos*, *Tujskarij*, *Por-Suinus / Porsuinus Libertarios*, *Dijous / Dujminios* y *Pukakuchis*.
-- **Colección:** `72` NFTs (`KUCHIUYA-NFT-000` a `071`, estándar Algorand ARC-3 + Solana SPL) con anagrama matemático verificado, albur mexicano fino no explícito, psicología (*Pirámide del Placer* + 7 Pecados) y filosofía de *Ariplanteater*.
+- **Colección:** `54` NFTs de cerdos humanoides depurados (`KUCHIUYA-NFT-000` a `071` con bajas depuradas, estándar Algorand ARC-3 + Solana SPL) con anagrama matemático verificado, albur mexicano fino no explícito, psicología (*Pirámide del Placer* + 7 Pecados) y filosofía de *Ariplanteater*.
 - **Dúo Editorial de Investigación Satírica «Kuchi TV» (lanzamiento enero 2027 en `facebook.com/kuchiuya/`):**
   - **Dr. Agapito Vélez Ovando (`KUCHIUYA-NFT-036`)** + **Gral. Aquiles Baeza Parada (`KUCHIUYA-NFT-035`)** + **Dr. Aquiles Castro Vergara (`KUCHIUYA-NFT-034`)**.
   - Línea editorial segura para enero 2027: **periodistas reales acreditados en calle** (con solicitud formal y derecho a réplica sobre **documentos públicos verificables de interés general**, sin emboscadas ni expedientes propios en trámite) + conducción satírica con prótesis FX y voz modulada en estudio, subiendo Reels/galerías nativas (sin texto crudo de IA ni enlaces salientes que reduzcan alcance).
@@ -21,4 +21,5 @@
 - **Seguridad Operativa y Despliegue:**
   - Administrar `porno.kuchiuyas.com` únicamente vía `ssh hostinger-kuchiuyas` y `wp-cli`.
   - Prohibido incluir API keys, contraseñas o tokens en HTML, JSON públicos, repos o Colab.
+  - Prohibido usar `gemini-api` / AI Studio API de pago sin autorización expresa del usuario; usar únicamente créditos de Google Flow Web + `ffmpeg` local (`$0`).
   - No ejecutar `./deploy.sh` automáticamente ni borrar carpetas originales de `Mi unidad` o `iCloud Drive` sin autorización expresa.

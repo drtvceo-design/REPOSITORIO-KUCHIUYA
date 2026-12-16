@@ -1,14 +1,16 @@
 DirectoryIndex index.html index.php
 
 <IfModule mod_headers.c>
-    Header set X-Content-Type-Options "nosniff"
-    Header set X-Frame-Options "SAMEORIGIN"
-    Header set Referrer-Policy "strict-origin-when-cross-origin"
-    Header set Permissions-Policy "camera=(self)"
+    Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Cross-Origin-Opener-Policy "same-origin-allow-popups"
+    Header always set Permissions-Policy "camera=(self), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
 </IfModule>
 
-# Protect SQLite database and source scripts from direct HTTP access
-<FilesMatch "\.(sqlite|sqlite-wal|sqlite-shm|db|py|sh|log)$">
+# Protect SQLite database, source scripts, markdown docs and env files from direct HTTP access
+<FilesMatch "(\.(sqlite|sqlite-wal|sqlite-shm|db|py|sh|log|env|md|bak|sql)|^\.(env|git|htaccess|DS_Store))">
     Require all denied
 </FilesMatch>
 

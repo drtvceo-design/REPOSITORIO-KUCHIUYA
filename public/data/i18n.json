@@ -172,7 +172,11 @@
     "modal_copy_json": "📋 Copiar JSON",
     "modal_dl_json": "⬇ Descargar ARC-3.json",
     "footer_bots_h4": "Bots, Redes y Ecosistema Oficial",
-    "footer_top": "Volver arriba ↑"
+    "footer_top": "Volver arriba ↑",
+    "nav_gobernanza": "Gobernanza & WP",
+    "gov_kicker": "ACREDITACIONES · ROADMAP 2025–2027 · WHITE PAPER v2.0 · DAO",
+    "gov_title": "Certificados, Roadmap, White Paper y Gobernanza",
+    "gov_desc": "Acreditación TLS/RFC 9116, permisos locales de cámara, auditoría HTTPS en vivo del ecosistema creativo, hoja de ruta y marco bicameral del Consejo de Ariplanteater."
   },
   "en": {
     "page_title": "Los Kuchiuyas · 54 ARC-3 NFTs, Mexican Wordplay, 7 Deadly Sins & Multi-Chain",
@@ -347,7 +351,11 @@
     "modal_copy_json": "📋 Copy JSON",
     "modal_dl_json": "⬇ Download ARC-3.json",
     "footer_bots_h4": "Bots, Socials & Official Ecosystem",
-    "footer_top": "Back to top ↑"
+    "footer_top": "Back to top ↑",
+    "nav_gobernanza": "Governance & WP",
+    "gov_kicker": "ACCREDITATIONS · ROADMAP 2025–2027 · WHITE PAPER v2.0 · DAO",
+    "gov_title": "Certificates, Roadmap, White Paper & Governance",
+    "gov_desc": "TLS/RFC 9116 accreditation, strict local camera permissions, live ecosystem HTTPS audit, 2025–2027 roadmap and bicameral Ariplanteater Council DAO."
   },
   "fr": {
     "page_title": "Los Kuchiuyas · 54 NFTs ARC-3, Albur Mexicain, 7 Péchés & Multi-Chaîne",
@@ -522,7 +530,11 @@
     "modal_copy_json": "📋 Copier JSON",
     "modal_dl_json": "⬇ Télécharger ARC-3",
     "footer_bots_h4": "Bots, Réseaux & Écosystème Officiel",
-    "footer_top": "Haut de page ↑"
+    "footer_top": "Haut de page ↑",
+    "nav_gobernanza": "Gouvernance & WP",
+    "gov_kicker": "ACCRÉDITATIONS · FEUILLE DE ROUTE 2025–2027 · WHITE PAPER v2.0",
+    "gov_title": "Certificats, Feuille de Route, White Paper et Gouvernance",
+    "gov_desc": "Accréditation TLS/RFC 9116, permissions locales, audit HTTPS en direct de l’écosystème et Conseil bicaméral Ariplanteater."
   },
   "pt": {
     "page_title": "Los Kuchiuyas · 54 NFTs ARC-3, Albur Mexicano, 7 Pecados e Multi-Chain",
@@ -697,7 +709,11 @@
     "modal_copy_json": "📋 Copiar JSON",
     "modal_dl_json": "⬇ Baixar ARC-3.json",
     "footer_bots_h4": "Bots, Redes e Ecossistema Oficial",
-    "footer_top": "Voltar ao topo ↑"
+    "footer_top": "Voltar ao topo ↑",
+    "nav_gobernanza": "Governança & WP",
+    "gov_kicker": "ACREDITAÇÕES · ROADMAP 2025–2027 · WHITE PAPER v2.0 · DAO",
+    "gov_title": "Certificados, Roadmap, White Paper e Governança",
+    "gov_desc": "Acreditação TLS/RFC 9116, permissões locais de câmera, auditoria HTTPS ao vivo e Conselho bicameral de Ariplanteater."
   },
   "zh": {
     "page_title": "Los Kuchiuyas · 54 个 ARC-3 NFT、墨西哥双关谐音、七宗罪与多链生态",
@@ -872,7 +888,11 @@
     "modal_copy_json": "📋 复制 JSON",
     "modal_dl_json": "⬇ 下载 ARC-3.json",
     "footer_bots_h4": "机器人与官方生态链接",
-    "footer_top": "返回顶部 ↑"
+    "footer_top": "返回顶部 ↑",
+    "nav_gobernanza": "治理与白皮书",
+    "gov_kicker": "安全认证 · 2025–2027路线图 · 白皮书 v2.0 · DAO治理",
+    "gov_title": "证书认证、路线图、白皮书与DAO治理",
+    "gov_desc": "TLS/RFC 9116 认证、本地相机隐私权限、生态实时HTTPS审计、发展路线图及双院制DAO治理框架。"
   },
   "qu": {
     "page_title": "Los Kuchiuyas · 54 ARC-3 NFTkuna, Albur, 7 Huchakuna & Multi-Chain",
@@ -1047,6 +1067,10 @@
     "modal_copy_json": "📋 JSON Copiar",
     "modal_dl_json": "⬇ ARC-3 Uraykachiy",
     "footer_bots_h4": "Botkuna & Llika",
-    "footer_top": "Wichayman kutiy ↑"
+    "footer_top": "Wichayman kutiy ↑",
+    "nav_gobernanza": "Kamachiy & WP",
+    "gov_kicker": "RIKCHAYKUNA · ROADMAP 2025–2027 · WHITE PAPER v2.0 · DAO",
+    "gov_title": "Certificadokuna, Roadmap, White Paper y Kamachiy",
+    "gov_desc": "TLS/RFC 9116 kamachiykuna, llaqta cámara allin kaynin, HTTPS qhawariy hinaspa Ariplanteater DAO."
   }
 }

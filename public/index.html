@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261215v2" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261216v1" />
 </head>
 <body>
   <div class="bg-ambient" aria-hidden="true">
@@ -51,6 +51,7 @@
         <a href="#camara-avatar" data-i18n="nav_camara">📸 Kuchiuyízate</a>
         <a href="#laboratorio" data-i18n="nav_albur">Albur (90)</a>
         <a href="#tokenizacion" data-i18n="nav_multichain">Multi-Chain</a>
+        <a href="#gobernanza" data-i18n="nav_gobernanza">Gobernanza &amp; WP</a>
         <a href="#ocio" data-i18n="nav_ocio">Suno &amp; TV</a>
         <a href="#duelo" data-i18n="nav_duelo">Duelo</a>
       </nav>
@@ -505,17 +506,21 @@
               <strong>Real de a 8</strong>
               <small>panacea-icono.org · Reserva histórica</small>
             </a>
-            <a class="eco-link-card" href="https://panastoken.karapanza.in/" target="_blank" rel="noopener noreferrer">
-              <strong>C100 · Panas Token</strong>
-              <small>panastoken.karapanza.in</small>
+            <a class="eco-link-card" href="https://token.drtapiavargas.com/" target="_blank" rel="noopener noreferrer">
+              <strong>C100 · Panas &amp; VASER Portal</strong>
+              <small>token.drtapiavargas.com</small>
             </a>
-            <a class="eco-link-card" href="https://panaspay.karapanza.in/" target="_blank" rel="noopener noreferrer">
-              <strong>Kuchiuya · PanasPay</strong>
-              <small>panaspay.karapanza.in</small>
+            <a class="eco-link-card" href="https://civitai.kuchiuyas.com/" target="_blank" rel="noopener noreferrer">
+              <strong>CivitAI · Kuchiuyas Modelos</strong>
+              <small>civitai.kuchiuyas.com</small>
             </a>
             <a class="eco-link-card" href="https://karapanza.in/" target="_blank" rel="noopener noreferrer">
-              <strong>Karapanza E-Commerce</strong>
+              <strong>Karapanza E-Commerce &amp; Pay</strong>
               <small>karapanza.in</small>
+            </a>
+            <a class="eco-link-card" href="/whitepaper.html" target="_blank" rel="noopener noreferrer">
+              <strong>White Paper v2.0 &amp; DAO</strong>
+              <small>kuchiuyas.com/whitepaper.html</small>
             </a>
             <a class="eco-link-card" href="https://boliviachic.com/" target="_blank" rel="noopener noreferrer">
               <strong>Bolivia Chic</strong>
@@ -931,8 +936,42 @@
       </div>
     </section>
 
+    <!-- Permisos, Certificados, Roadmap, White Paper & Gobernanza DAO -->
+    <section id="gobernanza" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker" data-i18n="gov_kicker">ACREDITACIONES · ROADMAP 2025–2027 · WHITE PAPER v2.0 · DAO</span>
+            <h2 data-i18n="gov_title">Certificados, Roadmap, White Paper y Gobernanza</h2>
+          </div>
+          <p class="section-desc" data-i18n="gov_desc">
+            Acreditación TLS/RFC 9116, permisos locales de cámara, auditoría HTTPS en vivo del ecosistema creativo, hoja de ruta y marco bicameral del Consejo de Ariplanteater.
+          </p>
+        </div>
+
+        <div class="gov-toolbar">
+          <div class="filter-pills" id="govTabPills" role="tablist" aria-label="Secciones de Gobernanza y Documentación">
+            <button type="button" class="pill active" data-gov-tab="accreditations" role="tab" aria-selected="true">🛡️ Permisos &amp; Certificados</button>
+            <button type="button" class="pill" data-gov-tab="roadmap" role="tab" aria-selected="false">🗺️ Roadmap 2025–2027</button>
+            <button type="button" class="pill" data-gov-tab="whitepaper" role="tab" aria-selected="false">📄 White Paper v2.0</button>
+            <button type="button" class="pill" data-gov-tab="dao" role="tab" aria-selected="false">⚖️ Gobernanza DAO</button>
+          </div>
+          <div class="gov-actions">
+            <span class="mono-badge" id="ecoAuditBadge">Auditoría SSL lista</span>
+            <button type="button" class="btn btn-sm btn-jade" id="btnAuditEcosystem">⚡ Auditar Ecosistema</button>
+            <a href="/whitepaper.html" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-gold">📄 White Paper PDF</a>
+            <a href="/.well-known/ecosystem-accreditation.json" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">🔐 Manifiesto JSON</a>
+          </div>
+        </div>
+
+        <div id="govStage" class="gov-stage">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
     <!-- Cinemateca & Suno AI Jukebox -->
-    <section id="ocio" class="section section-alt">
+    <section id="ocio" class="section">
       <div class="container">
         <div class="section-header">
           <div>
@@ -1083,9 +1122,12 @@
           <a href="https://www.youtube.com/@KUCHIUYA" target="_blank" rel="noopener noreferrer">YouTube @KUCHIUYA</a>
           <a href="https://porno.kuchiuyas.com/" target="_blank" rel="noopener noreferrer">porno.kuchiuyas.com</a>
           <a href="https://panacea-icono.org" target="_blank" rel="noopener noreferrer">panacea-icono.org</a>
-          <a href="https://panastoken.karapanza.in/" target="_blank" rel="noopener noreferrer">panastoken.karapanza.in</a>
-          <a href="https://panaspay.karapanza.in/" target="_blank" rel="noopener noreferrer">panaspay.karapanza.in</a>
+          <a href="https://token.drtapiavargas.com/" target="_blank" rel="noopener noreferrer">token.drtapiavargas.com</a>
+          <a href="https://civitai.kuchiuyas.com/" target="_blank" rel="noopener noreferrer">civitai.kuchiuyas.com</a>
           <a href="https://karapanza.in/" target="_blank" rel="noopener noreferrer">karapanza.in</a>
+          <a href="/whitepaper.html" target="_blank" rel="noopener noreferrer">White Paper v2.0</a>
+          <a href="/.well-known/ecosystem-accreditation.json" target="_blank" rel="noopener noreferrer">Acreditación JSON</a>
+          <a href="/.well-known/security.txt" target="_blank" rel="noopener noreferrer">security.txt (RFC 9116)</a>
           <a href="https://boliviachic.com/" target="_blank" rel="noopener noreferrer">boliviachic.com</a>
           <a href="https://www.apple-war.com/" target="_blank" rel="noopener noreferrer">apple-war.com</a>
           <a href="https://info.universolife.com" target="_blank" rel="noopener noreferrer">info.universolife.com</a>
@@ -1192,6 +1234,6 @@
   </div>
 
   <audio id="globalAudio" preload="none"></audio>
-  <script src="/assets/js/app.js?v=20261215v2" defer></script>
+  <script src="/assets/js/app.js?v=20261216v1" defer></script>
 </body>
 </html>

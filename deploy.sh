@@ -15,8 +15,9 @@ rsync -avz --delete \
   --exclude='Icon*' \
   --exclude='data/kuchiuyas.sqlite*' \
   --exclude='data/chain_cache.json' \
+  --exclude='data/ecosystem_cache.json' \
   --exclude='media/videos/*FullHD_1080p.mp4' \
-  --exclude='.well-known/' \
+  --exclude='.well-known/acme-challenge/' \
   "${LOCAL_PUBLIC}" "${REMOTE_HOST}:${REMOTE_PUBLIC}"
 
 echo "==> Ensuring server-side FullHD videos and writable data directory..."

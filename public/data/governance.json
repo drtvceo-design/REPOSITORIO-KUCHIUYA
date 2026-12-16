@@ -1,0 +1,161 @@
+{
+  "version": "2.0",
+  "updated_at": "2026-12-16",
+  "accreditations": [
+    {
+      "id": "tls-ssl",
+      "category": "Seguridad Web",
+      "status": "Activo · SSL Verificado",
+      "title": "Certificado TLS/SSL + HSTS Preload",
+      "detail": "Cifrado HTTPS activo (Let's Encrypt YR1 hasta 2027-03-14) con cabecera Strict-Transport-Security, X-Frame-Options SAMEORIGIN y X-Content-Type-Options nosniff.",
+      "verify_label": "Ver Manifiesto",
+      "verify_url": "/.well-known/ecosystem-accreditation.json"
+    },
+    {
+      "id": "security-txt",
+      "category": "Estándar RFC 9116",
+      "status": "Acreditado",
+      "title": "Declaración security.txt Oficial",
+      "detail": "Canal oficial de divulgación responsable de vulnerabilidades y política de seguridad publicada en /.well-known/security.txt vigente hasta 2027-12-31.",
+      "verify_label": "Abrir security.txt",
+      "verify_url": "/.well-known/security.txt"
+    },
+    {
+      "id": "permissions-policy",
+      "category": "Privacidad & Permisos",
+      "status": "Zero-Upload Local",
+      "title": "Permissions-Policy Estricto (Cámara Local)",
+      "detail": "Permite cámara únicamente en el mismo origen (camera=(self)) para el estudio AR Kuchiuyízate; micrófono, geolocalización, pagos y USB bloqueados por cabecera.",
+      "verify_label": "Ver Capítulo 04 WP",
+      "verify_url": "/whitepaper.html#seguridad"
+    },
+    {
+      "id": "onchain-multichain",
+      "category": "Acreditación Web3",
+      "status": "10 / 10 Redes Activas",
+      "title": "Contratos Verificados On-Chain",
+      "detail": "Suministros auditados en tiempo real contra RPCs públicos de Solana (SPL / Token-2022), BNB Smart Chain (BEP-20), Algorand Indexer (PANAS ASA 2970786979) y Flow MainNet (EVM 747 & Cadence).",
+      "verify_label": "JSON On-Chain",
+      "verify_url": "/api/chain_verify.php"
+    },
+    {
+      "id": "algorand-arc3-nfds",
+      "category": "Identidad ARC-3 & NFD",
+      "status": "54 NFTs + 4 NFDs",
+      "title": "Registro Depurado de Cerdos Humanoides",
+      "detail": "Colección consolidada en 54 piezas puras ARC-3 con huella JSON pública y 4 dominios NFD verificados en Algorand (kuchiuyas.algo, kuchicoin.algo, vaser.algo, vaserlipo.algo).",
+      "verify_label": "Ver kuchiuyas.algo",
+      "verify_url": "https://app.nf.domains/name/kuchiuyas.algo"
+    },
+    {
+      "id": "cultural-compliance",
+      "category": "Cumplimiento Editorial",
+      "status": "Sátira No Explícita",
+      "title": "Certificación Cultural & Cortafuegos",
+      "detail": "Contenido 100% artístico y satírico (albur picaresco no explícito), declaración explícita de no-valor financiero (non-security) y aislamiento total de archivos privados.",
+      "verify_label": "Leer White Paper",
+      "verify_url": "/whitepaper.html"
+    }
+  ],
+  "roadmap": [
+    {
+      "phase": "Fase 1 · 2025",
+      "status": "Completada",
+      "status_key": "done",
+      "title": "Génesis de Ariplanteater, Algorand ARC-3 & Primeros Contratos",
+      "summary": "Fundación del canon literario de las 6 razas, registro de los 4 NFDs en Algorand, emisión de PANAS ASA (2970786979), Kuchi BEP-20 en BNB y mints iniciales en Solana."
+    },
+    {
+      "phase": "Fase 2 · Q1–Q3 2026",
+      "status": "Completada",
+      "status_key": "done",
+      "title": "Laboratorio de Albur, Códice Moral & Discografía Suno AI",
+      "summary": "Verificación matemática de anagramas, sistematización de los 7 Pecados y la Pirámide del Placer, lanzamiento del portal multilingüe (6 idiomas) y primeras bandas sonoras Suno AI."
+    },
+    {
+      "phase": "Fase 3 · Dic 2026",
+      "status": "Completada",
+      "status_key": "done",
+      "title": "Consolidación v2.0: 54 Cerdos Puros, KuchiTV & Acreditación Web",
+      "summary": "Depuración total a 54 cerdos humanoides ARC-3, producción de videoclip coreográfico oficial (01:37), cápsulas IA en Flow, endurecimiento HTTPS/RFC 9116, White Paper v2.0 y auditoría multi-dominio."
+    },
+    {
+      "phase": "Fase 4 · Ene–Mar 2027",
+      "status": "Próxima · En Preparación",
+      "status_key": "active",
+      "title": "Temporada Editorial Kuchi TV (55K+) & Puente Flow EVM 747",
+      "summary": "Estreno de la mesa satírica Kuchi TV (Dr. Agapito, Gral. Aquiles y Dr. Castro), integración musical Flow Music/Suno al Jukebox y puente interactivo ERC-721 / Cadence en Flow MainNet."
+    },
+    {
+      "phase": "Fase 5 · Q2–Q4 2027",
+      "status": "Proyectada",
+      "status_key": "planned",
+      "title": "Consejo de Ariplanteater DAO, Serie III & Archivo Comunitario",
+      "summary": "Activación de propuestas KIP comunitarias con doble cámara (NFTs ARC-3 + PANAS ASA), drops colaborativos de la Serie III votados por titulares y licenciamiento creativo abierto."
+    }
+  ],
+  "whitepaper": {
+    "subtitle": "Documento Técnico, Filosófico, Multichain y de Seguridad del Ecosistema Los Kuchiuyas",
+    "chapters": [
+      {
+        "num": "01",
+        "id": "filosofia",
+        "title": "Tesis Filosófica: Las Tres Edades y la Pirámide del Placer",
+        "body": "En Ariplanteater cada personaje atraviesa tres estadios —Inocencia (Minipig), Conflicto (Cerebro Reptil y máscara social) y Encarnación (revelación del hocico y los colmillos)— para demostrar mediante sátira barroca que el ingenio libre desarma la doble moral."
+      },
+      {
+        "num": "02",
+        "id": "coleccion",
+        "title": "Estándar de Colección: 54 NFTs ARC-3, Anagramas y Albur Fino",
+        "body": "La colección quedó depurada a 54 cerdos humanoides canónicos repartidos en 6 estirpes (Kuchiuyas, Jabanchos, Tujskarij, Por-Suinus, Dijous y Pukakuchis). Cada ficha vincula metadato ARC-3 inmutable, anagrama matemáticamente verificado y albur mexicano no explícito."
+      },
+      {
+        "num": "03",
+        "id": "tokenomics",
+        "title": "Arquitectura Multichain y Utilidad Cultural (No-Valor Financiero)",
+        "body": "Los tokens PANAS (Algorand ASA 2970786979), KUCHICOIN (Solana SPL / Token-2022 y BNB BEP-20) y VASER/LIPO operan como unidades de participación cultural, acceso creativo e identidad comunitaria. No prometen rendimientos financieros ni constituyen valores bursátiles."
+      },
+      {
+        "num": "04",
+        "id": "seguridad",
+        "title": "Permisos, Certificados TLS, RFC 9116 y Privacidad Local",
+        "body": "kuchiuyas.com opera bajo TLS Let's Encrypt con HSTS preload, cabeceras Permissions-Policy que restringen la cámara exclusivamente al origen local (procesamiento HTML5 sin subida al servidor), bloqueo HTTP de SQLite y manifiesto acreditado en /.well-known/."
+      },
+      {
+        "num": "05",
+        "id": "kuchitv",
+        "title": "Producción Audiovisual: Google Flow, Flow Music & Suno AI",
+        "body": "La Cinemateca y Kuchi TV integran videoclips coreográficos, cápsulas educativas sobre IA y banda sonora original Suno/Lyria, optimizadas en 720p web para streaming rápido y respaldo en bóveda audiovisual descentralizada."
+      },
+      {
+        "num": "06",
+        "id": "licencias",
+        "title": "Propiedad Intelectual, Cumplimiento Editorial y Cortafuegos",
+        "body": "Todo el catálogo se publica bajo lineamiento de sátira artística no explícita apta para redes públicas. La arquitectura mantiene un cortafuegos estricto que prohíbe mezclar expedientes privados o datos de terceros con el ecosistema creativo."
+      }
+    ]
+  },
+  "governance": {
+    "council_name": "Consejo de Ariplanteater DAO",
+    "model": "Gobernanza Bicameral Cultural-Económica + Veto de Integridad",
+    "chambers": [
+      {
+        "name": "Cámara de Estirpes (Identidad)",
+        "weight": "50% · 1 NFT ARC-3 = 1 Voto",
+        "scope": "Lore canónico, aprobación de nuevos personajes (Serie III), guiones de Kuchi TV y curaduría del Laboratorio de Albur."
+      },
+      {
+        "name": "Cámara Económica (Comunidad)",
+        "weight": "50% · PANAS ASA 2970786979 & KUCHICOIN",
+        "scope": "Prioridades de integraciones multichain (Solana, BNB, Algorand, Flow EVM 747), eventos comunitarios y recompensas."
+      }
+    ],
+    "kip_process": [
+      { "step": "KIP-1 · Borrador", "desc": "Cualquier titular propone mejora editorial, técnica o multichain con resumen público." },
+      { "step": "KIP-2 · Debate (7 días)", "desc": "Revisión abierta en comunidad (Telegram/Hub) y verificación técnica de seguridad y cumplimiento." },
+      { "step": "KIP-3 · Votación", "desc": "Quórum mínimo del 15% y aprobación con >= 60% ponderado entre ambas cámaras." },
+      { "step": "KIP-4 · Ejecución", "desc": "Publicación del resultado, actualización del Manifiesto ARC-3 / JSON y registro en el historial." }
+    ],
+    "integrity_veto": "Ninguna propuesta aprobada puede vulnerar el estándar de sátira no explícita, introducir promesas financieras engañosas, exponer datos privados ni desactivar las cabeceras de seguridad del portal."
+  }
+}

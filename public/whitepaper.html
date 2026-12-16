@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>White Paper v2.0, Roadmap y Gobernanza · Los Kuchiuyas</title>
+  <meta name="description" content="White Paper oficial v2.0, Roadmap 2025–2027, Permisos, Certificados y Gobernanza DAO del ecosistema Los Kuchiuyas & Ariplanteater." />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <style>
+    :root {
+      --bg: #0b080d; --card: #151019; --border: rgba(242, 184, 75, 0.25);
+      --gold: #f2b84b; --cream: #f8f1e4; --muted: #b7ab9e; --jade: #2ed19e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #23152c, var(--bg) 55%);
+      color: var(--cream); line-height: 1.6;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 32px 20px 64px; }
+    .topbar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+      padding-bottom: 18px; border-bottom: 1px solid var(--border); margin-bottom: 28px;
+    }
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px; padding: 9px 15px; border-radius: 10px;
+      text-decoration: none; font-weight: 700; font-size: 13.5px; cursor: pointer; border: 1px solid var(--border);
+      background: var(--card); color: var(--cream);
+    }
+    .btn-gold { background: var(--gold); color: #120d06; border-color: transparent; }
+    .kicker { font-size: 12px; letter-spacing: 1.4px; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+    h1 { margin: 6px 0 8px; font-size: 32px; line-height: 1.15; }
+    h2 { margin: 28px 0 12px; font-size: 21px; color: var(--gold); border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 18px 20px; margin-bottom: 14px;
+    }
+    .card h3 { margin: 0 0 6px; font-size: 16.5px; color: var(--cream); }
+    .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+    .pill {
+      display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 9px; border-radius: 999px;
+      background: rgba(46, 209, 158, 0.14); color: var(--jade); margin-bottom: 8px;
+    }
+    .links-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    code { color: var(--gold); font-size: 12.5px; word-break: break-all; }
+    @media print {
+      body { background: #fff !important; color: #111 !important; }
+      .no-print { display: none !important; }
+      .card { background: #fff !important; border: 1px solid #cbd5e1 !important; page-break-inside: avoid; }
+      .card h3, h1 { color: #111 !important; }
+      h2 { color: #7c2d12 !important; border-color: #cbd5e1 !important; }
+      .card p { color: #334155 !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar no-print">
+      <a href="/#gobernanza" class="btn">← Volver a kuchiuyas.com</a>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <a href="/.well-known/ecosystem-accreditation.json" target="_blank" rel="noopener" class="btn">Manifiesto JSON</a>
+        <a href="/.well-known/security.txt" target="_blank" rel="noopener" class="btn">security.txt</a>
+        <button type="button" class="btn btn-gold" onclick="window.print()">Imprimir / Guardar PDF</button>
+      </div>
+    </div>
+
+    <span class="kicker">LOS KUCHIUYAS · ARIPLANTEATER · WHITE PAPER OFICIAL v2.0</span>
+    <h1>White Paper v2.0, Roadmap y Gobernanza DAO</h1>
+    <p style="color:var(--muted);margin-top:0;">
+      Documento técnico, filosófico, multichain y de acreditación digital del ecosistema <strong>kuchiuyas.com</strong> (actualizado al 16 de diciembre de 2026).
+    </p>
+
+    <h2>1. Capítulos del White Paper v2.0</h2>
+    <div id="wpChapters">Cargando capítulos...</div>
+
+    <h2 id="roadmap">2. Roadmap Oficial (2025–2027)</h2>
+    <div id="wpRoadmap" class="grid-2"></div>
+
+    <h2 id="gobernanza">3. Gobernanza Bicameral (Consejo de Ariplanteater DAO)</h2>
+    <div id="wpGov"></div>
+
+    <h2 id="seguridad">4. Permisos, Certificados y Contratos Verificables</h2>
+    <div id="wpAccred" class="grid-2"></div>
+    <div class="card" style="margin-top:14px;">
+      <h3>Verificación Pública Directa</h3>
+      <div class="links-row">
+        <a href="/api/chain_verify.php" target="_blank" rel="noopener" class="btn">API On-Chain (/api/chain_verify.php)</a>
+        <a href="/api/ecosystem_audit.php" target="_blank" rel="noopener" class="btn">Auditoría SSL/HTTP (/api/ecosystem_audit.php)</a>
+        <a href="/.well-known/ecosystem-accreditation.json" target="_blank" rel="noopener" class="btn">Acreditación JSON</a>
+        <a href="/.well-known/security.txt" target="_blank" rel="noopener" class="btn">RFC 9116 security.txt</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (async () => {
+      const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      try {
+        const res = await fetch('/data/governance.json?v=20261216v1');
+        const g = await res.json();
+        document.getElementById('wpChapters').innerHTML = (g.whitepaper?.chapters || []).map(c => `
+          <div class="card" id="${esc(c.id)}">
+            <span class="pill">Capítulo ${esc(c.num)}</span>
+            <h3>${esc(c.title)}</h3>
+            <p>${esc(c.body)}</p>
+          </div>
+        `).join('');
+        document.getElementById('wpRoadmap').innerHTML = (g.roadmap || []).map(r => `
+          <div class="card">
+            <span class="pill">${esc(r.phase)} · ${esc(r.status)}</span>
+            <h3>${esc(r.title)}</h3>
+            <p>${esc(r.summary)}</p>
+          </div>
+        `).join('');
+        const gov = g.governance || {};
+        document.getElementById('wpGov').innerHTML = `
+          <div class="grid-2">
+            ${(gov.chambers || []).map(ch => `
+              <div class="card">
+                <span class="pill">${esc(ch.weight)}</span>
+                <h3>${esc(ch.name)}</h3>
+                <p>${esc(ch.scope)}</p>
+              </div>
+            `).join('')}
+          </div>
+          <div class="card">
+            <h3>Ciclo de Propuestas KIP y Veto de Integridad</h3>
+            <p>${(gov.kip_process || []).map(k => `<strong>${esc(k.step)}:</strong> ${esc(k.desc)}`).join(' · ')}</p>
+            <p style="margin-top:8px;"><strong>Cláusula de Integridad:</strong> ${esc(gov.integrity_veto)}</p>
+          </div>
+        `;
+        document.getElementById('wpAccred').innerHTML = (g.accreditations || []).map(a => `
+          <div class="card">
+            <span class="pill">${esc(a.category)} · ${esc(a.status)}</span>
+            <h3>${esc(a.title)}</h3>
+            <p>${esc(a.detail)}</p>
+          </div>
+        `).join('');
+      } catch (e) {
+        document.getElementById('wpChapters').innerHTML = '<p>No se pudo cargar /data/governance.json.</p>';
+      }
+    })();
+  </script>
+</body>
+</html>

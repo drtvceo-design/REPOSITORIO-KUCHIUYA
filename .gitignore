@@ -6,6 +6,7 @@ Icon?
 Icon*
 public/data/kuchiuyas.sqlite*
 public/data/chain_cache.json
+public/data/ecosystem_cache.json
 __pycache__/
 *.pyc
 .env

@@ -151,7 +151,7 @@ if (is_array($algoParams) && isset($algoParams['total'])) {
 $arc3Count = count(glob($dataDir . '/arc3/KUCHIUYA-NFT-*.json') ?: []);
 $tokens['kuchiuyas-nfd-algorand'] = [
     'live' => true,
-    'supply_formatted' => ($arc3Count ?: 72) . ' NFTs + 4 NFDs',
+    'supply_formatted' => ($arc3Count ?: 54) . ' NFTs + 4 NFDs',
     'decimals' => 0,
 ];
 

@@ -1,0 +1,5 @@
+Contact: https://kuchiuyas.com/#gobernanza
+Canonical: https://kuchiuyas.com/.well-known/security.txt
+Policy: https://kuchiuyas.com/whitepaper.html#seguridad
+Preferred-Languages: es, en
+Expires: 2027-12-31T23:59:59Z

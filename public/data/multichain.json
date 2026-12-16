@@ -129,11 +129,11 @@
     "symbol": "NFD / ARC-3",
     "address": "2611660553",
     "decimals": 0,
-    "verified_supply": "72 NFTs + 4 NFDs",
+    "verified_supply": "54 NFTs + 4 NFDs",
     "explorer_url": "https://allo.info/asset/2611660553",
     "dex_url": "https://app.nf.domains/name/kuchiuyas.algo",
     "dex_label": "NFDomains",
-    "description": "Dominios verificados en Algorand (kuchiuyas.algo 2611660553, kuchicoin.algo 2609963448, vaser.algo 2614605476, vaserlipo.algo 2614552312) y 72 NFTs ARC-3."
+    "description": "Dominios verificados en Algorand (kuchiuyas.algo 2611660553, kuchicoin.algo 2609963448, vaser.algo 2614605476, vaserlipo.algo 2614552312) y 54 NFTs ARC-3."
   },
   {
     "id": "flow-mainnet",
@@ -151,6 +151,6 @@
     "dex_url": "https://www.flowscan.io",
     "dex_label": "Flowscan",
     "flow_connect": true,
-    "description": "Red Flow MainNet conectada en modo dual: Flow EVM (Chain ID 747) compatible con MetaMask/ERC-721 y Cadence MetadataViews / FCL para los 72 NFTs de Ariplanteater."
+    "description": "Red Flow MainNet conectada en modo dual: Flow EVM (Chain ID 747) compatible con MetaMask/ERC-721 y Cadence MetadataViews / FCL para los 54 NFTs de Ariplanteater."
   }
 ]

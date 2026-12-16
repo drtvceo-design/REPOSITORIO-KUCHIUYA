@@ -11,6 +11,9 @@
     multichain: [],
     chainLive: {},
     chainFilter: 'ALL',
+    governance: null,
+    govTab: 'accreditations',
+    ecoAudit: null,
     i18n: {},
     lang: 'es',
     sinIdx: 0,
@@ -172,6 +175,7 @@
     bindHistoriaReader();
     bindFilosofiaCodex();
     bindMultiChainDashboard();
+    bindGovernanceHub();
 
     try {
       const urlLang = new URLSearchParams(window.location.search).get('lang');
@@ -181,15 +185,16 @@
       } catch {}
       const initLang = urlLang || savedLang || 'es';
 
-      const [nfts, tracks, videos, albures, historia, filosofia, multichain, i18n] = await Promise.all([
+      const [nfts, tracks, videos, albures, historia, filosofia, multichain, governance, i18n] = await Promise.all([
         fetchJson('/data/nfts.json?v=20261215v2'),
         fetchJson('/data/tracks.json'),
         fetchJson('/data/videos.json?v=20261215v2').catch(() => []),
         fetchJson('/data/albures.json?v=20261214h').catch(() => []),
         fetchJson('/data/historia.json?v=20261215v2').catch(() => []),
         fetchJson('/data/filosofia.json').catch(() => null),
-        fetchJson('/data/multichain.json').catch(() => []),
-        fetchJson('/data/i18n.json?v=20261215v2').catch(() => ({})),
+        fetchJson('/data/multichain.json?v=20261216v1').catch(() => []),
+        fetchJson('/data/governance.json?v=20261216v1').catch(() => null),
+        fetchJson('/data/i18n.json?v=20261216v1').catch(() => ({})),
       ]);
       state.nfts = nfts;
       state.tracks = tracks;
@@ -198,6 +203,7 @@
       state.historia = Array.isArray(historia) ? historia : [];
       state.filosofia = filosofia;
       state.multichain = Array.isArray(multichain) ? multichain : [];
+      state.governance = governance;
       state.i18n = i18n && typeof i18n === 'object' ? i18n : {};
       if ($('#statNfts')) $('#statNfts').textContent = String(state.nfts.length);
       applyLanguage(initLang, false);
@@ -209,6 +215,7 @@
       renderHistoria();
       renderFilosofiaCodex();
       renderMultiChainGrid();
+      renderGovernanceHub();
       renderGallery();
       renderCinemaThumbs();
       renderTrackList();
@@ -219,6 +226,7 @@
 
       await refreshLiveState();
       verifyChainsOnChain(false);
+      runEcosystemAudit(false);
       checkUrlHash();
     } catch (err) {
       console.error('Error cargando catálogo:', err);
@@ -1306,6 +1314,173 @@
       </article>`;
       })
       .join('');
+  }
+
+  // ===== GOVERNANCE, ACCREDITATIONS, ROADMAP & WHITE PAPER =====
+  function bindGovernanceHub() {
+    $('#govTabPills')?.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-gov-tab]');
+      if (!btn) return;
+      state.govTab = btn.dataset.govTab;
+      $$('#govTabPills .pill').forEach((p) => {
+        const active = p === btn;
+        p.classList.toggle('active', active);
+        p.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+      renderGovernanceHub();
+    });
+
+    $('#btnAuditEcosystem')?.addEventListener('click', () => runEcosystemAudit(true));
+  }
+
+  async function runEcosystemAudit(force) {
+    const badge = $('#ecoAuditBadge');
+    const btn = $('#btnAuditEcosystem');
+    if (btn) btn.disabled = true;
+    if (badge) badge.textContent = force ? 'Auditando SSL/HTTP...' : 'Verificando ecosistema...';
+    try {
+      const data = await fetchJson(`/api/ecosystem_audit.php${force ? '?refresh=1' : ''}`);
+      if (data && data.ok) {
+        state.ecoAudit = data;
+        if (badge) {
+          badge.textContent = `✓ ${data.online_count}/${data.total_domains} HTTPS/SSL OK`;
+        }
+        renderGovernanceHub();
+      }
+    } catch {
+      if (badge) badge.textContent = 'Manifiesto local acreditado';
+    } finally {
+      if (btn) btn.disabled = false;
+    }
+  }
+
+  function renderGovernanceHub() {
+    const stage = $('#govStage');
+    const g = state.governance;
+    if (!stage || !g) return;
+
+    if (state.govTab === 'accreditations') {
+      const accredCards = (g.accreditations || [])
+        .map(
+          (a) => `
+        <article class="gov-card card-glass">
+          <div class="gov-card-head">
+            <span class="eco-tag">${escHtml(a.category)}</span>
+            <span class="status-pill status-done">${escHtml(a.status)}</span>
+          </div>
+          <h3>${escHtml(a.title)}</h3>
+          <p>${escHtml(a.detail)}</p>
+          <a href="${escHtml(a.verify_url)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">${escHtml(a.verify_label)} →</a>
+        </article>`
+        )
+        .join('');
+
+      const auditNodes = state.ecoAudit?.nodes || [];
+      const nodesStrip = auditNodes.length
+        ? `
+        <div class="eco-audit-box card-glass">
+          <div class="eco-audit-head">
+            <strong>Auditoría HTTPS / Certificados SSL en Vivo (${escHtml(state.ecoAudit.online_count)}/${escHtml(state.ecoAudit.total_domains)} activos)</strong>
+            <small>ARC-3 verificados: ${escHtml(state.ecoAudit.standards?.arc3_nfts_count ?? 54)} · security.txt: ${state.ecoAudit.standards?.security_txt ? 'OK' : '—'}</small>
+          </div>
+          <div class="eco-audit-grid">
+            ${auditNodes
+              .map(
+                (n) => `
+              <a class="eco-audit-node ${n.healthy ? 'ok' : 'warn'}" href="${escHtml(n.url)}" target="_blank" rel="noopener noreferrer">
+                <span>${n.healthy ? '🟢' : '🟡'} ${escHtml(n.name)}</span>
+                <small>HTTP ${escHtml(n.http_code)} · ${n.ssl_valid ? 'SSL OK' : 'SSL?'} · ${escHtml(n.latency_ms)} ms</small>
+              </a>`
+              )
+              .join('')}
+          </div>
+        </div>`
+        : '';
+
+      stage.innerHTML = `<div class="gov-grid">${accredCards}</div>${nodesStrip}`;
+      return;
+    }
+
+    if (state.govTab === 'roadmap') {
+      stage.innerHTML = `
+        <div class="roadmap-timeline">
+          ${(g.roadmap || [])
+            .map(
+              (r) => `
+            <article class="roadmap-item card-glass">
+              <div class="gov-card-head">
+                <span class="eco-tag">${escHtml(r.phase)}</span>
+                <span class="status-pill status-${escHtml(r.status_key)}">${escHtml(r.status)}</span>
+              </div>
+              <h3>${escHtml(r.title)}</h3>
+              <p>${escHtml(r.summary)}</p>
+            </article>`
+            )
+            .join('')}
+        </div>`;
+      return;
+    }
+
+    if (state.govTab === 'whitepaper') {
+      stage.innerHTML = `
+        <div class="wp-intro card-glass">
+          <div>
+            <span class="eco-tag">WHITE PAPER v${escHtml(g.version)} · ${escHtml(g.updated_at)}</span>
+            <h3>${escHtml(g.whitepaper?.subtitle || '')}</h3>
+          </div>
+          <a href="/whitepaper.html" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-gold">Abrir Versión Completa Imprimible (PDF) →</a>
+        </div>
+        <div class="gov-grid">
+          ${(g.whitepaper?.chapters || [])
+            .map(
+              (c) => `
+            <article class="gov-card card-glass">
+              <span class="eco-tag">Capítulo ${escHtml(c.num)}</span>
+              <h3>${escHtml(c.title)}</h3>
+              <p>${escHtml(c.body)}</p>
+              <a href="/whitepaper.html#${escHtml(c.id)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">Leer en White Paper →</a>
+            </article>`
+            )
+            .join('')}
+        </div>`;
+      return;
+    }
+
+    if (state.govTab === 'dao') {
+      const gov = g.governance || {};
+      stage.innerHTML = `
+        <div class="dao-chambers">
+          ${(gov.chambers || [])
+            .map(
+              (ch) => `
+            <article class="gov-card card-glass">
+              <div class="gov-card-head">
+                <span class="eco-tag">${escHtml(gov.council_name)}</span>
+                <span class="status-pill status-active">${escHtml(ch.weight)}</span>
+              </div>
+              <h3>${escHtml(ch.name)}</h3>
+              <p>${escHtml(ch.scope)}</p>
+            </article>`
+            )
+            .join('')}
+        </div>
+        <div class="gov-grid" style="margin-top:1rem;">
+          ${(gov.kip_process || [])
+            .map(
+              (k) => `
+            <article class="gov-card card-glass">
+              <span class="eco-tag">Flujo KIP</span>
+              <h3>${escHtml(k.step)}</h3>
+              <p>${escHtml(k.desc)}</p>
+            </article>`
+            )
+            .join('')}
+        </div>
+        <div class="card-glass veto-banner">
+          <strong>🛡️ Veto de Integridad:</strong>
+          <span>${escHtml(gov.integrity_veto)}</span>
+        </div>`;
+    }
   }
 
   // ===== MULTI-CHAIN TOKENIZATION SIMULATOR (ALGORAND + SOLANA + BNB SMART CHAIN) =====

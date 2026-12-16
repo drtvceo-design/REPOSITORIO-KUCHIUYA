@@ -27,7 +27,7 @@
     "files.exclude": {
       "**/.DS_Store": true,
       "**/__pycache__": true,
-      "**/Icon\r": true
+      "**/Icon*": true
     },
     "search.followSymlinks": false,
     "kuchiuyas.ecosistema": {

@@ -1,0 +1,66 @@
+{
+  "schema_version": "2.0.0",
+  "updated_at": "2026-12-16",
+  "project": {
+    "name": "Los Kuchiuyas · Ariplanteater",
+    "domain": "https://kuchiuyas.com",
+    "whitepaper_url": "https://kuchiuyas.com/whitepaper.html",
+    "governance_url": "https://kuchiuyas.com/#gobernanza",
+    "security_txt": "https://kuchiuyas.com/.well-known/security.txt",
+    "category": "Cultural & Artistic Satire Web3 Ecosystem (Non-Explicit)"
+  },
+  "security_and_certificates": {
+    "tls_issuer": "Let's Encrypt YR1",
+    "hsts": "max-age=31536000; includeSubDomains; preload",
+    "permissions_policy": "camera=(self), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()",
+    "camera_processing": "100% client-side local HTML5 canvas; zero biometric or media upload",
+    "privacy_firewall": "Strict isolation between creative cultural properties and unrelated private/legal archives"
+  },
+  "blockchain_accreditations": {
+    "algorand_nfts": {
+      "standard": "ARC-3",
+      "verified_count": 54,
+      "nfds": [
+        { "name": "kuchiuyas.algo", "asset_id": "2611660553" },
+        { "name": "kuchicoin.algo", "asset_id": "2609963448" },
+        { "name": "vaser.algo", "asset_id": "2614605476" },
+        { "name": "vaserlipo.algo", "asset_id": "2614552312" }
+      ],
+      "governance_asa": { "name": "Panas Token", "symbol": "PANAS", "asset_id": "2970786979", "supply": "100,000,000" }
+    },
+    "solana_mints": [
+      { "symbol": "kuchicoin", "standard": "Token-2022", "mint": "J36yDUPw3VNU4bpZdYaQ19bHFur3TnxbbBQqoKxu57Cd" },
+      { "symbol": "kuchicoin", "name": "Bivoras Molin", "standard": "SPL/Metaplex", "mint": "GbSfQRUZJAN2FLi5vMVsPn8LyeJAV7dVMrvMSiuVd8wp" },
+      { "symbol": "VASER", "standard": "SPL/Metaplex", "mint": "FrsW6JC2Em2iEjNyKtEmFpw5jRdjcuZ1Gbx4kAK4xX1S" },
+      { "symbol": "LIPO", "standard": "SPL/Metaplex", "mint": "CfgECJCqVyCe6d9XouaReA7c9nJ2oNeCGCAjN6Jn1AZh" },
+      { "symbol": "kuchicoin", "name": "Chave Guera", "standard": "SPL/Metaplex", "mint": "3JaHy92QMnXuaQ63toKjMQVnGFP1ttpYFBi2HfDtGEDd" },
+      { "symbol": "GS", "standard": "Token-2022", "mint": "A1keUDicm5qfjipjjwhabK5eQtvBKkcdWGvDXMqvbZ3w" }
+    ],
+    "bnb_smart_chain": {
+      "standard": "BEP-20",
+      "symbol": "Kuchi",
+      "contract": "0x21b227d8085B4522805b6A6Dc838e1A8206bAa91",
+      "supply": "21,000,000"
+    },
+    "flow": {
+      "evm_chain_id": 747,
+      "evm_rpc": "https://mainnet.evm.nodes.onflow.org",
+      "cadence_rest": "https://rest-mainnet.onflow.org"
+    }
+  },
+  "verified_ecosystem_domains": [
+    { "name": "Los Kuchiuyas Hub", "url": "https://kuchiuyas.com/", "role": "Portal Principal ARC-3 & KuchiTV" },
+    { "name": "Crónicas Kuchiuyas", "url": "https://porno.kuchiuyas.com/", "role": "Literatura Satírica Picaresca (No Explícita)" },
+    { "name": "CivitAI Kuchiuyas", "url": "https://civitai.kuchiuyas.com/", "role": "Galería & Modelos Generativos" },
+    { "name": "Karapanza E-Commerce", "url": "https://karapanza.in/", "role": "Comercio Creativo & Pagos" },
+    { "name": "Karapanza API", "url": "https://api.karapanza.in/", "role": "Servicios E-Commerce" },
+    { "name": "Bolivia Chic", "url": "https://boliviachic.com/", "role": "Cultura, Arte & Moda" },
+    { "name": "Shop Bolivia Chic", "url": "https://shop.boliviachic.com/", "role": "Tienda Coleccionables" },
+    { "name": "Panacea Ícono / Real de a 8", "url": "https://panacea-icono.org/", "role": "Reserva Histórica & Fundación" },
+    { "name": "Apple-War / Antibanco", "url": "https://www.apple-war.com/", "role": "Sátira Financiera" },
+    { "name": "Eleusis Hub", "url": "https://eleusis.apple-war.com/", "role": "Nodo Eleusis" },
+    { "name": "Universo Life Hub", "url": "https://info.universolife.com/", "role": "Consola Omnicanal & Avatares" },
+    { "name": "Portal Médico Dr. Tapia Vargas", "url": "https://drtapiavargas.com/", "role": "Ecosistema Médico VASER" },
+    { "name": "Portal Token Dr. Tapia", "url": "https://token.drtapiavargas.com/", "role": "Tokenización RWA & Servicios" }
+  ]
+}
