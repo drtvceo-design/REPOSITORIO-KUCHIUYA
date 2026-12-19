@@ -1,5 +1,5 @@
 # 📡 CENTRO OMNICANAL: KUCHI TV (`55K+`), YOUTUBE `@KUCHIUYA` PLAYLISTS & REDES (`@flow-kuchiuyas-studio`)
-**Generado por `conector_redes_kuchitv_youtube.py`:** `2026-12-19 16:31` (`$0` API · Cero auto-despliegue)
+**Generado por `conector_redes_kuchitv_youtube.py`:** `2026-12-19 17:27` (`$0` API · Cero auto-despliegue)
 
 ## 1. Mapa de Canales Oficiales
 | Canal | Destino | Formato Prioritario | Regla Editorial / Tecnica |

@@ -1,5 +1,5 @@
 # 🎼 MAPA MAESTRO DE INSTRUMENTOS, NOTAS Y STEMS · LOS KUCHIUYAS
-**Generado por `conector_instrumentos_notas_music.py`:** `2026-12-19 16:31` (`$0` API · `@flow-kuchiuyas-studio`)
+**Generado por `conector_instrumentos_notas_music.py`:** `2026-12-19 17:27` (`$0` API · `@flow-kuchiuyas-studio`)
 
 ## 1. Reloj Armonico del Piloto (*El Anestesiologo · 55 min*)
 - **Tonalidad Madre:** `La menor` (`A minor` — escala natural: `A, B, C, D, E, F, G`; armonica con sensible `G#` en cadencias `E7`).

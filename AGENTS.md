@@ -1,6 +1,6 @@
 # AGENTS.md — GOBERNANZA CREATIVA MULTIAGENTE, MULTICUENTA & MULTI-MODELO (`@flow-kuchiuyas-studio` · `kuchiuyas.com` · `Kuchi TV`)
 
-- **Última sincronización:** `2026-12-19` (`v2.8.1`)
+- **Última sincronización:** `2026-12-19` (`v2.8.2` · coordinado con Holding Eleusis Ícono S.A. `v1.5.0`)
 - **Estilo Visual Unificado:** `@flow-kuchiuyas-studio` (`35mm` anamórfico · Obsidiana `#0B080D` · Oro Barroco `#F2B84B` · Pergamino `#F8F1E4` · Carmesí `#A8202A` · Esmeralda `#2ED19E`)
 - **Galería Central de Estudio (1 Clic):** `/Users/kuchimac/Desktop/kuchiuyas.com/00_GALERIA_FOTOS_Y_VIDEOS/00_ABRIR_GALERIA_VISUAL.html` (`./kuchiuyas_workspace.sh galeria`)
 - **Workspace Maestro Creativo:** `/Users/kuchimac/Desktop/kuchiuyas.com/KUCHIUYAS_KUCHITV_MASTER_MULTICUENTA_MULTIAGENTE.code-workspace`
