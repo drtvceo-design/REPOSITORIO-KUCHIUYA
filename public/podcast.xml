@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Podcast Los Kuchiuyas · MUSA &amp; Ariplantéater</title>
+    <link>https://kuchiuyas.com/kuchitv#podcast</link>
+    <atom:link href="https://kuchiuyas.com/podcast.xml" rel="self" type="application/rss+xml" />
+    <language>es</language>
+    <copyright>© 2026 Los Kuchiuyas · Ariplantéater · Kuchi TV</copyright>
+    <description>Podcast oficial de Los Kuchiuyas, Kuchi TV y la Serie-Película El Anestesiólogo (1952–2020): relatos narrados por MUSA, música Suno AI en La menor (85.5 BPM), crónicas de Sudachonia y sátira cultural sin ofensas.</description>
+    <lastBuildDate>Sat, 19 Dec 2026 20:31:37 +0000</lastBuildDate>
+    <itunes:author>Los Kuchiuyas · MUSA &amp; Kuchi TV</itunes:author>
+    <itunes:subtitle>MUSA, Ariplantéater y El Anestesiólogo</itunes:subtitle>
+    <itunes:summary>Episodios sonoros oficiales de Los Kuchiuyas &amp; Ariplantéater: crónicas de Sudachonia, visión creativa de MUSA y banda sonora original.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>Los Kuchiuyas · Kuchi TV</itunes:name>
+      <itunes:email>drtvceo@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://kuchiuyas.com/media/branding/podcast-kuchiuyas-cover-1400x1400.jpg" />
+    <image>
+      <url>https://kuchiuyas.com/media/branding/podcast-kuchiuyas-cover-1400x1400.jpg</url>
+      <title>Podcast Los Kuchiuyas · MUSA &amp; Ariplantéater</title>
+      <link>https://kuchiuyas.com/kuchitv#podcast</link>
+    </image>
+    <itunes:category text="Arts" />
+    <itunes:category text="Society &amp; Culture" />
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Ep. 01 · Tráiler Narrado: El Anestesiólogo (El Colla que Doblegó al Beni)</title>
+      <link>https://kuchiuyas.com/kuchitv#ep01-trailer-narrado-el-anestesiologo</link>
+      <guid isPermaLink="false">ep01-trailer-narrado-el-anestesiologo</guid>
+      <pubDate>Wed, 16 Dec 2026 15:13:00 -0400</pubDate>
+      <description>Presentación oficial del piloto cinematográfico de 55 minutos ambientado en Sudachonia (1952–2020): Chelo Vargo Vergoglio, Diego Cruz Mocoví y la épica de los 8 hijos en el Beni.</description>
+      <itunes:subtitle>Voz MUSA (Vindemiatrix) · Banda sonora original La menor 85.5 BPM</itunes:subtitle>
+      <itunes:summary>Presentación oficial del piloto cinematográfico de 55 minutos ambientado en Sudachonia (1952–2020): Chelo Vargo Vergoglio, Diego Cruz Mocoví y la épica de los 8 hijos en el Beni.</itunes:summary>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>02:17</itunes:duration>
+      <itunes:image href="https://kuchiuyas.com/media/branding/podcast-kuchiuyas-cover-1400x1400.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://kuchiuyas.com/media/podcast/ep01-trailer-narrado-el-anestesiologo.mp3" length="3289692" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 02 · Visión Creativa de MUSA para el Piloto y la Serie</title>
+      <link>https://kuchiuyas.com/kuchitv#ep02-musa-vision-creativa-serie-piloto</link>
+      <guid isPermaLink="false">ep02-musa-vision-creativa-serie-piloto</guid>
+      <pubDate>Wed, 16 Dec 2026 15:40:00 -0400</pubDate>
+      <description>MUSA expone la estructura dramática del piloto de El Anestesiólogo, el equilibrio entre sátira picaresca no ofensiva, neuropsicología y los arcos históricos de la Temporada 1.</description>
+      <itunes:subtitle>Dirección Narrativa · Arquitectura de 6 Mesas y 4 Líneas</itunes:subtitle>
+      <itunes:summary>MUSA expone la estructura dramática del piloto de El Anestesiólogo, el equilibrio entre sátira picaresca no ofensiva, neuropsicología y los arcos históricos de la Temporada 1.</itunes:summary>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>03:41</itunes:duration>
+      <itunes:image href="https://kuchiuyas.com/media/branding/podcast-kuchiuyas-cover-1400x1400.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://kuchiuyas.com/media/podcast/ep02-musa-vision-creativa-serie-piloto.mp3" length="5308961" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 03 · El Ecosistema Completo de Ariplantéater y las 6 Razas</title>
+      <link>https://kuchiuyas.com/kuchitv#ep03-ecosistema-completo-ariplanteater</link>
+      <guid isPermaLink="false">ep03-ecosistema-completo-ariplanteater</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 -0400</pubDate>
+      <description>Recorrido sonoro por el canon de Ariplantéater (anagrama exacto de Planeta Tierra), las Tres Edades morales, los personajes en reserva narrativa y la Pirámide del Placer.</description>
+      <itunes:subtitle>Kuchiuyas, Jabanchos, Tujskarij, Por-Suinus, Dijous y Pukakuchis</itunes:subtitle>
+      <itunes:summary>Recorrido sonoro por el canon de Ariplantéater (anagrama exacto de Planeta Tierra), las Tres Edades morales, los personajes en reserva narrativa y la Pirámide del Placer.</itunes:summary>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>02:33</itunes:duration>
+      <itunes:image href="https://kuchiuyas.com/media/branding/podcast-kuchiuyas-cover-1400x1400.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://kuchiuyas.com/media/podcast/ep03-ecosistema-completo-ariplanteater.mp3" length="3682055" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 04 · Escenografía y Sets Análogos de Bolivia en Sudachonia</title>
+      <link>https://kuchiuyas.com/kuchitv#ep04-escenarios-analogos-sudachonia</link>
+      <guid isPermaLink="false">ep04-escenarios-analogos-sudachonia</guid>
+      <pubDate>Thu, 17 Dec 2026 10:00:00 -0400</pubDate>
+      <description>Diseño de arte barroco en oro y obsidiana para los 4 escenarios históricos de la saga, arquitectura colonial andina, selva amazónica y pampas ganaderas del Beni.</description>
+      <itunes:subtitle>Sucre 1953, Guayaramerín, Mocoví y Trinidad</itunes:subtitle>
+      <itunes:summary>Diseño de arte barroco en oro y obsidiana para los 4 escenarios históricos de la saga, arquitectura colonial andina, selva amazónica y pampas ganaderas del Beni.</itunes:summary>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>04:15</itunes:duration>
+      <itunes:image href="https://kuchiuyas.com/media/branding/podcast-kuchiuyas-cover-1400x1400.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://kuchiuyas.com/media/podcast/ep04-escenarios-analogos-sudachonia.mp3" length="6117085" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 05 · Cinco Líneas de Tiempo Paralelas y Personajes de Época (1952–2020)</title>
+      <link>https://kuchiuyas.com/kuchitv#ep05-lineas-de-tiempo-y-personajes-1952-2020</link>
+      <guid isPermaLink="false">ep05-lineas-de-tiempo-y-personajes-1952-2020</guid>
+      <pubDate>Thu, 17 Dec 2026 14:00:00 -0400</pubDate>
+      <description>Análisis de las 5 líneas temporales de la serie-película desde 1952 hasta 2020, evolución de Chelo Vargo, Diego El Chato Cruz y la prole estilo Karamázov.</description>
+      <itunes:subtitle>Continuidad Histórica y Matriz Neuropsicológica</itunes:subtitle>
+      <itunes:summary>Análisis de las 5 líneas temporales de la serie-película desde 1952 hasta 2020, evolución de Chelo Vargo, Diego El Chato Cruz y la prole estilo Karamázov.</itunes:summary>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>04:10</itunes:duration>
+      <itunes:image href="https://kuchiuyas.com/media/branding/podcast-kuchiuyas-cover-1400x1400.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://kuchiuyas.com/media/podcast/ep05-lineas-de-tiempo-y-personajes-1952-2020.mp3" length="6004236" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 06 · 9 Secuencias Aéreas Dron: Del Romeral a Trinidad y el Beni</title>
+      <link>https://kuchiuyas.com/kuchitv#ep06-secuencias-dron-romeral-trinidad-beni</link>
+      <guid isPermaLink="false">ep06-secuencias-dron-romeral-trinidad-beni</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:00 -0400</pubDate>
+      <description>Planificación de tomas aéreas anamórficas sobrevolando quebradas sucrenses, ríos benianos y atardeceres amazónicos sin sobrecarga sonora.</description>
+      <itunes:subtitle>Cinematografía Aérea 35mm para Google Flow ULTRA</itunes:subtitle>
+      <itunes:summary>Planificación de tomas aéreas anamórficas sobrevolando quebradas sucrenses, ríos benianos y atardeceres amazónicos sin sobrecarga sonora.</itunes:summary>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>04:14</itunes:duration>
+      <itunes:image href="https://kuchiuyas.com/media/branding/podcast-kuchiuyas-cover-1400x1400.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://kuchiuyas.com/media/podcast/ep06-secuencias-dron-romeral-trinidad-beni.mp3" length="6090127" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 07 · Informe Maestro del Ecosistema Kuchiuyas &amp; Kuchi TV (Dic 2026)</title>
+      <link>https://kuchiuyas.com/kuchitv#ep07-informe-ecosistema-kuchiuyas-musa</link>
+      <guid isPermaLink="false">ep07-informe-ecosistema-kuchiuyas-musa</guid>
+      <pubDate>Fri, 18 Dec 2026 07:24:00 -0400</pubDate>
+      <description>Balance integral de MUSA sobre la sincronización omnicanal entre kuchiuyas.com, Kuchi TV en Facebook, YouTube @KUCHIUYA y la fonoteca oficial.</description>
+      <itunes:subtitle>Sincronización Web, YouTube @KUCHIUYA, Facebook Kuchi TV y Comunidad</itunes:subtitle>
+      <itunes:summary>Balance integral de MUSA sobre la sincronización omnicanal entre kuchiuyas.com, Kuchi TV en Facebook, YouTube @KUCHIUYA y la fonoteca oficial.</itunes:summary>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>04:11</itunes:duration>
+      <itunes:image href="https://kuchiuyas.com/media/branding/podcast-kuchiuyas-cover-1400x1400.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://kuchiuyas.com/media/podcast/ep07-informe-ecosistema-kuchiuyas-musa.mp3" length="6024925" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 08 · Tráiler Teatral: El Anestesiólogo (Voz Barítono Clásico &amp; Orquesta Suave)</title>
+      <link>https://kuchiuyas.com/kuchitv#ep08-trailer-orson-welles-orquesta-clasica</link>
+      <guid isPermaLink="false">ep08-trailer-orson-welles-orquesta-clasica</guid>
+      <pubDate>Sat, 19 Dec 2026 16:00:00 -0400</pubDate>
+      <description>Tráiler sonoro de gala de la serie-película El Anestesiólogo narrado en registro barítono teatral profundo sobre la versión instrumental clásica orquestal suave en La menor (master EBU R128 -15 LUFS).</description>
+      <itunes:subtitle>Narración Barítono Estilo Orson Welles · Elegía de Sombras (La menor · 85 BPM)</itunes:subtitle>
+      <itunes:summary>Tráiler sonoro de gala de la serie-película El Anestesiólogo narrado en registro barítono teatral profundo sobre la versión instrumental clásica orquestal suave en La menor (master EBU R128 -15 LUFS).</itunes:summary>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>02:07</itunes:duration>
+      <itunes:image href="https://kuchiuyas.com/media/branding/podcast-kuchiuyas-cover-1400x1400.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://kuchiuyas.com/media/podcast/ep08-trailer-orson-welles-orquesta-clasica.mp3" length="3515469" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

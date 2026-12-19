@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://kuchiuyas.com/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -13,19 +13,35 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/whitepaper.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://kuchiuyas.com/kuchitv</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://kuchiuyas.com/media/branding/fb-kuchitv-cover-1640x624.jpg</image:loc>
+      <image:title>Kuchi TV · Música, Video y Podcast | Los Kuchiuyas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kuchiuyas.com/privacidad.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://kuchiuyas.com/.well-known/ecosystem-accreditation.json</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-000</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -35,7 +51,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-001</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -45,7 +61,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-002</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -55,7 +71,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-003</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -65,7 +81,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-004</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -75,7 +91,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-005</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -85,7 +101,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-006</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -95,7 +111,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-007</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -105,7 +121,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-008</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -115,7 +131,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-009</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -125,7 +141,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-010</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -135,7 +151,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-011</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -145,7 +161,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-012</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -155,7 +171,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-013</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -165,7 +181,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-014</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -175,7 +191,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-015</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -185,7 +201,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-016</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -195,7 +211,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-017</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -205,7 +221,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-018</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -215,7 +231,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-019</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -225,7 +241,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-020</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -235,7 +251,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-022</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -245,7 +261,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-023</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -255,7 +271,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-024</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -265,7 +281,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-025</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -275,7 +291,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-026</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -285,7 +301,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-028</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -295,7 +311,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-031</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -305,7 +321,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-032</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -315,7 +331,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-033</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -325,7 +341,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-034</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -335,7 +351,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-035</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -345,7 +361,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-037</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -355,7 +371,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-038</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -365,7 +381,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-045</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -375,7 +391,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-046</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -385,7 +401,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-047</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -395,7 +411,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-048</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -405,7 +421,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-049</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -415,7 +431,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-050</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -425,7 +441,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-051</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -435,7 +451,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-052</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -445,7 +461,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-053</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -455,7 +471,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-054</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -465,7 +481,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-055</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -475,7 +491,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-056</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -485,7 +501,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-058</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -495,7 +511,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-059</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -505,7 +521,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-062</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -515,7 +531,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-063</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -525,7 +541,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-066</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -535,7 +551,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-067</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -545,7 +561,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-070</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -555,7 +571,7 @@
   </url>
   <url>
     <loc>https://kuchiuyas.com/nft/KUCHIUYA-NFT-071</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>

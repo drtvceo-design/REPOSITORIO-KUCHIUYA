@@ -17,6 +17,8 @@ $modules = [
         'audio' => [
             ['label' => '🎵 Himno · Somos Cerdos, Sí, Pero No del Corral (118 BPM)', 'src' => '/media/audio/himno-somos-cerdos.mp3'],
             ['label' => '🔥 Fandango Porcino · Spanish Dance (140 BPM)', 'src' => '/media/audio/spanish-dance-kuchiuya.mp3'],
+            ['label' => '🎻 El Anestesiólogo · Tema Cinematográfico Limpio (85.5 BPM)', 'src' => '/media/audio/el-anestesiologo-tema-cinematico.mp3'],
+            ['label' => '🎬 El Anestesiólogo · El Colla que Doblegó al Beni (7:10)', 'src' => '/media/audio/el-anestesiologo-chelo-vargo.mp3'],
         ],
         'links' => [
             ['label' => '🎧 Ir a Fonoteca Completa en kuchiuyas.com', 'href' => 'https://kuchiuyas.com/#ocio', 'cls' => 'btn btn-gold'],
@@ -28,7 +30,7 @@ $modules = [
         'badge' => 'Kuchi TV · Enero 2027',
         'title' => 'Kuchi TV · Canal Satírico en Desarrollo',
         'subtitle' => 'Investigación satírica, sátira picaresca no explícita y cápsulas cinematográficas 16:9 y 9:16.',
-        'image' => '/media/nfts/KUCHIUYA-NFT-036.webp',
+        'image' => '/media/nfts/KUCHIUYA-NFT-035.webp',
         'quote' => '«Naces minipig, cerdito adorable, y el tiempo delata lo Kuchiuya que eres y lo que dejas mostrar.»',
         'desc' => 'Preparamos el hub exclusivo de Kuchi TV junto al Dr. Agapito Vélez Ovando, el Gral. Aquiles Baeza Parada y el Dr. Aquiles Castro Vergara. Ya puedes ver los primeros estrenos en la cinemateca y en nuestros canales oficiales.',
         'audio' => [],
@@ -78,6 +80,23 @@ $modules = [
             ['label' => '🎮 Jugar Duelo 60s', 'href' => 'https://kuchiuyas.com/#duelo', 'cls' => 'btn btn-gold'],
             ['label' => '🐷 Descubre tu Kuchiuya', 'href' => 'https://kuchiuyas.com/#descubre-tu-kuchiuya', 'cls' => 'btn btn-jade'],
             ['label' => '← Volver al Inicio', 'href' => 'https://kuchiuyas.com/', 'cls' => 'btn btn-outline'],
+        ],
+    ],
+    'pelicula' => [
+        'badge' => 'Serie-Película Piloto 55 Min · Estudio MUSA',
+        'title' => 'El Anestesiólogo: El Colla que Doblegó al Beni',
+        'subtitle' => 'Saga Ariplantéater en Sudachonia (1932–2020) · Música en La menor (85.5 BPM) y 9 secuencias aéreas tipo dron.',
+        'image' => '/media/nfts/KUCHIUYA-NFT-033.webp',
+        'quote' => '«Donde termina el juramento hipocrático empieza el instinto animal: Sucre, El Romeral, La Paz, El Chapare y el Beni.»',
+        'desc' => 'Producción cinematográfica bajo las 6 Mesas de MUSA con 100% ficción Kuchiuya/Jabancho: Dr. Chelo Vargo (KUCHIUYA-NFT-033), Diego Cruz (KUCHIUYA-NFT-053) y la prole de 8 hijos en Mocoví.',
+        'audio' => [
+            ['label' => '🎻 Obertura · Tema Cinematográfico Limpio (85.5 BPM)', 'src' => '/media/audio/el-anestesiologo-tema-cinematico.mp3'],
+            ['label' => '🎬 Relato Completo · El Colla que Doblegó al Beni', 'src' => '/media/audio/el-anestesiologo-chelo-vargo.mp3'],
+        ],
+        'links' => [
+            ['label' => '▶ YouTube @KUCHIUYA', 'href' => 'https://www.youtube.com/@KUCHIUYA', 'cls' => 'btn btn-gold'],
+            ['label' => '📄 White Paper & Roadmap', 'href' => 'https://kuchiuyas.com/whitepaper.html', 'cls' => 'btn btn-jade'],
+            ['label' => '🖼️ Ver Dr. Chelo Vargo (NFT-033)', 'href' => 'https://kuchiuyas.com/nft/KUCHIUYA-NFT-033', 'cls' => 'btn btn-outline'],
         ],
     ],
 ];

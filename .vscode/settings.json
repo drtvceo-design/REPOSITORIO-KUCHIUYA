@@ -1,0 +1,24 @@
+{
+  "editor.wordWrap": "on",
+  "editor.formatOnSave": false,
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1200,
+  "files.encoding": "utf8",
+  "markdown.preview.breaks": true,
+  "search.followSymlinks": false,
+  "python.defaultInterpreterPath": "/Users/kuchimac/.gemini/antigravity/scratch/.venv_cientifico_forense/bin/python",
+  "files.exclude": {
+    "**/.DS_Store": true,
+    "**/__pycache__": true,
+    "**/Icon*": true
+  },
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/.git": true,
+    "**/output/**": true,
+    "**/*.mp4": true,
+    "**/*.mp3": true,
+    "**/*.m4a": true,
+    "**/*.webp": true
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "flow-kuchiuyas-studio-workspace",
+  "version": "2.8.0",
+  "description": "Plugin maestro unificado del estudio creativo @flow-kuchiuyas-studio bajo direccion de MUSA: conecta la Galeria Multimedia de Acceso Rapido 1-clic (SHA-256 + APFS), el canon antropomorfico humano-porcino 35mm, el Codice de 100 Personajes Historicos, los 54 NFTs ARC-3, el Sprint 1 Master Scene, Gemini Notebook, Google Drive, Google Docs, Google Tasks, 10 skills especializados, 4 lineas de agentes orquestadores y 8 scripts conectores $0 API (100% aislado de expedientes judiciales).",
+  "disabled": false,
+  "author": "Los Kuchiuyas & Ariplanteater Studio",
+  "style": {
+    "handle": "flow-kuchiuyas-studio",
+    "collection_id": "715aed3d-decc-4a56-8edd-7b5a17f1a66a",
+    "morphological_canon": "Piel humana + ojos humanos + estirpes raciales humanas + hocico y orejas de cerdo (35mm @flow-kuchiuyas-studio)"
+  },
+  "workspace": {
+    "multimedia_gallery_hub": "00_GALERIA_FOTOS_Y_VIDEOS",
+    "multimedia_gallery_html": "00_GALERIA_FOTOS_Y_VIDEOS/00_ABRIR_GALERIA_VISUAL.html",
+    "gemini_notebook_id": "notebooks/14f372ff-9fd1-44a0-9d90-c34eadda845b",
+    "google_drive_hub_id": "1jbN22hzWIM7zuXxFjq5vgKyLkAlGLUNc",
+    "google_docs_hub_id": "1_1eLFld9RqJhyD5cu11tTA6RMNCNkbB7jD_h1hR-alY",
+    "google_docs_capitulo1_id": "1PvQ1QKz9l6qK6aLGx9AJo3I6zGLEzrlluQd9PQGCGzM",
+    "google_docs_youtube_playlists_id": "1dBF_MYb4yBX002HSUs2RwQTFhEWFT3RVdEQtbnLNt2c",
+    "google_docs_codice_100_id": "1RDsHUgm_EL9ZUwIxPfOdQup3WgN70XH5kDXhDuEIjns",
+    "google_docs_sprint1_master_scene_id": "1GTnh0Fwaq84yI-ChNCncF3FGoGcZHb_920x2TilVCaU",
+    "google_tasks_prefix": "[FLOW-KUCHIUYAS]",
+    "youtube_channel_id": "UC9gM7kV8JNR4As6a_ifoY1A"
+  },
+  "rules": [
+    "rules/AGENTS.md"
+  ],
+  "agents": [
+    "agents/orquestador-canon-razas-anagramas-albur.md",
+    "agents/orquestador-serie-pelicula-el-anestesiologo.md",
+    "agents/orquestador-web-nft-blockchain-dao.md",
+    "agents/orquestador-flow-musica-notebooklm-kuchitv.md"
+  ],
+  "skills": [
+    "skills/kuchiuyas-ecosistema-unificado/SKILL.md",
+    "skills/flow-kuchiuyas-studio-workspace/SKILL.md",
+    "skills/kuchiuyas-galeria-multimedia-acceso/SKILL.md",
+    "skills/kuchiuyas-ariplanteater-nft-dao/SKILL.md",
+    "skills/kuchiuyas-musica-notas-stems/SKILL.md",
+    "skills/kuchiuyas-flow-grafia-visual/SKILL.md",
+    "skills/kuchiuyas-drive-notebooklm-multicuenta/SKILL.md",
+    "skills/kuchiuyas-omnicanal-kuchitv-hostinger/SKILL.md",
+    "skills/estudio-musa-guion-dron-sudachonia/SKILL.md",
+    "skills/kuchiuyas-web-bd-rutas-deploy/SKILL.md"
+  ],
+  "scripts": [
+    "scripts/conector_ariplanteater_nft_chain.py",
+    "scripts/conector_instrumentos_notas_music.py",
+    "scripts/conector_flow_grafia_visual.py",
+    "scripts/conector_drive_notebooklm_notas.py",
+    "scripts/conector_redes_kuchitv_youtube.py",
+    "scripts/generar_100_personajes_historicos.py",
+    "scripts/conector_galeria_multimedia_acceso.py",
+    "scripts/hub_conectores_kuchiuyas.py"
+  ]
+}

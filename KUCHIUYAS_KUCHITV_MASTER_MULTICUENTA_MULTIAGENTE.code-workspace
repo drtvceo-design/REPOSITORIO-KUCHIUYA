@@ -1,6 +1,10 @@
 {
   "folders": [
     {
+      "name": "00_GALERIA_MULTIMEDIA_ACCESO_RAPIDO",
+      "path": "/Users/kuchimac/Desktop/kuchiuyas.com/00_GALERIA_FOTOS_Y_VIDEOS"
+    },
+    {
       "name": "00_KUCHIUYAS_COM_WEB_PRODUCCION",
       "path": "/Users/kuchimac/Desktop/kuchiuyas.com"
     },
@@ -13,28 +17,36 @@
       "path": "/Users/kuchimac/.gemini/antigravity/scratch/00_ECOSISTEMA_GLOBAL_PROYECTOS_Y_BOVEDA/06_KUCHIUYAS_JABANCHO_ARTE_Y_KARAPANZA_ECOMMERCE"
     },
     {
-      "name": "03_PLUGIN_BOVEDA_SAGA_KUCHIUYA_MULTICUENTA",
+      "name": "03_PLUGIN_FLOW_KUCHIUYAS_STUDIO_WORKSPACE",
+      "path": "/Users/kuchimac/Desktop/kuchiuyas.com/plugins/flow-kuchiuyas-studio-workspace"
+    },
+    {
+      "name": "04_PLUGIN_BOVEDA_SAGA_KUCHIUYA_MULTICUENTA",
       "path": "/Users/kuchimac/.gemini/config/plugins/boveda-saga-kuchiuya-multicuenta"
     },
     {
-      "name": "04_PLUGIN_ECOSISTEMA_DIGITAL_PANACEA",
+      "name": "05_PLUGIN_ECOSISTEMA_DIGITAL_PANACEA",
       "path": "/Users/kuchimac/.gemini/config/plugins/ecosistema-digital-panacea"
     },
     {
-      "name": "05_ESTUDIO_MUSA_SERIE_PILOTO_CHELO_VARGO",
+      "name": "06_ESTUDIO_MUSA_SERIE_PILOTO_CHELO_VARGO",
       "path": "/Users/kuchimac/Desktop/kuchiuyas.com/08_PELICULA_CHELO_VARGO_EL_ANESTESIOLOGO"
     },
     {
-      "name": "06_ENTORNO_TRABAJO_NOTAS_MUSICA_NOTEBOOKLM_REDES",
+      "name": "07_ENTORNO_TRABAJO_NOTAS_MUSICA_NOTEBOOKLM_REDES",
       "path": "/Users/kuchimac/Desktop/kuchiuyas.com/09_ENTORNO_TRABAJO_KUCHIUYAS"
     },
     {
-      "name": "07_PLUGIN_ESTUDIO_ARIPLANTEATER_MUSA",
+      "name": "08_SKILLS_MULTIAGENTE_LOCALES",
+      "path": "/Users/kuchimac/Desktop/kuchiuyas.com/.agents/skills"
+    },
+    {
+      "name": "09_PLUGIN_GLOBAL_ESTUDIO_ARIPLANTEATER_MUSA",
       "path": "/Users/kuchimac/.gemini/config/plugins/kuchiuyas-estudio-ariplanteater-musa"
     }
   ],
   "settings": {
-    "window.title": "[KUCHIUYAS.COM + KUCHI TV] Ecosistema Creativo Multicuenta, Multiagente & Multi-Modelo (Aislado de Litigios)",
+    "window.title": "[@flow-kuchiuyas-studio · KUCHIUYAS.COM + KUCHI TV · v2.8.0] Estudio Creativo Multicuenta, Galería Multimedia & Workspace (Aislado de Litigios)",
     "python.defaultInterpreterPath": "/Users/kuchimac/.gemini/antigravity/scratch/.venv_cientifico_forense/bin/python",
     "files.exclude": {
       "**/.DS_Store": true,
@@ -43,9 +55,22 @@
     },
     "search.followSymlinks": false,
     "kuchiuyas.ecosistema": {
-      "actualizado": "2026-12-16",
+      "actualizado": "2026-12-19",
+      "version": "2.8.0",
+      "galeriaMultimediaDirecta": "00_GALERIA_FOTOS_Y_VIDEOS/00_ABRIR_GALERIA_VISUAL.html",
       "cortafuegosJudicial": "ESTRICTO_CERO_MEZCLA_CON_00_DESPACHO_UNICO_TODOS_LOS_CASOS_Y_LITIGIOS",
-      "pluginEstudioMusa": "kuchiuyas-estudio-ariplanteater-musa",
+      "estiloVisual": "@flow-kuchiuyas-studio",
+      "pluginEstudioMusa": "flow-kuchiuyas-studio-workspace",
+      "workspaceCloud": {
+        "gemini_notebook_id": "notebooks/14f372ff-9fd1-44a0-9d90-c34eadda845b",
+        "gemini_notebook_title": "FLOW KUCHIUYAS STUDIO · MUSA & ARIPLANTEATER",
+        "google_drive_hub_id": "1jbN22hzWIM7zuXxFjq5vgKyLkAlGLUNc",
+        "google_drive_hub_folder": "00_CENTRAL_UNIFICADA_LOS_KUCHIUYAS_REDES_Y_WEBS",
+        "google_docs_hub_id": "1_1eLFld9RqJhyD5cu11tTA6RMNCNkbB7jD_h1hR-alY",
+        "google_docs_hub_title": "00_HUB_MAESTRO_FLOW_KUCHIUYAS_STUDIO_MUSA_Y_CONECTORES",
+        "google_tasks_prefix": "[FLOW-KUCHIUYAS]",
+        "gemini_share_ref": "https://share.gemini.google/B8u2PedWpYz6"
+      },
       "canalesOficiales": {
         "web": "https://kuchiuyas.com/",
         "facebook_kuchitv": "https://www.facebook.com/kuchiuya/",
@@ -53,8 +78,7 @@
         "youtube_kuchiuya": "https://www.youtube.com/@KUCHIUYA",
         "youtube_panacea": "https://www.youtube.com/@ECONOMIAPANACEA",
         "telegram_bot": "https://t.me/Kuchiuya_bot",
-        "telegram_aquiles": "https://t.me/DRAQUILES_bot",
-        "drive_hub_id": "1jbN22hzWIM7zuXxFjq5vgKyLkAlGLUNc"
+        "telegram_aquiles": "https://t.me/DRAQUILES_bot"
       },
       "cuentasActivasCreativas": {
         "gmail_6_cuentas": [
@@ -67,6 +91,29 @@
         ],
         "planFamiliar": "Google One Familiar (gemini-omni-1.2-flash / Suno AI / Canva)"
       },
+      "skillsActivas": [
+        "kuchiuyas-ecosistema-unificado",
+        "flow-kuchiuyas-studio-workspace",
+        "kuchiuyas-galeria-multimedia-acceso",
+        "kuchiuyas-ariplanteater-nft-dao",
+        "kuchiuyas-musica-notas-stems",
+        "kuchiuyas-flow-grafia-visual",
+        "kuchiuyas-drive-notebooklm-multicuenta",
+        "kuchiuyas-omnicanal-kuchitv-hostinger",
+        "estudio-musa-guion-dron-sudachonia",
+        "kuchiuyas-web-bd-rutas-deploy",
+        "kuchiuyas-personajes-historicos-100"
+      ],
+      "conectoresLocalesZeroApi": [
+        "09_ENTORNO_TRABAJO_KUCHIUYAS/conectores/conector_ariplanteater_nft_chain.py",
+        "09_ENTORNO_TRABAJO_KUCHIUYAS/conectores/conector_instrumentos_notas_music.py",
+        "09_ENTORNO_TRABAJO_KUCHIUYAS/conectores/conector_flow_grafia_visual.py",
+        "09_ENTORNO_TRABAJO_KUCHIUYAS/conectores/conector_drive_notebooklm_notas.py",
+        "09_ENTORNO_TRABAJO_KUCHIUYAS/conectores/conector_redes_kuchitv_youtube.py",
+        "09_ENTORNO_TRABAJO_KUCHIUYAS/conectores/generar_100_personajes_historicos.py",
+        "09_ENTORNO_TRABAJO_KUCHIUYAS/conectores/conector_galeria_multimedia_acceso.py",
+        "09_ENTORNO_TRABAJO_KUCHIUYAS/conectores/hub_conectores_kuchiuyas.py"
+      ],
       "agentes": [
         "recolector-productor-multicuenta-kuchiuya",
         "cronista-kuchiuyas",

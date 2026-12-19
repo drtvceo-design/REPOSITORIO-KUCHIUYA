@@ -16,6 +16,7 @@ rsync -avz --delete \
   --exclude='data/kuchiuyas.sqlite*' \
   --exclude='data/chain_cache.json' \
   --exclude='data/ecosystem_cache.json' \
+  --exclude='data/social_sync_cache.json' \
   --exclude='media/videos/*FullHD_1080p.mp4' \
   --exclude='.well-known/acme-challenge/' \
   "${LOCAL_PUBLIC}" "${REMOTE_HOST}:${REMOTE_PUBLIC}"
@@ -29,7 +30,7 @@ mkdir -p "${PUB}/media/videos" "${PUB}/data"
 if [ -d "${SRC_VID}" ]; then
   cp -n "${SRC_VID}"/*.mp4 "${PUB}/media/videos/" 2>/dev/null || true
 fi
-chmod 755 "${PUB}/data" "${PUB}/api" "${PUB}/media" "${PUB}/media/videos" "${PUB}/media/nfts" "${PUB}/media/audio" "${PUB}/media/voices"
+chmod 755 "${PUB}/data" "${PUB}/api" "${PUB}/media" "${PUB}/media/videos" "${PUB}/media/nfts" "${PUB}/media/audio" "${PUB}/media/voices" "${PUB}/media/podcast" "${PUB}/media/branding" "${PUB}/media/historicos"
 find "${PUB}" -type d -exec chmod 755 {} +
 find "${PUB}" -type f -exec chmod 644 {} +
 chmod 755 "${PUB}/data"

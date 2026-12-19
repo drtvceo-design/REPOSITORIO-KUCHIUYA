@@ -1,0 +1,67 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "[FLOW-KUCHIUYAS] 1 · Sincronizar Todos los Conectores ($0 API)",
+      "type": "shell",
+      "command": "python3 ${workspaceFolder}/09_ENTORNO_TRABAJO_KUCHIUYAS/conectores/hub_conectores_kuchiuyas.py --sync-all",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "[FLOW-KUCHIUYAS] 2 · Auditar 54 Anagramas ARC-3, 6 Razas y 10 Contratos Multichain",
+      "type": "shell",
+      "command": "python3 ${workspaceFolder}/09_ENTORNO_TRABAJO_KUCHIUYAS/conectores/conector_ariplanteater_nft_chain.py",
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "[FLOW-KUCHIUYAS] 3 · Auditar Musica La menor 85.5 BPM, Stems, MUSA y 34 Voces",
+      "type": "shell",
+      "command": "python3 ${workspaceFolder}/09_ENTORNO_TRABAJO_KUCHIUYAS/conectores/conector_instrumentos_notas_music.py",
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "[FLOW-KUCHIUYAS] 4 · Auditar Grafia @flow-kuchiuyas-studio y Cola Flow ULTRA",
+      "type": "shell",
+      "command": "python3 ${workspaceFolder}/09_ENTORNO_TRABAJO_KUCHIUYAS/conectores/conector_flow_grafia_visual.py",
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "[FLOW-KUCHIUYAS] 5 · Auditar 6 Playlists YouTube @KUCHIUYA y Centro Omnicanal",
+      "type": "shell",
+      "command": "python3 ${workspaceFolder}/09_ENTORNO_TRABAJO_KUCHIUYAS/conectores/conector_redes_kuchitv_youtube.py",
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "[FLOW-KUCHIUYAS] 6 · Validar JSONs y Sintaxis PHP Pre-Deploy (Read-Only)",
+      "type": "shell",
+      "command": "for f in ${workspaceFolder}/public/data/*.json; do python3 -m json.tool \"$f\" > /dev/null && echo \"JSON OK: $(basename \"$f\")\"; done && for p in ${workspaceFolder}/public/api/*.php; do php -l \"$p\"; done",
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "[FLOW-KUCHIUYAS] 7 · Servidor Web Local PHP 8 (localhost puerto 8088)",
+      "type": "shell",
+      "command": "php -S 127.0.0.1:8088 -t ${workspaceFolder}/public",
+      "isBackground": true,
+      "presentation": {
+        "reveal": "always"
+      }
+    }
+  ]
+}

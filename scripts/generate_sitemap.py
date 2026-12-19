@@ -60,6 +60,20 @@ def main() -> None:
             "0.9",
         ),
         build_url_block(
+            f"{BASE_URL}/kuchitv",
+            today,
+            "weekly",
+            "0.9",
+            f"{BASE_URL}/media/branding/fb-kuchitv-cover-1640x624.jpg",
+            "Kuchi TV · Música, Video y Podcast | Los Kuchiuyas",
+        ),
+        build_url_block(
+            f"{BASE_URL}/privacidad.html",
+            today,
+            "monthly",
+            "0.5",
+        ),
+        build_url_block(
             f"{BASE_URL}/.well-known/ecosystem-accreditation.json",
             today,
             "monthly",

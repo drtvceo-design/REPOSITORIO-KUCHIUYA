@@ -133,6 +133,31 @@ function get_db(): PDO
         );
     ');
 
+    $pdo->exec('
+        CREATE TABLE IF NOT EXISTS dao_proposals (
+            kip_code TEXT PRIMARY KEY,
+            title TEXT NOT NULL,
+            chamber TEXT NOT NULL,
+            summary TEXT NOT NULL,
+            status TEXT NOT NULL DEFAULT "borrador",
+            votes_for INTEGER NOT NULL DEFAULT 0,
+            votes_against INTEGER NOT NULL DEFAULT 0,
+            created_at TEXT NOT NULL
+        );
+    ');
+
+    $pdo->exec('
+        CREATE TABLE IF NOT EXISTS dao_votes (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            kip_code TEXT NOT NULL,
+            chamber TEXT NOT NULL,
+            choice TEXT NOT NULL,
+            ip_hash TEXT NOT NULL,
+            created_at TEXT NOT NULL,
+            UNIQUE(kip_code, ip_hash)
+        );
+    ');
+
     seed_initial_data($pdo);
     return $pdo;
 }
@@ -158,9 +183,9 @@ function seed_initial_data(PDO $pdo): void
                 'King Tusk del Isiboro',
                 'Jabanchos',
                 'Ira',
-                'TUSK MAKONGO KING',
-                'GUSTO KNOCKING KAM',
-                0,
+                'MAKONGO KING TUSK',
+                'TUSK MANGO KING OK',
+                1,
                 '«El colmillo de acero no se dobla ni en la selva ni en la plaza: primero mide el terreno y luego da el empujón»',
                 14,
             ],
@@ -170,8 +195,8 @@ function seed_initial_data(PDO $pdo): void
                 'Kuchiuyas',
                 'Virtud / Albur',
                 'SATOSHI PORKAMOTO',
-                'AMO PORTO KIT ASHOK',
-                0,
+                'AMO PORTO KITOS HAS',
+                1,
                 '«Aquí nadie imprime billetes de papel mojado: cada moneda lleva sello criptográfico y el que la duda, que la toque»',
                 21,
             ],
@@ -180,9 +205,9 @@ function seed_initial_data(PDO $pdo): void
                 'La Muralista del Albur Profético',
                 'Kuchiuyas',
                 'Ira',
-                'FRIDA KAHLO',
-                'LA RICA FLOR',
-                0,
+                'FRIDA KAHLO CALDERON',
+                'LA RICA FLOR DE KHANDO',
+                1,
                 '«Pinto pinceladas en lienzo bravo: si te asusta la espina, mejor no te acerques al maguey»',
                 16,
             ],
@@ -216,7 +241,7 @@ function seed_initial_data(PDO $pdo): void
             'KUCHIUYA-NFT-005' => 22,
             'KUCHIUYA-NFT-010' => 19,
             'KUCHIUYA-NFT-018' => 27,
-            'KUCHIUYA-NFT-021' => 31,
+            'KUCHIUYA-NFT-033' => 31,
             'KUCHIUYA-NFT-022' => 25,
             'KUCHIUYA-NFT-034' => 29,
             'KUCHIUYA-NFT-038' => 24,
@@ -225,6 +250,39 @@ function seed_initial_data(PDO $pdo): void
         $now = gmdate('Y-m-d\TH:i:s\Z');
         foreach ($initial as $id => $cnt) {
             $stmt->execute([$id, $cnt, $now]);
+        }
+    }
+
+    $countDao = (int)$pdo->query('SELECT COUNT(*) FROM dao_proposals')->fetchColumn();
+    if ($countDao === 0) {
+        $daoSeeds = [
+            [
+                'KIP-001',
+                'Puente Interactivo Flow EVM 747 / Cadence para 54 NFTs ARC-3',
+                'Cámara Económica (Comunidad)',
+                'Conectar la galería ARC-3 de Algorand con contratos ERC-721 / Cadence en Flow MainNet (Chain ID 747).',
+                'debate',
+                18,
+                1,
+            ],
+            [
+                'KIP-002',
+                'Estreno Piloto 55 Min El Anestesiólogo & Admisión Serie III',
+                'Cámara de Estirpes (Identidad)',
+                'Aprobar la hoja de ruta audiovisual de 6 Mesas bajo MUSA (Sucre, Hacienda El Romeral, La Paz, Chapare, Beni) y votación comunitaria de la Serie III.',
+                'votacion',
+                24,
+                0,
+            ],
+        ];
+        $stmt = $pdo->prepare('
+            INSERT OR IGNORE INTO dao_proposals
+            (kip_code, title, chamber, summary, status, votes_for, votes_against, created_at)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+        ');
+        $now = gmdate('Y-m-d\TH:i:s\Z');
+        foreach ($daoSeeds as $p) {
+            $stmt->execute([$p[0], $p[1], $p[2], $p[3], $p[4], $p[5], $p[6], $now]);
         }
     }
 }

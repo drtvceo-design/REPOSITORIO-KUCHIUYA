@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kuchi TV · Música, Video y Podcast | Los Kuchiuyas</title>
+  <meta name="description" content="Hub omnicanal de Kuchi TV: música Suno AI &amp; Flow Music (10 pistas), cinemateca 16:9 y Reels 9:16 (10 videos), Podcast MUSA &amp; Ariplantéater (8 episodios RSS), YouTube @KUCHIUYA y Facebook Kuchi TV (55.5K+)." />
+  <meta property="og:site_name" content="Los Kuchiuyas · Kuchi TV" />
+  <meta property="og:locale" content="es_BO" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kuchiuyas.com/kuchitv" />
+  <meta property="og:title" content="Kuchi TV · Música, Video y Podcast | Los Kuchiuyas" />
+  <meta property="og:description" content="Escucha el Podcast oficial de MUSA, reproduce los videoclips de Ariplantéater y sigue en vivo YouTube @KUCHIUYA y Facebook @kuchiuya." />
+  <meta property="og:image" content="https://kuchiuyas.com/media/branding/og-kuchiuyas-social-1200x630.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://kuchiuyas.com/kuchitv" />
+  <link rel="alternate" type="application/rss+xml" title="Podcast Los Kuchiuyas RSS" href="https://kuchiuyas.com/podcast.xml" />
+  <link rel="alternate" type="application/rss+xml" title="Feed Omnicanal Kuchi TV RSS" href="https://kuchiuyas.com/feed.xml" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <style>
+    :root {
+      --bg: #0b080d; --card: #151019; --card2: #1c1522; --border: rgba(242, 184, 75, 0.26);
+      --gold: #f2b84b; --cream: #f8f1e4; --muted: #b7ab9e; --jade: #2ed19e; --crimson: #d93829;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #23152c, var(--bg) 55%);
+      color: var(--cream); line-height: 1.55;
+    }
+    a { color: var(--gold); text-decoration: none; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 24px 18px 64px; }
+    .topbar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+      padding-bottom: 16px; border-bottom: 1px solid var(--border); margin-bottom: 24px;
+    }
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px; padding: 9px 15px; border-radius: 999px;
+      font-weight: 700; font-size: 13.5px; cursor: pointer; border: 1px solid var(--border);
+      background: var(--card); color: var(--cream); text-decoration: none;
+    }
+    .btn:hover { border-color: var(--gold); }
+    .btn-gold { background: var(--gold); color: #120d06; border-color: transparent; }
+    .btn-jade { background: var(--jade); color: #051610; border-color: transparent; }
+    .hero-banner {
+      border-radius: 16px; overflow: hidden; border: 1px solid var(--border);
+      margin-bottom: 22px; background: var(--card);
+    }
+    .hero-banner img { width: 100%; height: auto; display: block; max-height: 360px; object-fit: cover; }
+    .hero-bar {
+      padding: 18px 22px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px;
+    }
+    .kicker { font-size: 12px; letter-spacing: 1.4px; text-transform: uppercase; color: var(--jade); font-weight: 700; }
+    h1 { margin: 4px 0 6px; font-size: 28px; color: var(--gold); }
+    h2 { margin: 0 0 10px; font-size: 20px; color: var(--gold); }
+    .muted { color: var(--muted); font-size: 14px; margin: 0; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-bottom: 22px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    @media (max-width: 900px) { .grid-2, .grid-3 { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 18px;
+    }
+    .list { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; max-height: 370px; overflow-y: auto; }
+    .item-btn {
+      width: 100%; text-align: left; display: flex; justify-content: space-between; align-items: center; gap: 10px;
+      padding: 10px 12px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.1);
+      background: rgba(11, 8, 13, 0.72); color: var(--cream); cursor: pointer;
+    }
+    .item-btn.active, .item-btn:hover { border-color: var(--gold); background: rgba(242, 184, 75, 0.12); }
+    .item-btn strong { display: block; font-size: 14px; }
+    .item-btn small { display: block; font-size: 12px; color: var(--muted); }
+    .badge { font-family: monospace; font-size: 11.5px; padding: 3px 8px; border-radius: 999px; background: rgba(46,209,158,0.14); color: var(--jade); white-space: nowrap; }
+    audio, video { width: 100%; border-radius: 10px; background: #000; margin-top: 8px; }
+    .yt-card {
+      display: flex; flex-direction: column; background: var(--card2); border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 12px; overflow: hidden;
+    }
+    .yt-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+    .yt-card-body { padding: 10px 12px; }
+    .yt-card-body strong { display: block; font-size: 13.5px; color: var(--cream); margin-bottom: 4px; }
+    .yt-card-body small { color: var(--muted); font-size: 12px; }
+    .fb-wrap { border-radius: 12px; overflow: hidden; background: var(--card2); border: 1px solid rgba(242,184,75,0.2); }
+    .fb-showcase-cover { width: 100%; height: auto; display: block; border-bottom: 1px solid rgba(242,184,75,0.2); }
+    .fb-showcase-body { padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+    .fb-mini-post { background: rgba(11,8,13,0.75); border-left: 3px solid var(--gold); border-radius: 8px; padding: 10px 12px; font-size: 0.84rem; }
+    .fb-mini-post strong { display: block; color: var(--gold); font-size: 0.8rem; margin-bottom: 3px; }
+    .rss-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <a href="/" class="btn">← Volver a kuchiuyas.com</a>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <a href="https://www.facebook.com/kuchiuya/" target="_blank" rel="noopener noreferrer" class="btn btn-gold">📘 Facebook Kuchi TV (55.5K+)</a>
+        <a href="https://www.youtube.com/@KUCHIUYA" target="_blank" rel="noopener noreferrer" class="btn btn-jade">▶ YouTube @KUCHIUYA</a>
+        <a href="/podcast.xml" target="_blank" rel="noopener" class="btn">🎙️ RSS Podcast</a>
+        <a href="/privacidad.html" class="btn">🔒 Privacidad</a>
+      </div>
+    </div>
+
+    <div class="hero-banner">
+      <img src="/media/branding/fb-kuchitv-cover-1640x624.jpg" alt="Kuchi TV · Música, Video y Podcast de Los Kuchiuyas" />
+      <div class="hero-bar">
+        <div>
+          <span class="kicker">HUB OMNICANAL EN VIVO · SINCRONIZACIÓN AUTOMÁTICA</span>
+          <h1>Kuchi TV · Música, Video y Podcast</h1>
+          <p class="muted">Portal unificado de <strong>kuchiuyas.com</strong>, <strong>Facebook (@kuchiuya)</strong> y <strong>YouTube (@KUCHIUYA)</strong>.</p>
+        </div>
+        <div class="rss-row">
+          <a href="#musica" class="btn">🎵 Música (<span id="cntTracks">-</span>)</a>
+          <a href="#videos" class="btn">🎬 Videos (<span id="cntVideos">-</span>)</a>
+          <a href="#podcast" class="btn">🎙️ Podcast (<span id="cntPods">-</span>)</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <!-- Música -->
+      <section class="card" id="musica">
+        <span class="kicker">FONOTECA OFICIAL · SUNO AI &amp; FLOW MUSIC</span>
+        <h2>Música de Ariplantéater</h2>
+        <p class="muted" id="musicNow">Selecciona una pista para reproducir</p>
+        <audio id="musicAudio" controls preload="metadata"></audio>
+        <div class="list" id="musicList"></div>
+      </section>
+
+      <!-- Video Cinemateca -->
+      <section class="card" id="videos">
+        <span class="kicker">CINEMATECA KUCHI TV · 16:9 &amp; REELS 9:16</span>
+        <h2 id="videoNow">Cinemateca Oficial</h2>
+        <video id="videoPlayer" controls playsinline preload="metadata" poster="/media/videos/el-escandalo-la-secretaria-poster.jpg"></video>
+        <div class="list" id="videoList"></div>
+      </section>
+    </div>
+
+    <!-- Podcast -->
+    <section class="card" id="podcast" style="margin-bottom:22px;">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+        <div>
+          <span class="kicker">PODCAST OFICIAL · MUSA &amp; EL ANESTESIÓLOGO</span>
+          <h2>Podcast Los Kuchiuyas (RSS Compatible con YouTube &amp; Spotify)</h2>
+          <p class="muted" id="podNow">Selecciona un episodio para escuchar</p>
+        </div>
+        <div class="rss-row">
+          <a href="/podcast.xml" target="_blank" rel="noopener" class="btn btn-gold">📡 Copiar / Abrir RSS (/podcast.xml)</a>
+          <a href="/feed.xml" target="_blank" rel="noopener" class="btn">📰 Feed Omnicanal (/feed.xml)</a>
+        </div>
+      </div>
+      <audio id="podAudio" controls preload="metadata"></audio>
+      <div class="list" id="podList"></div>
+    </section>
+
+    <div class="grid-2">
+      <!-- YouTube @KUCHIUYA Live -->
+      <section class="card" id="youtube-live">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;">
+          <div>
+            <span class="kicker">SINCRONIZACIÓN EN VIVO · YOUTUBE ATOM FEED</span>
+            <h2>Últimos Videos en YouTube @KUCHIUYA</h2>
+          </div>
+          <a href="https://www.youtube.com/@KUCHIUYA?sub_confirmation=1" target="_blank" rel="noopener noreferrer" class="btn btn-jade">▶ Suscribirse</a>
+        </div>
+        <div class="grid-3" id="ytGrid">
+          <p class="muted">Cargando videos recientes desde @KUCHIUYA...</p>
+        </div>
+      </section>
+
+      <!-- Facebook Kuchi TV Live -->
+      <section class="card" id="facebook-live">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;">
+          <div>
+            <span class="kicker">META PAGE PLUGIN · 55.5K+ SEGUIDORES</span>
+            <h2>Facebook Kuchi TV (@kuchiuya)</h2>
+          </div>
+          <a href="https://m.me/kuchiuya" target="_blank" rel="noopener noreferrer" class="btn btn-gold">💬 Messenger</a>
+        </div>
+        <div class="fb-wrap">
+          <a href="https://www.facebook.com/kuchiuya/" target="_blank" rel="noopener noreferrer">
+            <img class="fb-showcase-cover" src="/media/branding/fb-kuchitv-cover-1640x624.jpg" alt="Kuchi TV en Facebook (@kuchiuya)" />
+          </a>
+          <div class="fb-showcase-body">
+            <div class="fb-mini-post">
+              <strong>📌 PUBLICACIÓN FIJADA EN MURO · KUCHI TV</strong>
+              ¡Kuchi TV estrena nuevas cápsulas de comedia y música! Disfruta de 10 pistas originales y remasters de estudio, 10 videos satíricos (incluidos «El Escándalo — La Secretaria Resuelve» y el duelo de oficina Jefe vs. Secretaria), 8 episodios del Podcast (con el nuevo Tráiler Teatral estilo Orson Welles) y adelantos narrativos de nuestros personajes.
+            </div>
+            <div class="fb-mini-post">
+              <strong>💬 RESPUESTA INSTANTÁNEA &amp; PREGUNTAS FRECUENTES ACTIVAS</strong>
+              Escríbenos por Messenger para recibir al instante acceso a Música, Podcast, Videos y tu Anagrama Kuchiuya.
+            </div>
+            <div class="rss-row">
+              <a href="https://www.facebook.com/kuchiuya/" target="_blank" rel="noopener noreferrer" class="btn btn-gold">📘 Ver Muro Kuchi TV</a>
+              <a href="https://m.me/kuchiuya" target="_blank" rel="noopener noreferrer" class="btn btn-jade">💬 Chat Messenger</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    (async () => {
+      const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      try {
+        const [tracks, videos, podcasts, sync] = await Promise.all([
+          fetch('/data/tracks.json?v=20261219v3').then(r => r.json()),
+          fetch('/data/videos.json?v=20261219v3').then(r => r.json()),
+          fetch('/data/podcasts.json?v=20261219v3').then(r => r.json()),
+          fetch('/api/social_sync.php').then(r => r.json()).catch(() => null),
+        ]);
+
+        document.getElementById('cntTracks').textContent = tracks.length;
+        document.getElementById('cntVideos').textContent = videos.length;
+        document.getElementById('cntPods').textContent = podcasts.length;
+
+        // Music
+        const mAudio = document.getElementById('musicAudio');
+        const mNow = document.getElementById('musicNow');
+        const mList = document.getElementById('musicList');
+        const playTrack = (idx) => {
+          const t = tracks[idx];
+          if (!t) return;
+          mAudio.src = t.audio_url;
+          mNow.textContent = `${t.title} (${t.bpm})`;
+          mList.querySelectorAll('.item-btn').forEach((b, i) => b.classList.toggle('active', i === idx));
+        };
+        mList.innerHTML = tracks.map((t, i) => `
+          <button type="button" class="item-btn" data-idx="${i}">
+            <div><strong>${esc(t.title)}</strong><small>${esc(t.subtitle)}</small></div>
+            <span class="badge">${esc(t.bpm)} · ${esc(t.duration)}</span>
+          </button>
+        `).join('');
+        mList.addEventListener('click', (e) => {
+          const btn = e.target.closest('button[data-idx]');
+          if (!btn) return;
+          playTrack(Number(btn.dataset.idx));
+          mAudio.play().catch(() => {});
+        });
+        if (tracks.length) playTrack(0);
+
+        // Videos
+        const vPlayer = document.getElementById('videoPlayer');
+        const vNow = document.getElementById('videoNow');
+        const vList = document.getElementById('videoList');
+        const loadVid = (idx) => {
+          const v = videos[idx];
+          if (!v) return;
+          vPlayer.src = v.video_url;
+          vPlayer.poster = v.poster_url || '';
+          vNow.textContent = v.title;
+          vList.querySelectorAll('.item-btn').forEach((b, i) => b.classList.toggle('active', i === idx));
+        };
+        vList.innerHTML = videos.map((v, i) => `
+          <button type="button" class="item-btn" data-idx="${i}">
+            <div><strong>${esc(v.title)}</strong><small>${esc(v.subtitle)}</small></div>
+            <span class="badge">${esc(v.badge)} · ${esc(v.duration)}</span>
+          </button>
+        `).join('');
+        vList.addEventListener('click', (e) => {
+          const btn = e.target.closest('button[data-idx]');
+          if (!btn) return;
+          loadVid(Number(btn.dataset.idx));
+          vPlayer.play().catch(() => {});
+        });
+        if (videos.length) loadVid(0);
+
+        // Podcasts
+        const pAudio = document.getElementById('podAudio');
+        const pNow = document.getElementById('podNow');
+        const pList = document.getElementById('podList');
+        const loadPod = (idx) => {
+          const p = podcasts[idx];
+          if (!p) return;
+          pAudio.src = p.audio_url;
+          pNow.textContent = `${p.title} — ${p.subtitle}`;
+          pList.querySelectorAll('.item-btn').forEach((b, i) => b.classList.toggle('active', i === idx));
+        };
+        pList.innerHTML = podcasts.map((p, i) => `
+          <button type="button" class="item-btn" id="${esc(p.id)}" data-idx="${i}">
+            <div><strong>${esc(p.title)}</strong><small>${esc(p.description)}</small></div>
+            <span class="badge">🎙️ ${esc(p.duration)}</span>
+          </button>
+        `).join('');
+        pList.addEventListener('click', (e) => {
+          const btn = e.target.closest('button[data-idx]');
+          if (!btn) return;
+          loadPod(Number(btn.dataset.idx));
+          pAudio.play().catch(() => {});
+        });
+        if (podcasts.length) loadPod(podcasts.length - 1);
+
+        // YouTube Live
+        const ytGrid = document.getElementById('ytGrid');
+        const ytVideos = sync?.youtube?.videos || [];
+        if (ytVideos.length) {
+          ytGrid.innerHTML = ytVideos.slice(0, 6).map(v => `
+            <a class="yt-card" href="${esc(v.url)}" target="_blank" rel="noopener noreferrer">
+              <img src="${esc(v.thumbnail)}" alt="${esc(v.title)}" onerror="this.onerror=null;this.src='/media/branding/og-kuchiuyas-social-1200x630.jpg';" />
+              <div class="yt-card-body">
+                <strong>${esc(v.title)}</strong>
+                <small>${esc((v.published || '').slice(0, 10))}${v.views != null ? ' · ' + v.views + ' vistas' : ''}</small>
+              </div>
+            </a>
+          `).join('');
+        } else {
+          ytGrid.innerHTML = '<p class="muted">Visita <a href="https://www.youtube.com/@KUCHIUYA" target="_blank" rel="noopener">youtube.com/@KUCHIUYA</a> para ver los últimos estrenos.</p>';
+        }
+      } catch (err) {
+        console.error(err);
+      }
+    })();
+  </script>
+</body>
+</html>

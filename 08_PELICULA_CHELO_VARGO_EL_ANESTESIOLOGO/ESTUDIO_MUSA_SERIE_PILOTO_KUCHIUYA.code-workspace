@@ -15,6 +15,14 @@
     {
       "name": "03 · Scripts de Audio, Stems y Cola Fondo",
       "path": "../scripts"
+    },
+    {
+      "name": "04 · Entorno Unificado Kuchiuyas (Notas, Conectores, Mapeo)",
+      "path": "../09_ENTORNO_TRABAJO_KUCHIUYAS"
+    },
+    {
+      "name": "05 · Skills del Workspace",
+      "path": "../.agents/skills"
     }
   ],
   "settings": {

@@ -1,0 +1,10 @@
+# GUION DE TRÁILER — VOZ BARÍTONO ESTILO ORSON WELLES + MÚSICA CLÁSICA MUY SUAVE
+# Música: 05_EL_ANESTESIOLOGO_VERSION_INSTRUMENTAL_CLASICA_ORQUESTAL_24BIT.wav (127.04s · La menor · 85 BPM)
+# Perfil Voicebox local ($0 API): Narrador_Orson_Welles_ES
+
+[004.5s] BLOQUE 1: En un rincón olvidado del mundo, donde el tiempo se detiene y el rostro humano jamás logra esconder lo que el alma calla...
+[018.5s] BLOQUE 2: nace una crónica de poder, ciencia y ambición sin límites. Desde los claustros blancos de Sucre en mil novecientos cincuenta y tres, hasta las selvas ardientes del Beni...
+[039.0s] BLOQUE 3: un médico solitario descubrió el secreto más peligroso de todos: quien gobierna el sueño de los hombres, gobierna también su destino.
+[057.5s] BLOQUE 4: Le llamaron El Anestesiólogo. El colla que doblegó al Beni. Junto a un viejo rastreador de Mocoví, levantó un imperio entre el bisturí y la pólvora, mientras ocho hijos heredaban la sombra de su apellido.
+[085.5s] BLOQUE 5: Porque los años pasan, los imperios caen, y la pandemia del año dos mil veinte apagó los monitores. Pero el silencio nunca cerró su leyenda.
+[104.5s] BLOQUE 6: Donde termina el juramento hipocrático, empieza el instinto animal. El Anestesiólogo. Serie película de Ariplantéater. Próximamente.

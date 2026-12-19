@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tablero de Publicaciones 1-Clic · Kuchi TV &amp; @KUCHIUYA</title>
+  <style>
+    :root { --bg:#0B080D; --card:#15101A; --gold:#F2B84B; --cream:#F8F1E4; --jade:#2ED19E; --muted:#CBBFA8; --border:rgba(242,184,75,0.25); }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:radial-gradient(circle at top right,#23152C,var(--bg) 55%); color:var(--cream); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; padding:24px 18px 60px; line-height:1.55; }
+    .wrap { max-width:1180px; margin:0 auto; }
+    header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; border:1px solid var(--border); background:var(--card); border-radius:16px; padding:20px 24px; margin-bottom:20px; }
+    h1 { font-size:1.55rem; color:var(--gold); }
+    .sub { color:var(--muted); font-size:0.9rem; margin-top:4px; }
+    .btn { display:inline-flex; align-items:center; gap:6px; padding:8px 14px; border-radius:999px; border:1px solid var(--border); background:#1D1624; color:var(--cream); cursor:pointer; font-weight:600; font-size:0.82rem; text-decoration:none; }
+    .btn:hover { border-color:var(--gold); }
+    .btn-gold { background:var(--gold); color:#120D06; border-color:transparent; }
+    .btn-jade { background:var(--jade); color:#051610; border-color:transparent; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(350px,1fr)); gap:16px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px; display:flex; flex-direction:column; gap:10px; }
+    .tag { display:inline-block; font-size:0.72rem; font-weight:700; padding:3px 9px; border-radius:999px; background:rgba(46,209,158,0.14); color:var(--jade); width:fit-content; }
+    .card h2 { font-size:1.05rem; color:var(--gold); }
+    .copy-box { background:#09070B; border:1px solid rgba(255,255,255,0.1); border-radius:10px; padding:12px; font-size:0.86rem; white-space:pre-wrap; color:var(--cream); }
+    .comment-box { background:rgba(242,184,75,0.06); border:1px dashed var(--border); border-radius:10px; padding:10px; font-size:0.82rem; white-space:pre-wrap; color:var(--muted); }
+    .actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:auto; }
+    .asset { font-family:monospace; font-size:0.75rem; color:var(--muted); word-break:break-all; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>📣 Tablero Maestro 1-Clic · Kuchi TV (10 Videos · 10 Pistas · 8 Podcasts)</h1>
+        <p class="sub">Copia en 1 clic sin texto crudo de IA ni enlaces en el cuerpo de Facebook (enlaces en el 1er comentario para máximo alcance).</p>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <a class="btn btn-gold" href="https://www.facebook.com/kuchiuya/" target="_blank">📘 Abrir Facebook Kuchi TV</a>
+        <a class="btn btn-jade" href="https://studio.youtube.com/channel/UC9gM7kV8JNR4As6a_ifoY1A" target="_blank">▶ YouTube Studio</a>
+        <a class="btn" href="https://kuchiuyas.com/kuchitv" target="_blank">🌐 Ver Hub en Vivo</a>
+        <a class="btn" href="../PANEL_AREA_TRABAJO_LOS_KUCHIUYAS.html">← Panel Área de Trabajo</a>
+      </div>
+    </header>
+    <div class="grid" id="postsGrid"></div>
+  </div>
+  <script>
+    const POSTS = [
+      {
+        net: "FACEBOOK KUCHI TV · ESTRENO VIDEOCLIP 16:9",
+        title: "#00A · Videoclip Oficial (3:38): «El Escándalo — La Secretaria Resuelve»",
+        asset: "07_KITS_CRECIMIENTO/VIDEO_LA_SECRETARIA_DEL_CORRAL/EL_ESCANDALO_LA_SECRETARIA_FULL_COLOR_16x9.mp4 (o public/media/videos/el-escandalo-la-secretaria-16x9.mp4)",
+        body: "🎺🔥 ¡Estreno musical explosivo en Kuchi TV! (134 BPM)\n\nCuando en la oficina del corral todos hacen teatro —el jefe presume de gallo, la doctora extiende receta, el cura reza y el comandante flamea bandera—, al final del día solo una persona resuelve el escritorio bailando.\n\n¡Súbele el volumen a «El Escándalo — La Secretaria Resuelve»! 🐷💃🎶\n\n¿Quién saca las papas del fuego en tu oficina? Etiqueta o comenta abajo 👇",
+        comment: "🎵 Escucha las 10 pistas, mira los 10 videos y los 8 episodios del Podcast en: https://kuchiuyas.com/kuchitv\n▶ Suscríbete en YouTube @KUCHIUYA: https://www.youtube.com/@KUCHIUYA"
+      },
+      {
+        net: "FACEBOOK KUCHI TV & SHORTS · REEL 9:16",
+        title: "#00B · Reel Vertical (0:48): «El Escándalo — La Secretaria Resuelve»",
+        asset: "07_KITS_CRECIMIENTO/VIDEO_LA_SECRETARIA_DEL_CORRAL/EL_ESCANDALO_LA_SECRETARIA_REEL_9x16.mp4 (o public/media/videos/el-escandalo-la-secretaria-reel-9x16.mp4)",
+        body: "💃🎺 Merengue-salsa sinfónico a 134 BPM en Kuchi TV.\n\nEl viejo jefe se quedó en pura fachada... y la secretaria termina resolviendo todo el corral 😂🔥\n\n¿Del 1 al 10 cuánto le pones a este ritmo para arrancar el fin de semana? 👇🐽",
+        comment: "🎬 Videoclip completo (3:38) y Jukebox de 10 canciones en: https://kuchiuyas.com/kuchitv\n▶ YouTube @KUCHIUYA: https://www.youtube.com/@KUCHIUYA"
+      },
+      {
+        net: "FACEBOOK & PODCAST · ESTRENO EP. 08 ORSON WELLES",
+        title: "#00C · Tráiler Teatral (Voz Barítono Clásico & Orquesta Suave): «El Anestesiólogo»",
+        asset: "public/media/podcast/ep08-trailer-orson-welles-orquesta-clasica.mp3 + public/media/audio/el-anestesiologo-elegia-clasica-orquestal.mp3",
+        body: "🎙️🎻 «Donde termina el juramento hipocrático, empieza el instinto animal.»\n\nYa está disponible el Episodio 08 del Podcast de Los Kuchiuyas: el nuevo Tráiler Teatral de «El Anestesiólogo» narrado en registro barítono clásico sobre nuestra versión instrumental orquestal «Elegía de Sombras» (La menor · 85 BPM), junto a los nuevos remasters vocales de estudio.\n\nPonte audífonos y cuéntanos qué te transmite esta atmósfera cinematográfica 👇",
+        comment: "🎧 Escucha el Ep. 08 y la nueva Elegía Clásica Orquestal en: https://kuchiuyas.com/kuchitv#podcast\n📡 RSS oficial (Spotify / Apple / YouTube): https://kuchiuyas.com/podcast.xml"
+      },
+      {
+        net: "FACEBOOK KUCHI TV · REEL 9:16",
+        title: "#0A · Reel Vertical: «Cuando al Jefe le Falla el Pulso... Resuelve la Secretaria»",
+        asset: "00_GALERIA_FOTOS_Y_VIDEOS/02_VIDEOS_TERMINADOS_16x9_Y_REELS_9x16/10_Duelo_Jefe_y_Secretaria_Reel_Vertical_9x16.mp4",
+        body: "🐷💼 En toda oficina del corral hay un jefe que presume de gallo... y una secretaria que termina resolviendo todo el escritorio.\n\nMira las caras de este duelo de oficina en Kuchi TV 😂🔥\n\n¿Quién manda de verdad en la oficina: el que firma o quien le ordena los papeles? Te leemos abajo 👇",
+        comment: "🎬 Mira las 10 cápsulas de humor, música y el Podcast en Kuchi TV: https://kuchiuyas.com/kuchitv\n▶ YouTube: https://www.youtube.com/@KUCHIUYA"
+      },
+      {
+        net: "FACEBOOK KUCHI TV · VIDEO 16:9",
+        title: "#0B · Comedia en Oficina: «El Jefe y la Secretaria» (Plano y Contraplano 16:9)",
+        asset: "00_GALERIA_FOTOS_Y_VIDEOS/02_VIDEOS_TERMINADOS_16x9_Y_REELS_9x16/08_Duelo_Jefe_y_Secretaria_Plano_Contraplano_16x9.mp4",
+        body: "🎬🎺 ¡Comedia satírica de oficina en Kuchi TV!\n\nEl jefe intenta poner cara seria en plena reunión, pero basta una mirada en la oficina para saber quién lleva las riendas del corral.\n\n¿Conoces una oficina así? Comenta abajo 👀🐽👇",
+        comment: "📺 10 videos, 10 pistas musicales y 8 episodios de Podcast en: https://kuchiuyas.com/kuchitv"
+      },
+      {
+        net: "FACEBOOK KUCHI TV · PANTALLA DIVIDIDA 16:9",
+        title: "#0C · Duelo Cara a Cara: «El Jefe y la Secretaria» (Pantalla Dividida 16:9)",
+        asset: "public/media/videos/duelo-jefe-secretaria-pantalla-dividida-16x9.mp4",
+        body: "⚡ Cara a cara sin parpadear en Kuchi TV:\n\nA la izquierda, el jefe sudando el discurso; a la derecha, la secretaria con todo el escritorio bajo control.\n\n¿Qué diálogo le pondrías a esta escena en pantalla dividida? Los mejores comentarios salen en la próxima cápsula 👇🐷",
+        comment: "🎬 Reprodúcelo en el Hub Kuchi TV: https://kuchiuyas.com/kuchitv"
+      },
+      {
+        net: "YOUTUBE STUDIO · FICHA DE SUBIDA 16:9 & SHORT",
+        title: "#0D · Ficha YouTube @KUCHIUYA: «El Escándalo — La Secretaria Resuelve»",
+        asset: "Subir 16:9 (EL_ESCANDALO_LA_SECRETARIA_FULL_COLOR_16x9.mp4) y Short 9:16 (EL_ESCANDALO_LA_SECRETARIA_REEL_9x16.mp4)",
+        body: "El Escándalo — La Secretaria Resuelve (134 BPM) | Videoclip Oficial · Kuchi TV\n\nMerengue-salsa sinfónico y comedia satírica de oficina en el universo de Los Kuchiuyas y Ariplantéater.\n\n🎵 Escucha las 10 pistas y los 8 episodios del Podcast Oficial: https://kuchiuyas.com/kuchitv\n🌐 Portal oficial e historia: https://kuchiuyas.com/\n📘 Facebook Kuchi TV (55.5K+): https://www.facebook.com/kuchiuya/\n📡 RSS Podcast: https://kuchiuyas.com/podcast.xml\n\n#LosKuchiuyas #KuchiTV #Humor #Salsa #Merengue #Animacion",
+        comment: "Playlist: KUCHIROCK & JUKEBOX SUNO AI (PLpC8WYJbj_uJvNwsXrCEm2Xm1b9Tif4uW) | Audiencia: No es contenido creado para niños"
+      },
+      {
+        net: "FACEBOOK · FIJAR EN MURO",
+        title: "#1 · Lanzamiento Hub Kuchi TV (10 Pistas · 10 Videos · 8 Podcasts)",
+        asset: "public/media/videos/himno-somos-cerdos-coreografia-oficial.mp4",
+        body: "¡Kuchi TV se renueva por completo! 🐷🎙️🎬\n\nYa está al aire nuestro nuevo centro de Música, Video y Podcast de Los Kuchiuyas y Ariplantéater:\n• 10 pistas musicales originales y remasters de estudio en Jukebox interactivo\n• 10 videoclips y cápsulas de comedia satírica (16:9 y Reels 9:16)\n• 8 episodios del Podcast oficial (incluyendo el nuevo Tráiler Teatral en voz barítono clásico)\n• 100 Personajes Históricos Kuchiuyas en reserva narrativa con anagramas exactos y albur mexicano fino\n\n«Naces minipig, cerdito adorable, y el tiempo delata lo Kuchiuya que eres y lo que dejas mostrar.»\n\nCuéntanos en los comentarios: ¿qué parte quieres explorar primero — música, videos o el podcast? 👇",
+        comment: "🎙️ Escucha el Podcast y mira todo el Hub Kuchi TV aquí: https://kuchiuyas.com/kuchitv\n▶ Suscríbete en YouTube @KUCHIUYA: https://www.youtube.com/@KUCHIUYA\n📡 RSS oficial del Podcast: https://kuchiuyas.com/podcast.xml"
+      },
+      {
+        net: "FACEBOOK · ÁLBUM 8 RETRATOS",
+        title: "#2 · 100 Personajes Históricos Kuchiuyas (8 Retratos 35mm)",
+        asset: "public/media/historicos/HIST-KUCHIUYA-{001,011,021,031,041,061,064,076}.jpg",
+        body: "¡Llegaron los 100 Personajes Históricos en versión Kuchiuya! 🎨🐽\n\nCon piel humana realista de cada estirpe, ojos humanos expresivos, su anagrama matemático exacto letra por letra y su albur mexicano fino sin ofensas, presentamos la primera galería de 8 retratos cinematográficos 35mm:\n\n1. Cleopatra VII → Vía Pacto Riel\n2. Sun Tzu → Un Tusz\n3. Leonardo da Vinci → Calor de Via Indon\n4. Simón Bolívar → Brío Limón Vas\n5. Albert Einstein → El Teninte Brisa\n6. Frida Kahlo → Flor Dakahi\n7. Salvador Dalí → Dada Vila Rols\n8. Napoleón Bonaparte → Bona No Pelea Patrón\n\n¿Cuál de estos 8 retratos te gustó más y qué personaje histórico quieres que ilustremos en la segunda ola? 👇",
+        comment: "🎨 Explora los 100 personajes históricos y crea tu propio anagrama gratis en: https://kuchiuyas.com/#descubre-tu-kuchiuya\n📺 Hub Kuchi TV: https://kuchiuyas.com/kuchitv"
+      },
+      {
+        net: "FACEBOOK · PODCAST",
+        title: "#3 · Podcast Oficial de MUSA & El Anestesiólogo (8 Episodios)",
+        asset: "public/media/branding/podcast-kuchiuyas-cover-1400x1400.jpg",
+        body: "🎙️ ¡Ya puedes escuchar los 8 episodios del Podcast Oficial de Los Kuchiuyas & MUSA!\n\nIncluye el nuevo Tráiler Teatral en voz barítono clásico sobre orquesta suave («Elegía de Sombras»), las 5 líneas de tiempo de Sudachonia (1952–2020), las 9 secuencias aéreas en el Beni y el mapa completo de las 6 razas de Ariplantéater.\n\n¿Prefieres tráilers teatrales breves de 2 minutos o capítulos de análisis profundo? Te leemos 👇",
+        comment: "🎧 Escucha los 8 episodios en vivo aquí: https://kuchiuyas.com/kuchitv#podcast\n📡 Añade el feed RSS a tu app de podcasts o YouTube: https://kuchiuyas.com/podcast.xml"
+      },
+      {
+        net: "FACEBOOK · INTERACCIÓN VIRAL",
+        title: "#4 · Dinámica: Descubre tu Kuchiuya y Anagrama Exacto",
+        asset: "public/media/branding/og-kuchiuyas-social-1200x630.jpg",
+        body: "🐷 Juego rápido de Ariplantéater:\n\n«Tener un avatar Kuchiuya es una caricatura amigable sin ofensa: toma las letras exactas de tu nombre, forma tu anagrama matemático, revela tu estirpe entre las 6 razas y te regala un albur mexicano ingenioso.»\n\nComenta tu primer nombre o apodo y te respondemos con tu estirpe de Ariplantéater 👇🔥",
+        comment: "⚡ Pruébalo al instante gratis en tu navegador (y descarga tu tarjeta PNG): https://kuchiuyas.com/#descubre-tu-kuchiuya"
+      },
+      {
+        net: "YOUTUBE COMUNIDAD · ANUNCIO",
+        title: "#8 · Estreno Hub 10 Pistas, 10 Videos y 8 Podcasts RSS",
+        asset: "YouTube Studio → Publicaciones",
+        body: "🎙️ ¡Actualización mayor en el Hub Oficial de Música, Video y Podcast de Los Kuchiuyas!\n\n• 10 pistas originales y remasters Mid/Side de Suno AI & Flow Music («El Escándalo 134 BPM», «Elegía de Sombras 85 BPM» y «El Anestesiólogo»)\n• 10 videos y Reels satíricos en la cinemateca\n• 8 episodios de Podcast (con el nuevo Tráiler Teatral en voz barítono clásico)\n• Feed RSS oficial: https://kuchiuyas.com/podcast.xml\n\nEscucha y mira todo directo en: https://kuchiuyas.com/kuchitv\nY síguenos en Facebook Kuchi TV (55.5K+): https://www.facebook.com/kuchiuya/",
+        comment: ""
+      },
+      {
+        net: "GOOGLE MAPS · KUCHIUYAS HOME",
+        title: "#11 · Google Post: Nuevo Hub Kuchi TV (10 Pistas · 10 Videos · 8 Podcasts)",
+        asset: "CTA: Más información → https://kuchiuyas.com/kuchitv",
+        body: "Ya está disponible la actualización del Hub Kuchi TV de Kuchiuyas Home: escucha 10 pistas musicales originales y sinfónicas, reproduce los 10 videos de comedia y cine de Ariplantéater y sigue los 8 episodios del Podcast oficial por web o RSS.",
+        comment: "Botón CTA: Más información → https://kuchiuyas.com/kuchitv"
+      },
+      {
+        net: "TELEGRAM · @Kuchiuya_bot",
+        title: "#14 · Boletín Omnicanal Kuchi TV",
+        asset: "Canal y Bot Telegram @Kuchiuya_bot",
+        body: "🐷 ACTUALIZACIÓN OFICIAL DE KUCHI TV & KUCHIUYAS.COM\n\nYa quedó sincronizado en vivo nuestro ecosistema de Música, Video y Podcast:\n🎵 10 pistas y remasters de estudio en el Jukebox (incluye «El Escándalo» 134 BPM y «Elegía de Sombras» 85 BPM)\n🎬 10 videos y Reels satíricos en Kuchi TV + estrenos para YouTube @KUCHIUYA\n🎙️ 8 episodios del Podcast oficial (incluye Ep. 08 Tráiler Teatral voz barítono clásico · RSS: https://kuchiuyas.com/podcast.xml)\n🏛️ 100 Personajes Históricos Kuchiuyas con anagrama exacto y albur fino\n\n👉 Entra al Hub en vivo: https://kuchiuyas.com/kuchitv\n📘 Síguenos en Facebook (55.5K+): https://www.facebook.com/kuchiuya/",
+        comment: ""
+      }
+    ];
+
+    function cp(text, btn) {
+      navigator.clipboard?.writeText(text);
+      const old = btn.textContent;
+      btn.textContent = "✓ Copiado";
+      setTimeout(() => btn.textContent = old, 1500);
+    }
+
+    document.getElementById('postsGrid').innerHTML = POSTS.map((p, i) => `
+      <article class="card">
+        <span class="tag">${p.net}</span>
+        <h2>${p.title}</h2>
+        <div class="asset">Archivo: ${p.asset}</div>
+        <div class="copy-box" id="b-${i}"></div>
+        ${p.comment ? `<div class="comment-box" id="c-${i}"></div>` : ''}
+        <div class="actions">
+          <button type="button" class="btn btn-gold" onclick="cp(POSTS[${i}].body, this)">📋 Copiar Copy</button>
+          ${p.comment ? `<button type="button" class="btn btn-jade" onclick="cp(POSTS[${i}].comment, this)">💬 Copiar 1er Comentario</button>` : ''}
+        </div>
+      </article>
+    `).join('');
+    POSTS.forEach((p, i) => {
+      document.getElementById('b-' + i).textContent = p.body;
+      if (p.comment) document.getElementById('c-' + i).textContent = "1er comentario / notas:\n" + p.comment;
+    });
+  </script>
+</body>
+</html>

@@ -1,38 +1,92 @@
 [
   {
+    "id": "el-escandalo-la-secretaria-16x9",
+    "title": "Videoclip Musical · «El Escándalo — La Secretaria Resuelve»",
+    "subtitle": "Merengue-Salsa Sinfónico 134 BPM · Comedia Satírica Kuchi TV (16:9)",
+    "duration": "3:38",
+    "badge": "ESTRENO VIDEOCLIP",
+    "video_url": "/media/videos/el-escandalo-la-secretaria-16x9.mp4",
+    "poster_url": "/media/videos/el-escandalo-la-secretaria-poster.jpg"
+  },
+  {
+    "id": "reel-kuchitv-el-escandalo-9x16",
+    "title": "Reel Kuchi TV (9:16) · «El Escándalo — La Secretaria Resuelve»",
+    "subtitle": "Cápsula Vertical Musical 134 BPM · Facebook Reels & YouTube Shorts",
+    "duration": "0:48",
+    "badge": "REEL 9:16",
+    "video_url": "/media/videos/el-escandalo-la-secretaria-reel-9x16.mp4",
+    "poster_url": "/media/videos/el-escandalo-la-secretaria-poster.jpg"
+  },
+  {
+    "id": "duelo-oficina-jefe-y-secretaria-16x9",
+    "title": "Duelo en la Oficina · «El Jefe y la Secretaria»",
+    "subtitle": "Comedia Satírica Kuchi TV · Plano y Contraplano 16:9",
+    "duration": "0:16",
+    "badge": "ESTRENO KUCHI TV",
+    "video_url": "/media/videos/duelo-jefe-secretaria-contraplano-16x9.mp4",
+    "poster_url": "/media/videos/duelo-jefe-secretaria-poster.jpg"
+  },
+  {
+    "id": "duelo-oficina-jefe-y-secretaria-split-16x9",
+    "title": "Duelo en la Oficina · «El Jefe y la Secretaria» (Pantalla Dividida)",
+    "subtitle": "Comedia Satírica Kuchi TV · Cara a Cara Simultáneo 16:9",
+    "duration": "0:10",
+    "badge": "PANTALLA DIVIDIDA",
+    "video_url": "/media/videos/duelo-jefe-secretaria-pantalla-dividida-16x9.mp4",
+    "poster_url": "/media/videos/duelo-jefe-secretaria-poster.jpg"
+  },
+  {
+    "id": "reel-kuchitv-jefe-y-secretaria-9x16",
+    "title": "Reel Kuchi TV (9:16) · «Cuando al Jefe le Falla el Pulso, Resuelve la Secretaria»",
+    "subtitle": "Cápsula Vertical de Humor para Facebook Reels & Shorts",
+    "duration": "0:10",
+    "badge": "REEL 9:16",
+    "video_url": "/media/videos/duelo-jefe-secretaria-reel-9x16.mp4",
+    "poster_url": "/media/videos/duelo-jefe-secretaria-poster.jpg"
+  },
+  {
     "id": "himno-somos-cerdos-coreografia",
-    "title": "Videoclip Oficial · «Somos Cerdos, Sí, Pero No del Corral»",
-    "subtitle": "Coreografía 7 Kuchiuyas · Exteriores Día y Noche",
+    "title": "Videoclip Musical · «Somos Cerdos, Sí, Pero No del Corral»",
+    "subtitle": "Coreografía Grupal Kuchiuyas · Exteriores Día y Noche",
     "duration": "1:37",
-    "badge": "ESTRENO",
+    "badge": "VIDEOCLIP",
     "video_url": "/media/videos/himno-somos-cerdos-coreografia-oficial.mp4",
     "poster_url": "/media/videos/himno-somos-cerdos-poster.jpg"
   },
   {
     "id": "satoshi-porkamoto-explica-ia",
     "title": "Satoshi Porkamoto Explica la Inteligencia Artificial",
-    "subtitle": "KUCHIUYA-NFT-038 · Voz en Español (Flow Studio)",
+    "subtitle": "Cápsula en Español · Estudio Kuchi TV",
     "duration": "0:10",
-    "badge": "IA & CRYPTO",
+    "badge": "HUMOR & IA",
     "video_url": "/media/videos/satoshi-porkamoto-explica-ia.mp4",
     "poster_url": "/media/videos/satoshi-porkamoto-ia-poster.jpg"
   },
   {
     "id": "kuchiuya-bailando-flow",
-    "title": "Kuchiuya Bailando · Latin-Funk Flow Studio",
-    "subtitle": "KUCHIUYA-NFT-022 · Música Lyria 4",
+    "title": "Kuchiuya Bailando · Ritmo Latin-Funk",
+    "subtitle": "Sesión Musical · Estudio Kuchi TV",
     "duration": "0:10",
-    "badge": "BAILE FLOW",
+    "badge": "BAILE",
     "video_url": "/media/videos/kuchiuya-bailando-flow.mp4",
     "poster_url": "/media/videos/kuchiuya-bailando-poster.jpg"
   },
   {
     "id": "trailer-oficial-los-kuchiuyas",
-    "title": "Tráiler Oficial · Universo Los Kuchiuyas",
-    "subtitle": "Saga Ariplanteater · 16:9",
+    "title": "Tráiler · Universo Narrativo Los Kuchiuyas",
+    "subtitle": "Adelanto Cinematográfico Ariplantéater · 16:9",
     "duration": "0:57",
     "badge": "TRÁILER",
     "video_url": "/media/videos/trailer-oficial-los-kuchiuyas.mp4",
     "poster_url": "/media/nfts/KUCHIUYA-NFT-022.webp"
+  },
+  {
+    "id": "reel-kuchitv-somos-cerdos-9x16",
+    "title": "Reel Kuchi TV (9:16) · Somos Cerdos, Sí, Pero No del Corral",
+    "subtitle": "Formato Vertical Facebook Reels & YouTube Shorts",
+    "duration": "0:20",
+    "badge": "REEL 9:16",
+    "video_url": "/media/videos/reel-kuchitv-somos-cerdos-9x16.mp4",
+    "poster_url": "/media/videos/himno-somos-cerdos-poster.jpg"
   }
 ]

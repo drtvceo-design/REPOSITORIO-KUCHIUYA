@@ -5,6 +5,9 @@
     nfts: [],
     tracks: [],
     videos: [],
+    podcasts: [],
+    socialSync: null,
+    podcastIndex: 0,
     albures: [],
     historia: [],
     filosofia: null,
@@ -186,10 +189,12 @@
       } catch {}
       const initLang = urlLang || savedLang || 'es';
 
-      const [nfts, tracks, videos, albures, historia, filosofia, multichain, governance, i18n] = await Promise.all([
+      const [nfts, tracks, videos, podcasts, socialSync, albures, historia, filosofia, multichain, governance, i18n] = await Promise.all([
         fetchJson('/data/nfts.json?v=20261215v2'),
-        fetchJson('/data/tracks.json'),
-        fetchJson('/data/videos.json?v=20261215v2').catch(() => []),
+        fetchJson('/data/tracks.json?v=20261218v1'),
+        fetchJson('/data/videos.json?v=20261218v1').catch(() => []),
+        fetchJson('/data/podcasts.json?v=20261218v1').catch(() => []),
+        fetchJson('/api/social_sync.php').catch(() => null),
         fetchJson('/data/albures.json?v=20261214h').catch(() => []),
         fetchJson('/data/historia.json?v=20261215v2').catch(() => []),
         fetchJson('/data/filosofia.json').catch(() => null),
@@ -200,6 +205,8 @@
       state.nfts = nfts;
       state.tracks = tracks;
       state.videos = Array.isArray(videos) ? videos : [];
+      state.podcasts = Array.isArray(podcasts) ? podcasts : [];
+      state.socialSync = socialSync;
       state.albures = Array.isArray(albures) ? albures : [];
       state.historia = Array.isArray(historia) ? historia : [];
       state.filosofia = filosofia;
@@ -220,6 +227,8 @@
       renderGallery();
       renderCinemaThumbs();
       renderTrackList();
+      renderPodcastList();
+      renderYoutubeSyncGrid();
       renderAlburesCatalog();
       updateSimOutput();
       drawForgeCard();
@@ -1867,6 +1876,72 @@
       vid.poster = nft.image_url;
       vid.play().catch(() => {});
     };
+  }
+
+  function loadPodcastEpisode(idx, autoPlay = false) {
+    const ep = state.podcasts[idx];
+    const audio = $('#podcastAudio');
+    if (!ep || !audio) return;
+    state.podcastIndex = idx;
+    if ($('#podcastTitle')) $('#podcastTitle').textContent = ep.title;
+    if ($('#podcastSub')) $('#podcastSub').textContent = ep.subtitle;
+    if ($('#podcastDur')) $('#podcastDur').textContent = ep.duration || '';
+    if (audio.getAttribute('src') !== ep.audio_url) {
+      audio.src = ep.audio_url;
+    }
+    $$('#podcastList .track-item').forEach((li, i) => li.classList.toggle('active', i === idx));
+    if (autoPlay) audio.play().catch(() => {});
+  }
+
+  function renderPodcastList() {
+    const ul = $('#podcastList');
+    if (!ul) return;
+    if (!state.podcasts.length) {
+      ul.innerHTML = '<li class="track-item"><span>No hay episodios de podcast disponibles.</span></li>';
+      return;
+    }
+    ul.innerHTML = state.podcasts
+      .map(
+        (p, idx) => `
+      <li class="track-item ${idx === 0 ? 'active' : ''}" data-pod-idx="${idx}">
+        <div>
+          <strong>${escHtml(p.title)}</strong>
+          <small style="display:block;color:var(--muted);font-size:0.75rem;">${escHtml(p.subtitle)}</small>
+        </div>
+        <span>🎙️ ${escHtml(p.duration)}</span>
+      </li>`
+      )
+      .join('');
+    ul.onclick = (e) => {
+      const li = e.target.closest('li[data-pod-idx]');
+      if (!li) return;
+      loadPodcastEpisode(Number(li.dataset.podIdx), true);
+    };
+    loadPodcastEpisode(0, false);
+  }
+
+  function renderYoutubeSyncGrid() {
+    const grid = $('#youtubeSyncGrid');
+    if (!grid) return;
+    const ytVideos = state.socialSync?.youtube?.videos || [];
+    if (!ytVideos.length) {
+      grid.innerHTML =
+        '<p style="color:var(--muted);font-size:0.86rem;">Explora todos los videos oficiales directamente en <a href="https://www.youtube.com/@KUCHIUYA" target="_blank" rel="noopener noreferrer" style="color:var(--gold)">youtube.com/@KUCHIUYA</a>.</p>';
+      return;
+    }
+    grid.innerHTML = ytVideos
+      .slice(0, 4)
+      .map(
+        (v) => `
+      <a class="yt-sync-card" href="${escHtml(v.url)}" target="_blank" rel="noopener noreferrer">
+        <img src="${escHtml(v.thumbnail)}" alt="${escHtml(v.title)}" onerror="this.onerror=null;this.src='/media/branding/og-kuchiuyas-social-1200x630.jpg';" />
+        <div class="yt-sync-body">
+          <strong>${escHtml(v.title)}</strong>
+          <small>${escHtml((v.published || '').slice(0, 10))}${v.views != null ? ' · ' + v.views + ' vistas' : ''}</small>
+        </div>
+      </a>`
+      )
+      .join('');
   }
 
   // ===== LEISURE GAME (DUELO 60s) =====

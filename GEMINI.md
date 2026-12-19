@@ -1,10 +1,9 @@
-# GEMINI.md — Guía Multi-Modelo (Gemini CLI / Gemini Models) · `kuchiuyas.com` & `Kuchi TV`
+# GEMINI.md — Guía Multi-Modelo (Gemini App / Gemini CLI) · `@flow-kuchiuyas-studio`
 
-Sigue íntegramente [`AGENTS.md`](./AGENTS.md) y trabaja sobre el workspace [`KUCHIUYAS_KUCHITV_MASTER_MULTICUENTA_MULTIAGENTE.code-workspace`](./KUCHIUYAS_KUCHITV_MASTER_MULTICUENTA_MULTIAGENTE.code-workspace).
+Sigue íntegramente [`AGENTS.md`](./AGENTS.md), la galería de estudio [`00_GALERIA_FOTOS_Y_VIDEOS/00_DOCUMENTACION_MAESTRA_GALERIA_Y_FLUJO_VIDEO.md`](./00_GALERIA_FOTOS_Y_VIDEOS/00_DOCUMENTACION_MAESTRA_GALERIA_Y_FLUJO_VIDEO.md) y el panel [`09_ENTORNO_TRABAJO_KUCHIUYAS/PANEL_AREA_TRABAJO_LOS_KUCHIUYAS.html`](./09_ENTORNO_TRABAJO_KUCHIUYAS/PANEL_AREA_TRABAJO_LOS_KUCHIUYAS.html).
 
-## Reglas Esenciales para Gemini Models
-1. **Cortafuegos Judicial Absoluto:** Nunca mezclar ni enlazar `00_DESPACHO_UNICO_TODOS_LOS_CASOS`, `banco ganadero final `, `NUREJ`, `CUD`, expedientes judiciales o datos de menores en `kuchiuyas.com`, `porno.kuchiuyas.com` ni `facebook.com/kuchiuya/`.
-2. **Canales Vinculados:** Web `https://kuchiuyas.com/` (`public/index.html`), Facebook Kuchi TV `https://www.facebook.com/kuchiuya/`, Crónicas `https://porno.kuchiuyas.com/`, YouTube `@KUCHIUYA` y `@ECONOMIAPANACEA`, Telegram `@Kuchiuya_bot` y `@DRAQUILES_bot`.
-3. **Producción Multicuenta (`6` Cuentas Gmail + Google One Familiar):** Usar `gemini-omni-1.2-flash`, Bóveda `00_BOVEDA_CENTRAL_SAGA_KUCHIUYA_ARIPLANTEATER` y Hub Drive `1jbN22hzWIM7zuXxFjq5vgKyLkAlGLUNc` sin mover originales ni exponer secretos.
-4. **Cero Despliegue Automático:** No ejecutar `./deploy.sh` sin orden expresa del usuario; validar primero `build_assets.py` y HTML local.
-5. **Candado Cero Gasto AI Studio API:** Prohibido usar `gemini-api` / AI Studio API de pago sin autorización expresa del usuario; usar únicamente créditos de Google Flow Web + `ffmpeg` local (`$0`).
+## Reglas Esenciales para Gemini (`v2.8.1` · `2026-12-19`)
+1. **Cortafuegos Judicial Absoluto:** Nunca mezclar ni enlazar carpetas jurídicas, cuadernos legales ni tareas sin el prefijo `[FLOW-KUCHIUYAS]`.
+2. **Personajes en Reserva para la Historia (Sin NFTs Oficiales Aún):** Todavía **NO** existe colección de NFTs acuñada en blockchain ni deben publicarse los personajes como activos oficiales; eso saldrá recién junto con la **Historia / Serie-Ópera**. En **Kuchi TV** (`/kuchitv` y `facebook.com/kuchiuya/`) publica exclusivamente cápsulas de humor, música, podcast y adelantos narrativos.
+3. **Galería de Estudio 1 Clic (`00_GALERIA_FOTOS_Y_VIDEOS/`):** Consulta o abre `./kuchiuyas_workspace.sh galeria` (`183` archivos únicos verificados por `SHA-256`: `45` videos `MP4` y `138` fotos, incluidos fotogramas PNG limpios sin marca de agua para **Google Flow / Veo 3.1**).
+4. **7 Conectores `$0` API:** Ejecuta `./kuchiuyas_workspace.sh sync` para sincronizar todo el entorno creativo sin gasto de API.

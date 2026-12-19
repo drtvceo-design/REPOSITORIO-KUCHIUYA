@@ -1,5 +1,5 @@
 # FUENTE 01 PARA NOTEBOOKLM · CANON ARIPLANTÉATER, FILOSOFÍA, MULTICHAIN Y PROMPTS
-**Compilado:** `2026-12-16 16:35` · **Cero mezcla judicial · `$0` API**
+**Compilado:** `2026-12-18 07:23` · **Cero mezcla judicial · `$0` API**
 
 ---
 <!-- ORIGEN: 00_CEREBRO_MAESTRO_ECOSISTEMA_KUCHIUYAS_ARIPLANTEATER.md -->
@@ -134,9 +134,9 @@
 ---
 <!-- ORIGEN: GOVERNANCE.md -->
 
-# Gobernanza · Consejo de Ariplanteater DAO
+# Gobernanza · Consejo de Ariplanteater DAO (`2026-12-18 · v2.5`)
 
-Este documento define el marco oficial de gobernanza comunitaria del ecosistema **Los Kuchiuyas · Ariplanteater** (sincronizado con [`public/data/governance.json`](./public/data/governance.json) y [`public/whitepaper.html`](./public/whitepaper.html)).
+Este documento define el marco oficial de gobernanza comunitaria del ecosistema **Los Kuchiuyas · Ariplanteater** (sincronizado con [`public/data/governance.json`](./public/data/governance.json), [`public/whitepaper.html`](./public/whitepaper.html) y las tablas SQLite `dao_proposals` / `dao_votes` en [`public/api/db.php`](./public/api/db.php)).
 
 ---
 
@@ -144,7 +144,7 @@ Este documento define el marco oficial de gobernanza comunitaria del ecosistema 
 
 | Cámara | Activos Participantes | Peso | Ámbito de Decisión |
 |---|---|---|---|
-| **Cámara de Estirpes (Identidad)** | `54` NFTs ARC-3 (`KUCHIUYA-NFT-*`) + NFDs Algorand (`kuchiuyas.algo`, `kuchicoin.algo`, `vaser.algo`, `vaserlipo.algo`) | **50%** | Lore canónico de Ariplanteater, admisión de personajes **Serie III**, guiones de **Kuchi TV** y curaduría del Laboratorio de Albur. |
+| **Cámara de Estirpes (Identidad)** | `54` NFTs ARC-3 (`34` con voz humana real) + NFDs Algorand (`kuchiuyas.algo`, `kuchicoin.algo`, `vaser.algo`, `vaserlipo.algo`) | **50%** | Lore canónico de Ariplanteater, admisión de personajes **Serie III**, Piloto *El Anestesiólogo*, guiones de **Kuchi TV** y curaduría del Laboratorio de Albur. |
 | **Cámara Económica (Comunidad)** | `PANAS` (Algorand ASA `2970786979`), `KUCHICOIN` (Solana SPL/Token-2022 & BNB BEP-20), puente Flow EVM `747` | **50%** | Prioridades técnicas multichain, recompensas comunitarias, festivales audiovisuales y colaboraciones abiertas. |
 
 ---
@@ -153,7 +153,7 @@ Este documento define el marco oficial de gobernanza comunitaria del ecosistema 
 1. **`KIP-1 · Borrador:`** Cualquier titular o colaborador de un fork redacta una propuesta técnica, cultural o multichain mediante Issue/PR (`kip/<nombre>`).
 2. **`KIP-2 · Debate Público (7 días):`** Discusión abierta en GitHub, Hub Telegram (`@Kuchiuya_bot`, `@Panas_token_bot`) y verificación técnica de seguridad/cumplimiento.
 3. **`KIP-3 · Votación:`** Requiere **quórum mínimo del 15%** de participación y aprobación **>= 60% ponderada** entre ambas cámaras.
-4. **`KIP-4 · Ejecución y Transparencia:`** Publicación del resultado, actualización de manifiestos JSON (`nfts.json`, `governance.json`, `arc3/`) y registro público en `kuchiuyas.com/#gobernanza`.
+4. **`KIP-4 · Ejecución y Transparencia:`** Publicación del resultado en las tablas `dao_proposals` y `dao_votes` (`kuchiuyas.sqlite`), actualización de manifiestos JSON (`nfts.json`, `governance.json`, `arc3/`) y registro público en `kuchiuyas.com/#gobernanza` coordinado por `orquestador-web-nft-blockchain-dao` bajo MUSA.
 
 ---
 

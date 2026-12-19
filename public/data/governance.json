@@ -1,6 +1,6 @@
 {
-  "version": "2.0",
-  "updated_at": "2026-12-16",
+  "version": "2.5",
+  "updated_at": "2026-12-18",
   "accreditations": [
     {
       "id": "tls-ssl",
@@ -76,15 +76,15 @@
       "phase": "Fase 3 · Dic 2026",
       "status": "Completada",
       "status_key": "done",
-      "title": "Consolidación v2.0: 54 Cerdos Puros, KuchiTV & Acreditación Web",
-      "summary": "Depuración total a 54 cerdos humanoides ARC-3, producción de videoclip coreográfico oficial (01:37), cápsulas IA en Flow, endurecimiento HTTPS/RFC 9116, White Paper v2.0 y auditoría multi-dominio."
+      "title": "Consolidación v2.5: 54 Cerdos Puros, 34 Voces Humanas & Estudio MUSA",
+      "summary": "Depuración total a 54 cerdos humanoides ARC-3, 34 voces humanas naturales narrativas (gemini-3.8-flash-tts), 7 pistas en Jukebox (incluyendo 'El Anestesiólogo'), 6 Mesas de MUSA con 9 secuencias dron, plugin y 13 skills activas, White Paper v2.5 y endurecimiento HTTPS/SQLite."
     },
     {
       "phase": "Fase 4 · Ene–Mar 2027",
       "status": "Próxima · En Preparación",
       "status_key": "active",
-      "title": "Temporada Editorial Kuchi TV (55K+) & Puente Flow EVM 747",
-      "summary": "Estreno de la mesa satírica Kuchi TV (Dr. Agapito, Gral. Aquiles y Dr. Castro), lanzamiento del Piloto 55 min de la Serie-Película 'El Anestesiólogo' en Sudachonia, integración musical Flow Music/Suno al Jukebox y puente interactivo ERC-721 / Cadence en Flow MainNet."
+      "title": "Temporada Kuchi TV (55K+), Piloto El Anestesiólogo & Flow EVM 747",
+      "summary": "Estreno de la mesa satírica Kuchi TV (Dr. Agapito, Gral. Aquiles y Dr. Castro), lanzamiento del Piloto 55 min de 'El Anestesiólogo' en Sudachonia, sincronización Google Workspace/NotebookLM y puente interactivo ERC-721 / Cadence en Flow MainNet."
     },
     {
       "phase": "Fase 5 · Q2–Q4 2027",
@@ -107,8 +107,8 @@
       {
         "num": "02",
         "id": "coleccion",
-        "title": "Estándar de Colección: 54 NFTs ARC-3, Anagramas y Albur Fino",
-        "body": "La colección quedó depurada a 54 cerdos humanoides canónicos repartidos en 6 estirpes (Kuchiuyas, Jabanchos, Tujskarij, Por-Suinus, Dijous y Pukakuchis). Cada ficha vincula metadato ARC-3 inmutable, anagrama matemáticamente verificado y albur mexicano no explícito."
+        "title": "Estándar de Colección: 54 NFTs ARC-3, 34 Voces Humanas y Albur Fino",
+        "body": "La colección quedó depurada a 54 cerdos humanoides canónicos repartidos en 6 estirpes (Kuchiuyas, Jabanchos, Tujskarij, Por-Suinus, Dijous y Pukakuchis). Cada ficha vincula metadato ARC-3 inmutable, anagrama matemáticamente verificado, albur mexicano no explícito y 34 voces humanas naturales en estudio (44.1 kHz)."
       },
       {
         "num": "03",
@@ -125,8 +125,8 @@
       {
         "num": "05",
         "id": "kuchitv",
-        "title": "Producción Audiovisual: Google Flow, Flow Music & Suno AI",
-        "body": "La Cinemateca y Kuchi TV integran videoclips coreográficos, cápsulas educativas sobre IA y banda sonora original Suno/Lyria, optimizadas en 720p web para streaming rápido y respaldo en bóveda audiovisual descentralizada."
+        "title": "Producción Audiovisual: Google Flow ULTRA, Flow Music, Suno & Estudio MUSA",
+        "body": "La Cinemateca, Kuchi TV y el Estudio MUSA ('El Anestesiólogo', 55 min en La menor a 85.5 BPM) integran videoclips coreográficos, 9 secuencias aéreas tipo dron de Sudachonia, 7 pistas musicales publicadas y locuciones en voz humana real optimizadas para streaming y respaldo en bóveda audiovisual."
       },
       {
         "num": "06",
@@ -138,7 +138,7 @@
   },
   "governance": {
     "council_name": "Consejo de Ariplanteater DAO",
-    "model": "Gobernanza Bicameral Cultural-Económica + Veto de Integridad",
+    "model": "Gobernanza Bicameral Cultural-Económica + Tablas SQLite KIP + Veto de Integridad",
     "chambers": [
       {
         "name": "Cámara de Estirpes (Identidad)",

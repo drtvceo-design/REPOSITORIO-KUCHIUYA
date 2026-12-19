@@ -1,0 +1,10 @@
+{
+  "name": "flow-kuchiuyas-studio-workspace",
+  "version": "2.7.0",
+  "description": "Plugin multiagente @flow-kuchiuyas-studio para kuchiuyas.com, Kuchi TV, 100 personajes historicos Kuchiuyas, Podcast RSS y Serie-Pelicula El Anestesiologo con integracion a Gemini Notebook, Google Drive, Google Docs y Google Tasks.",
+  "author": {
+    "name": "Los Kuchiuyas & Ariplanteater Studio"
+  },
+  "skills": "../skills",
+  "agents": "../agents"
+}

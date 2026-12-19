@@ -1,6 +1,6 @@
 {
-  "schema_version": "2.0.0",
-  "updated_at": "2026-12-16",
+  "schema_version": "2.5.0",
+  "updated_at": "2026-12-18",
   "project": {
     "name": "Los Kuchiuyas · Ariplanteater",
     "domain": "https://kuchiuyas.com",
@@ -22,6 +22,8 @@
     "algorand_nfts": {
       "standard": "ARC-3",
       "verified_count": 54,
+      "natural_voices_verified": 34,
+      "jukebox_tracks": 7,
       "nfds": [
         { "name": "kuchiuyas.algo", "asset_id": "2611660553" },
         { "name": "kuchicoin.algo", "asset_id": "2609963448" },
@@ -74,6 +76,7 @@
     "place_id": "ChIJJzLnNgDJ-5MRhcdFIpi95P8",
     "cid": "18439071235469330309",
     "kg_mid": "/g/11z_2s2_6b",
-    "maps_url": "https://maps.app.goo.gl/uYN89mXekYhvn7WPA"
+    "maps_url": "https://maps.app.goo.gl/2o5UWbgY7p9Jqb8d7",
+    "maps_short_alt": "https://maps.app.goo.gl/uYN89mXekYhvn7WPA"
   }
 }

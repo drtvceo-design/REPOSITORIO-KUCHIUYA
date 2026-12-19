@@ -1,5 +1,37 @@
 [
   {
+    "id": "el-escandalo-la-secretaria-resuelve",
+    "title": "El Escándalo · La Secretaria Resuelve",
+    "subtitle": "Merengue-Salsa Sinfónico de Comedia · Flow Music (Lyria 4)",
+    "bpm": "134 BPM",
+    "duration": "3:40",
+    "audio_url": "/media/audio/el-escandalo-la-secretaria-resuelve.mp3"
+  },
+  {
+    "id": "el-anestesiologo-elegia-clasica-orquestal",
+    "title": "El Anestesiólogo · Elegía de Sombras (Versión Instrumental Clásica Orquestal)",
+    "subtitle": "Orquesta de Cámara Suave · La menor · Master -15 LUFS",
+    "bpm": "85 BPM",
+    "duration": "2:07",
+    "audio_url": "/media/audio/el-anestesiologo-elegia-clasica-orquestal.mp3"
+  },
+  {
+    "id": "el-anestesiologo-tema-cinematico",
+    "title": "El Anestesiólogo · Tema Cinematográfico Vocal (Studio Mid/Side Master)",
+    "subtitle": "Serie-Película Ariplantéater · La menor · Master EBU R128 -14 LUFS",
+    "bpm": "85.5 BPM",
+    "duration": "3:19",
+    "audio_url": "/media/audio/el-anestesiologo-tema-cinematico.mp3"
+  },
+  {
+    "id": "el-anestesiologo-chelo-vargo",
+    "title": "El Anestesiólogo · El Colla que Doblegó al Beni (Studio Remaster)",
+    "subtitle": "Balada Épica de Sudachonia (1952–2020) · Master Limpio 320 kbps",
+    "bpm": "85.5 BPM",
+    "duration": "7:10",
+    "audio_url": "/media/audio/el-anestesiologo-chelo-vargo.mp3"
+  },
+  {
     "id": "himno-somos-cerdos",
     "title": "Somos Cerdos, Sí, Pero No del Corral",
     "subtitle": "Himno Libertario de Ariplanteater · Suno AI",
@@ -40,19 +72,11 @@
     "audio_url": "/media/audio/spanish-dance-kuchiuya.mp3"
   },
   {
-    "id": "el-anestesiologo-tema-cinematico",
-    "title": "El Anestesiólogo · Tema Cinematográfico Limpio (Obertura)",
-    "subtitle": "Serie-Película Ariplantéater · La menor · Master -15 LUFS",
+    "id": "tema-cinematico-generico-ariplanteater",
+    "title": "Tema Musical Genérico · Obertura Ariplantéater (Sin Mezcla Vocal)",
+    "subtitle": "Banda Sonora Instrumental · La menor · -16 LUFS",
     "bpm": "85.5 BPM",
     "duration": "2:56",
-    "audio_url": "/media/audio/el-anestesiologo-tema-cinematico.mp3"
-  },
-  {
-    "id": "el-anestesiologo-chelo-vargo",
-    "title": "El Anestesiólogo · El Colla que Doblegó al Beni (Relato Completo)",
-    "subtitle": "Balada Épica de Sudachonia (1952–2020) · Suno AI",
-    "bpm": "85.5 BPM",
-    "duration": "7:10",
-    "audio_url": "/media/audio/el-anestesiologo-chelo-vargo.mp3"
+    "audio_url": "/media/audio/tema-cinematico-generico-ariplanteater.mp3"
   }
 ]

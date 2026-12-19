@@ -1,0 +1,28 @@
+{
+  "updated_at_utc": "2026-12-19T20:31:37.230580+00:00",
+  "web": "https://kuchiuyas.com",
+  "kuchitv_hub": "https://kuchiuyas.com/kuchitv",
+  "facebook": {
+    "name": "Kuchi TV",
+    "handle": "@kuchiuya",
+    "page_id": "100315271460546",
+    "url": "https://www.facebook.com/kuchiuya/"
+  },
+  "youtube": {
+    "handle": "@KUCHIUYA",
+    "channel_id": "UC9gM7kV8JNR4As6a_ifoY1A",
+    "url": "https://www.youtube.com/@KUCHIUYA",
+    "atom_feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9gM7kV8JNR4As6a_ifoY1A",
+    "recent_videos_count": 12
+  },
+  "counts": {
+    "tracks": 10,
+    "videos": 10,
+    "podcasts": 8
+  },
+  "feeds": {
+    "podcast_rss": "https://kuchiuyas.com/podcast.xml",
+    "omnicanal_rss": "https://kuchiuyas.com/feed.xml",
+    "social_sync_api": "https://kuchiuyas.com/api/social_sync.php"
+  }
+}

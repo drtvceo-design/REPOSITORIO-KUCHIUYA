@@ -1,0 +1,85 @@
+{
+  "channel": {
+    "handle": "@KUCHIUYA",
+    "channel_id": "UC9gM7kV8JNR4As6a_ifoY1A",
+    "title": "EL KUCHIUYA QUE TE DEFIENDE DE LOS BANCOS",
+    "style_handle": "@flow-kuchiuyas-studio",
+    "audited_at": "2026-12-18"
+  },
+  "active_public_playlists": [
+    {
+      "playlist_id": "PLpC8WYJbj_uJvNwsXrCEm2Xm1b9Tif4uW",
+      "title": "KUCHIROCK",
+      "description": "PANACEA ICONO KUCHIUYAS ROCK.",
+      "current_item_count": 8,
+      "cleanup_actions": [
+        "Retirar video externo XXYlFuWEuKI (The Weeknd - Save Your Tears) para proteger retencion del canal",
+        "Mover UKeMlaso9so (El Grafeno Serie 1) y koeXUTUi2LE (Presentacion Eleusis) a Playlist PL-06 Ciencia e Innovacion"
+      ]
+    }
+  ],
+  "target_playlists_architecture": [
+    {
+      "code": "PL-01",
+      "title": "SERIE-PELICULA · EL ANESTESIOLOGO & ARIPLANTEATER",
+      "existing_video_ids": ["B4bx89nx5Vg", "aSxUMr74gLY", "Bo5FDpiSydE"],
+      "upcoming_releases": [
+        "Producto A · Tema Cinematico Limpio (La menor · 85.5 BPM · 2:56)",
+        "Producto B · Trailer Narrado MUSA Vindemiatrix (2:20)",
+        "Trailer Oficial 22 Planos (2:48)",
+        "Capitulo 1 Piloto: La Mascara de Eter y el Rio Rojo (55:00)"
+      ]
+    },
+    {
+      "code": "PL-02",
+      "title": "KUCHIROCK & JUKEBOX SUNO AI",
+      "playlist_id": "PLpC8WYJbj_uJvNwsXrCEm2Xm1b9Tif4uW",
+      "existing_video_ids": [
+        "SZSIb6uWfeo",
+        "GsNNAhB1Y0o",
+        "-B19nG9L2uI",
+        "628YRiiXycs",
+        "1N3pQwPIKB8",
+        "EbQ7gx8M29A",
+        "zxsw0HxjSY4",
+        "R5ky0YcnW90",
+        "GTsFEdw0IHo",
+        "v3ahuU6BGuA"
+      ]
+    },
+    {
+      "code": "PL-03",
+      "title": "EL KUCHIUYA ANTIBANCOS · DEFENSA PATRIMONIAL",
+      "existing_video_ids": [
+        "3tGUEF-BFkw",
+        "1_4Zdwp2C-k",
+        "Hy6A_qJyo9I",
+        "Ob4yhXvwPc0",
+        "MDNVvLAqe6Q",
+        "d14g1Vkbyvw"
+      ]
+    },
+    {
+      "code": "PL-04",
+      "title": "BLOCKCHAIN, $PANAS, $CERDOCOIN & TOKENIZACION MULTICHAIN",
+      "existing_video_ids": [
+        "XQ0dJrLG1Tw",
+        "TOy2xKHGxSo",
+        "plC2H19eUTY",
+        "fw43vt6D3B8",
+        "SZSIb6uWfeo"
+      ]
+    },
+    {
+      "code": "PL-05",
+      "title": "KUCHI TV · SATIRA PICARESCA, ALBUR FINO & MESA EDITORIAL",
+      "existing_video_ids": ["sjw3oEzrOzw", "UeoZVvV05Tw", "fwpIlQEsQbs"],
+      "upcoming_releases": ["Lote Reels/Shorts Enero 2027 (Dr. Agapito 036, Gral. Aquiles 035, Dr. Castro 034)"]
+    },
+    {
+      "code": "PL-06",
+      "title": "CIENCIA, TECNOLOGIA & UNIVERSO ELEUSIS-PANACEA",
+      "existing_video_ids": ["UKeMlaso9so", "koeXUTUi2LE", "46X1nXBgIJc", "Fk62rZjBEjo"]
+    }
+  ]
+}

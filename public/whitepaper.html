@@ -74,7 +74,7 @@
     <span class="kicker">LOS KUCHIUYAS · ARIPLANTEATER · WHITE PAPER OFICIAL v2.0</span>
     <h1>White Paper v2.0, Roadmap y Gobernanza DAO</h1>
     <p style="color:var(--muted);margin-top:0;">
-      Documento técnico, filosófico, multichain y de acreditación digital del ecosistema <strong>kuchiuyas.com</strong> (actualizado al 16 de diciembre de 2026).
+      Documento técnico, filosófico, multichain y de acreditación digital del ecosistema <strong>kuchiuyas.com</strong> (actualizado al 18 de diciembre de 2026 · v2.5).
     </p>
     <blockquote class="maxim" id="wpFoundingMaxim">
       «Naces minipig —cerdito adorable— y el tiempo delata lo Kuchiuya que eres y lo que dejas mostrar: tu pecado delata tu cara de Kuchiuya y tu rostro revela tu esencia.»
@@ -106,7 +106,7 @@
     (async () => {
       const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
       try {
-        const res = await fetch('/data/governance.json?v=20261216v3');
+        const res = await fetch('/data/governance.json?v=20261218v5');
         const g = await res.json();
         if (g.whitepaper?.founding_maxim) {
           document.getElementById('wpFoundingMaxim').textContent = '«' + g.whitepaper.founding_maxim + '»';
