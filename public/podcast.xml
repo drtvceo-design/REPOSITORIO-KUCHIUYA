@@ -10,7 +10,7 @@
     <language>es</language>
     <copyright>© 2026 Los Kuchiuyas · Ariplantéater · Kuchi TV</copyright>
     <description>Podcast oficial de Los Kuchiuyas, Kuchi TV y la Serie-Película El Anestesiólogo (1952–2020): relatos narrados por MUSA, música Suno AI en La menor (85.5 BPM), crónicas de Sudachonia y sátira cultural sin ofensas.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 20:31:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:31:57 +0000</lastBuildDate>
     <itunes:author>Los Kuchiuyas · MUSA &amp; Kuchi TV</itunes:author>
     <itunes:subtitle>MUSA, Ariplantéater y El Anestesiólogo</itunes:subtitle>
     <itunes:summary>Episodios sonoros oficiales de Los Kuchiuyas &amp; Ariplantéater: crónicas de Sudachonia, visión creativa de MUSA y banda sonora original.</itunes:summary>
@@ -147,6 +147,36 @@
       <itunes:image href="https://kuchiuyas.com/media/branding/podcast-kuchiuyas-cover-1400x1400.jpg" />
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://kuchiuyas.com/media/podcast/ep08-trailer-orson-welles-orquesta-clasica.mp3" length="3515469" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 09 · Tráiler Corto Oficial: El Anfitrión Misterioso (Voz Limpia Sin Eco)</title>
+      <link>https://kuchiuyas.com/kuchitv#ep09-trailer-corto-anfitrion-orson-welles</link>
+      <guid isPermaLink="false">ep09-trailer-corto-anfitrion-orson-welles</guid>
+      <pubDate>Sun, 20 Dec 2026 18:10:00 -0400</pubDate>
+      <description>Versión limpia masterizada a -14.0 LUFS del Tráiler Corto de El Anestesiólogo: el Anfitrión sin nombre presenta la historia verdadera en la Bolivia mágica antes de abrir el Capítulo 1.</description>
+      <itunes:subtitle>Barítono Tipo Orson Welles · Elegía de Sombras y Explosión Rock-Sinfónica en el Beni</itunes:subtitle>
+      <itunes:summary>Versión limpia masterizada a -14.0 LUFS del Tráiler Corto de El Anestesiólogo: el Anfitrión sin nombre presenta la historia verdadera en la Bolivia mágica antes de abrir el Capítulo 1.</itunes:summary>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:46</itunes:duration>
+      <itunes:image href="https://kuchiuyas.com/media/branding/podcast-kuchiuyas-cover-1400x1400.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://kuchiuyas.com/media/podcast/ep09-trailer-corto-anfitrion-orson-welles.mp3" length="3129625" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 10 · Opinión de MUSA sobre el Anfitrión Misterioso y el Capítulo 1</title>
+      <link>https://kuchiuyas.com/kuchitv#ep10-musa-opinion-anfitrion-y-cap1</link>
+      <guid isPermaLink="false">ep10-musa-opinion-anfitrion-y-cap1</guid>
+      <pubDate>Sun, 20 Dec 2026 18:15:00 -0400</pubDate>
+      <description>MUSA analiza la eficacia dramática del Anfitrión sin nombre, el pulso del Tráiler Corto de 1:46 y la apertura en Hacienda Mi Roca Pradel (1953).</description>
+      <itunes:subtitle>Dirección Narrativa · Voz Natural MUSA (Vindemiatrix)</itunes:subtitle>
+      <itunes:summary>MUSA analiza la eficacia dramática del Anfitrión sin nombre, el pulso del Tráiler Corto de 1:46 y la apertura en Hacienda Mi Roca Pradel (1953).</itunes:summary>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:43</itunes:duration>
+      <itunes:image href="https://kuchiuyas.com/media/branding/podcast-kuchiuyas-cover-1400x1400.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://kuchiuyas.com/media/podcast/ep10-musa-opinion-anfitrion-y-cap1.mp3" length="2686297" type="audio/mpeg" />
     </item>
   </channel>
 </rss>

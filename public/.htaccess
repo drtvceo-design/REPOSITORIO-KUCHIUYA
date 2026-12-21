@@ -10,7 +10,7 @@ ErrorDocument 404 /en-desarrollo.php
     RewriteRule ^kuchiavatar/?$ /kuchiavatar/index.html [L,NC]
     RewriteRule ^whitepaper/?$ /whitepaper.html [L,NC]
     RewriteRule ^roadmap/?$ /whitepaper.html#roadmap [R=302,L,NC]
-    RewriteRule ^(pelicula|anestesiologo|serie|musa)/?$ /en-desarrollo.php?mod=pelicula [L,QSA,NC]
+    RewriteRule ^(pelicula|anestesiologo|serie|musa)/?$ /pelicula.html [L,NC]
     RewriteRule ^(musica|music|kuchimusica|kuchimusic|suno)/?$ /en-desarrollo.php?mod=musica [L,QSA,NC]
     RewriteRule ^(kuchitv|tv|videos|cine)/?$ /kuchitv.html [L,NC]
     RewriteRule ^podcast/?$ /kuchitv.html#podcast [R=301,L,NC]

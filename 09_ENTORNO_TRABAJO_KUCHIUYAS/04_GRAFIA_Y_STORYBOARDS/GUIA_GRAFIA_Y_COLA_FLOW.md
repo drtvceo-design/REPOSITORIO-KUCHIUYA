@@ -1,5 +1,5 @@
 # 🎨 GUIA DE GRAFIA VISUAL, @flow-kuchiuyas-studio & GOOGLE FLOW ULTRA
-**Generado por `conector_flow_grafia_visual.py`:** `2026-12-19 17:27` (`$0` API)
+**Generado por `conector_flow_grafia_visual.py`:** `2026-12-21 16:31` (`$0` API)
 
 ## 1. Estilo Oficial Conectado (`@flow-kuchiuyas-studio`)
 - **Handle en Gemini:** `@flow-kuchiuyas-studio` (`collection_id: 715aed3d-decc-4a56-8edd-7b5a17f1a66a`).
@@ -15,7 +15,7 @@
 
 ## 3. Inventario Visual y Colas de Produccion Verificadas
 - **Retratos NFT `.webp` en `public/media/nfts/`:** `54` archivos
-- **Videos `.mp4` en catalogo `videos.json` / en disco:** `10` catalogo (`10` archivos `.mp4` en `public/media/videos/`)
+- **Videos `.mp4` en catalogo `videos.json` / en disco:** `14` catalogo (`14` archivos `.mp4` en `public/media/videos/`)
 - **Timeline Trailer *Chelo Vargo* (`timeline_trailer_chelo_vargo.json`):** `22` planos
 - **Timeline *Spanish Dance Kuchiuya* (`timeline_spanish_dance_kuchiuya.json`):** `16` planos
 - **Cola en Segundo Plano del Piloto `55 min` (`cola_piloto_55min.json`):** `8` trabajos en espera

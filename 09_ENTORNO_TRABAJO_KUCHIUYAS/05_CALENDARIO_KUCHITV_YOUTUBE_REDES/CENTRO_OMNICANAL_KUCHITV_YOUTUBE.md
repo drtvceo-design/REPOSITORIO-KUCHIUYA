@@ -1,5 +1,5 @@
 # 📡 CENTRO OMNICANAL: KUCHI TV (`55K+`), YOUTUBE `@KUCHIUYA` PLAYLISTS & REDES (`@flow-kuchiuyas-studio`)
-**Generado por `conector_redes_kuchitv_youtube.py`:** `2026-12-19 17:27` (`$0` API · Cero auto-despliegue)
+**Generado por `conector_redes_kuchitv_youtube.py`:** `2026-12-21 16:31` (`$0` API · Cero auto-despliegue)
 
 ## 1. Mapa de Canales Oficiales
 | Canal | Destino | Formato Prioritario | Regla Editorial / Tecnica |
@@ -24,6 +24,10 @@
 ## 3. Videos Publicados en Portal Web (`public/data/videos.json`)
 | ID | Titulo | Duracion | Ruta Web |
 | :--- | :--- | :---: | :--- |
+| `el-anestesiologo-cronica-sombras-16x9` | El Anestesiólogo · Crónica Conectada en Sombras Sutiles (1953–2020) | `2:04` | `/media/videos/el-anestesiologo-cronica-sombras-16x9.mp4` |
+| `el-anestesiologo-trailer-corto-anfitrion-16x9` | Tráiler Corto Oficial · El Anfitrión Misterioso (Voz Orson Welles) | `1:46` | `/media/videos/el-anestesiologo-trailer-corto-anfitrion-16x9.mp4` |
+| `el-anestesiologo-cap1-mi-roca-pradel-16x9` | Apertura Capítulo 1 · Hacienda Mi Roca Pradel (1953) | `1:07` | `/media/videos/el-anestesiologo-cap1-mi-roca-pradel-16x9.mp4` |
+| `el-anestesiologo-grupo-achicandose-16x9` | Cabalgata Épica · El Grupo Achicándose (7 → 5 → 4 → 2 → 1) | `0:55` | `/media/videos/el-anestesiologo-grupo-achicandose-16x9.mp4` |
 | `el-escandalo-la-secretaria-16x9` | Videoclip Musical · «El Escándalo — La Secretaria Resuelve» | `3:38` | `/media/videos/el-escandalo-la-secretaria-16x9.mp4` |
 | `reel-kuchitv-el-escandalo-9x16` | Reel Kuchi TV (9:16) · «El Escándalo — La Secretaria Resuelve» | `0:48` | `/media/videos/el-escandalo-la-secretaria-reel-9x16.mp4` |
 | `duelo-oficina-jefe-y-secretaria-16x9` | Duelo en la Oficina · «El Jefe y la Secretaria» | `0:16` | `/media/videos/duelo-jefe-secretaria-contraplano-16x9.mp4` |
@@ -36,7 +40,7 @@
 | `reel-kuchitv-somos-cerdos-9x16` | Reel Kuchi TV (9:16) · Somos Cerdos, Sí, Pero No del Corral | `0:20` | `/media/videos/reel-kuchitv-somos-cerdos-9x16.mp4` |
 
 ## 4. Kit de Lanzamiento y Piezas Listas (`07_KITS_CRECIMIENTO/`)
-- **Podcast RSS (`/podcast.xml`) & Feed (`/feed.xml`):** `ACTIVO` / `ACTIVO` (`8` episodios)
+- **Podcast RSS (`/podcast.xml`) & Feed (`/feed.xml`):** `ACTIVO` / `ACTIVO` (`10` episodios)
 - **Batch Prompts Kuchi TV (Enero 2027):** `PRESENTE` (`KUCHITV_BATCH_FLOW_PROMPTS_ENERO2027.md`)
 - **Reel `9:16` Promocional (*Somos Cerdos*):** `PRESENTE` (`REEL_9x16_KUCHITV_SOMOS_CERDOS_PROMO.mp4`)
 - **Pistas Jukebox listas para Shorts/Reels:** `10`

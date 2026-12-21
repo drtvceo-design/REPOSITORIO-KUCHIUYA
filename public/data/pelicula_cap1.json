@@ -1,0 +1,285 @@
+{
+  "title": "El Anestesiólogo: El Colla que Doblegó al Beni",
+  "subtitle": "Capítulo 1 · Crónica Audiovisual de Ariplantéater / Sudachonia (1953–2020)",
+  "duration": "55:00",
+  "musical_key": "La menor · 85.5 BPM",
+  "editorial_note": "Personajes narrativos y audiovisuales en reserva editorial (pre-blockchain; aún no existe colección acuñada de NFTs oficiales).",
+  "updated_at": "2026-12-21",
+  "videos": [
+    {
+      "id": "cronica-sombras",
+      "badge": "ESTRENO · CONEXIÓN EN SOMBRAS",
+      "title": "Crónica Conectada en Sombras Sutiles (1953–2020)",
+      "subtitle": "Montaje cronológico unificado con transiciones tenues en oscuridad (fadeblack / dissolve), viñeta 35mm y mezcla continua de 4 actos + ambiente nativo.",
+      "video_url": "/media/videos/el-anestesiologo-cronica-sombras-16x9.mp4",
+      "poster_url": "/media/videos/el-anestesiologo-cronica-sombras-poster.jpg"
+    },
+    {
+      "id": "trailer-corto-anfitrion",
+      "badge": "TRÁILER CORTO · 1:46",
+      "title": "Tráiler Corto Oficial · El Anfitrión Misterioso",
+      "subtitle": "Narración barítono profunda estilo Orson Welles (audio limpio sin eco) sobre cuerdas clásicas y explosión rock-sinfónica en la pampa del Beni.",
+      "video_url": "/media/videos/el-anestesiologo-trailer-corto-anfitrion-16x9.mp4",
+      "poster_url": "/media/videos/el-anestesiologo-trailer-corto-anfitrion-poster.jpg"
+    },
+    {
+      "id": "cap1-mi-roca-pradel",
+      "badge": "CAPÍTULO 1 · 1953",
+      "title": "Apertura Capítulo 1 · Hacienda Mi Roca Pradel (1953)",
+      "subtitle": "10 planos en gradación cálida 35mm sincronizados al Acto 1: pututus, balcón terracota/blanco y flash-forward hacia el Beni.",
+      "video_url": "/media/videos/el-anestesiologo-cap1-mi-roca-pradel-16x9.mp4",
+      "poster_url": "/media/videos/el-anestesiologo-cap1-mi-roca-pradel-poster.jpg"
+    },
+    {
+      "id": "grupo-achicandose",
+      "badge": "ARCO · 7 → 5 → 4 → 2 → 1",
+      "title": "Cabalgata Épica · El Grupo Achicándose",
+      "subtitle": "De la tropa de 7 jinetes kuchiuyas y cruce de río con audio nativo hasta Chelo Vargo solo en su caballo negro al ocaso.",
+      "video_url": "/media/videos/el-anestesiologo-grupo-achicandose-16x9.mp4",
+      "poster_url": "/media/videos/el-anestesiologo-grupo-achicandose-poster.jpg"
+    }
+  ],
+  "portraits": [
+    {
+      "id": "chelo-1981",
+      "name": "Dr. Chelo Vargo Vergoglio",
+      "role": "Protagonista · «El Patrón / Dr. Mortis»",
+      "era": "Beni · 1981",
+      "image_url": "/media/pelicula/retratos/01_dr_chelo_vargo_1981_closeup.jpg",
+      "bio": "Jabancho de cuna sucrense que sobrevivió al asedio de 1953 y se convirtió en leyenda médica y territorial en la pampa del Beni."
+    },
+    {
+      "id": "diego-1981",
+      "name": "Diego «El Chato» Cruz",
+      "role": "Aliado Fiel · Cuatrero de Mocoví",
+      "era": "Mocoví · 1981",
+      "image_url": "/media/pelicula/retratos/02_diego_cruz_el_chato_1981_closeup.jpg",
+      "bio": "Kuchiuya nacido junto al río Mamoré. Pragmático y leal: «los políticos mienten por vicio; el cuatrero miente solo por necesidad»."
+    },
+    {
+      "id": "maclovio-1953",
+      "name": "Don Maclovio Vargo",
+      "role": "Patriarca de Mi Roca Pradel",
+      "era": "Sucre · 1953",
+      "image_url": "/media/pelicula/retratos/03_don_maclovio_vargo_1953_closeup.jpg",
+      "bio": "Aferrado al balcón terracota y blanco durante la Revolución Agraria de 1953, pide a su hijo adolescente huir para salvarse."
+    },
+    {
+      "id": "zacarias-1970",
+      "name": "Dr. Zacarías Blanco Elcano",
+      "role": "Maestro Médico de Sucre",
+      "era": "Sucre · 1970",
+      "image_url": "/media/pelicula/retratos/04_dr_zacarias_blanco_1970_closeup.jpg",
+      "bio": "Mentor clínico que lega a Chelo la máxima de toda la obra: «el anestesiólogo es el dueño del tiempo y de la conciencia»."
+    },
+    {
+      "id": "rosa-1982",
+      "name": "Enfermera Rosa Dávalos",
+      "role": "Guardián del Quirófano Nocturno",
+      "era": "Trinidad · 1982",
+      "image_url": "/media/pelicula/retratos/05_enfermera_rosa_davalos_1982_closeup.jpg",
+      "bio": "Testigo directa de la autoridad serena del Dr. Chelo en el Hospital Materno Infantil bajo el toque de queda."
+    },
+    {
+      "id": "elmer-1996",
+      "name": "Dr. Elmer Vargo",
+      "role": "4° Hijo Canónico · Cirujano y Piloto",
+      "era": "Beni · 1996",
+      "image_url": "/media/pelicula/retratos/06_dr_elmer_vargo_1996_closeup.jpg",
+      "bio": "Heredero del pulso firme y la vocación médica en el quirófano acero-azul de 1996, puente entre dos generaciones."
+    },
+    {
+      "id": "pareja-alba-1982",
+      "name": "Pareja Femenina Kuchiuya",
+      "role": "Intimidad al Alba (PG-13)",
+      "era": "Trinidad · 1982",
+      "image_url": "/media/pelicula/retratos/07_pareja_kuchiuya_alba_1982_closeup.jpg",
+      "bio": "Presencia poética retratada exclusivamente entre sombras, siluetas, bruma dorada y el tul del mosquitero bajo el ventilador."
+    },
+    {
+      "id": "anfitrion-00",
+      "name": "El Anfitrión sin Nombre (#00)",
+      "role": "Narrador Misterioso (Voz Barítono)",
+      "era": "Penumbra · 2020",
+      "image_url": "/media/pelicula/retratos/08_anfitrion_misterioso_noir_closeup.jpg",
+      "bio": "Testigo invisible cuya verdadera identidad se revela paso a paso entre gotas de lluvia, recuerdos y sombras."
+    }
+  ],
+  "timeline": [
+    {
+      "act": "Prólogo",
+      "timecode": "00:00 – 01:46",
+      "title": "El Anfitrión en la Penumbra y la Pampa",
+      "visual": "Lluvia nocturna sobre cristal, llanura abierta del Beni, ganado y Chelo + Diego galopando a contraluz.",
+      "dialogue": "«No pregunten todavía quién soy… Esta es la historia de un colla que doblegó al Beni. ¿Quién era Chelo Vargo Vergoglio?»",
+      "audio": "Orquesta clásica Elegía de Sombras (-22 dB), voz barítono profunda sin eco, explosión rock-sinfónica en 00:44.8 (-14 LUFS) y corte limpio a guitarra sola en 01:35.",
+      "transition": "fadeblack 1.2 s: la sombra de los jinetes se apaga lentamente en el acorde final."
+    },
+    {
+      "act": "Prólogo",
+      "timecode": "01:46 – 03:30",
+      "title": "Dron sobre Hacienda Mi Roca Pradel (1953)",
+      "visual": "Descenso aéreo sobre muros terracota y blanco, tejas rojas y campanario en las colinas a 29 km de Sucre.",
+      "dialogue": "(Sin diálogo — apertura visual histórica.)",
+      "audio": "Acto 1 en guitarra española contenida; viento serrano y primer pututu lejano entrando en J-cut 2 segundos antes del corte.",
+      "transition": "dissolve 0.65 s: el humo dorado de fogones descubre el camino polvoriento."
+    },
+    {
+      "act": "Acto I",
+      "timecode": "03:30 – 07:30",
+      "title": "Marcha de los Pututus (1953)",
+      "visual": "Campesinos kuchiuyas con ponchos y sombreros ascienden hacia la hacienda entre polvo dorado.",
+      "dialogue": "Murmullos y gritos lejanos de la marcha entre la nube de tierra.",
+      "audio": "Pasos sordos sobre tierra seca, mugidos graves de pututu en el valle y bajo pedal en La menor (-16 LUFS).",
+      "transition": "dissolve 0.65 s: el contraluz ámbar cierra la multitud y abre el balcón."
+    },
+    {
+      "act": "Acto I",
+      "timecode": "07:30 – 11:15",
+      "title": "El Balcón Terracota: Padre e Hijo (DIAL_01)",
+      "visual": "Don Maclovio sujeta la balaustrada con temor junto a Chelo adolescente bajo la ventana francesa blanca.",
+      "dialogue": "Don Maclovio: «¡Escúchalos, hijo! Sal por el patio trasero ahora mismo.» / Chelo: «No me voy, papá. Si nos toca quedarnos, nos quedamos juntos.»",
+      "audio": "Viento de quebrada estéreo, respiración tensa, madera crujiendo y crescendo súbito de cuerdas graves tras la réplica.",
+      "transition": "fadeblack 0.85 s: la ventana se sume en penumbra mientras un suspiro se vuelve campana lejana."
+    },
+    {
+      "act": "Acto I",
+      "timecode": "11:15 – 14:00",
+      "title": "Ciudad Blanca y Claustro Universitario (1968)",
+      "visual": "Dron de Sucre al amanecer, arcos coloniales de piedra bañados en rayos dorados y callejón empedrado con faroles.",
+      "dialogue": "Voz en off: «El niño que no huyó del balcón aprendió a gobernar el silencio.»",
+      "audio": "Pasos firmes sobre piedra, campana colonial lejana, murmullo de claustro y guitarra acústica austera.",
+      "transition": "fadeblack 0.85 s: la silueta bajo el farol entra en negro total."
+    },
+    {
+      "act": "Acto II",
+      "timecode": "14:00 – 18:00",
+      "title": "Maestro y Discípulo: El Frasco de Éter (DIAL_02)",
+      "visual": "Estudio médico de piedra en Sucre (1970); Dr. Zacarías Blanco sostiene un frasco de éter frente a Chelo joven.",
+      "dialogue": "Dr. Zacarías: «El anestesiólogo es el dueño del tiempo y de la conciencia.» / Dr. Chelo: «Entonces nunca volveré a temerle a la oscuridad.»",
+      "audio": "Acústica íntima de biblioteca, tintineo de vidrio y violonchelo solista en nota larga (-14.5 LUFS).",
+      "transition": "fadeblack 0.85 s: el destello dorado del vidrio abre sobre el Illimani."
+    },
+    {
+      "act": "Acto II",
+      "timecode": "18:00 – 21:30",
+      "title": "La Paz, Illimani y Neblina de 1980",
+      "visual": "Hoya paceña al amanecer nevado y plaza colonial envuelta en niebla con sedanes de época y palomas.",
+      "dialogue": "(Sin diálogo — tensión política de la era.)",
+      "audio": "Viento frío de altura, batir de alas y estática tenue de radio de onda corta.",
+      "transition": "dissolve 0.65 s: la bruma gris desciende y se vuelve selva esmeralda."
+    },
+    {
+      "act": "Acto II",
+      "timecode": "21:30 – 24:30",
+      "title": "Descenso por Yungas y Chapare Nocturno (1981)",
+      "visual": "Camión bordeando cascadas tropicales y camioneta 4x4 cortando la lluvia nocturna con haces ámbar.",
+      "dialogue": "(Sin diálogo — puente geográfico Andes → Amazonía.)",
+      "audio": "Truenos profundos, lluvia intensa sobre barro y motor diésel grave en eco de montaña.",
+      "transition": "fadeblack 0.85 s: los faros se funden con las luces húmedas de Trinidad."
+    },
+    {
+      "act": "Acto III",
+      "timecode": "24:30 – 27:30",
+      "title": "Trinidad · Calle 9 de Abril bajo Lluvia",
+      "visual": "Dron sobre tejados húmedos y palmeras benianas; lluvia nocturna brillando bajo farol en galería colonial.",
+      "dialogue": "(Radio de onda corta lejana como textura atmosférica.)",
+      "audio": "Lluvia tropical continua, ranas, chicharras y goteras rítmicas sobre acera empedrada.",
+      "transition": "dissolve 0.65 s: las gotas se acompasan al giro lento del ventilador de techo."
+    },
+    {
+      "act": "Acto III",
+      "timecode": "27:30 – 31:00",
+      "title": "Alba en Sombras bajo el Mosquitero (PG-13 · ALBA_01–04)",
+      "visual": "Bruma dorada y violácea, ventilador de techo girando despacio, mosquitero de tul blanco a trasluz. Siluetas, manos y sombras proyectadas en pared de cal de Chelo y su pareja Kuchiuya (100% apta todo público).",
+      "dialogue": "(Lenguaje sensorial sin diálogo literal.)",
+      "audio": "Respiración cálida y acompasada, suspiro tenue, roce íntimo de sábanas y tul, crujido lento del ventilador y pájaros del alba sobre cuerdas muy suaves (-22 dB).",
+      "transition": "fadeblack 0.85 s: la luz del amanecer inunda la cal y cede al crepúsculo hospitalario."
+    },
+    {
+      "act": "Acto III",
+      "timecode": "31:00 – 36:00",
+      "title": "Hospital Materno Infantil y Rosa Dávalos (DIAL_04)",
+      "visual": "Ambulancia blanca vintage bajo palmeras y corredor húmedo iluminado en ámbar; lámpara quirúrgica y ampolla.",
+      "dialogue": "Rosa: «Doctor, afuera rige el toque de queda… ¿seguro que va a operar esta noche?» / Chelo: «Aquí adentro mando yo, Rosa. Prepáreme el quirófano.»",
+      "audio": "Zumbido de ventilador, lluvia en ventana, pasos firmes y pulso lejano de monitor cardíaco.",
+      "transition": "fadeblack 0.85 s: la penumbra clínica se transforma en fogata naranja de la pampa."
+    },
+    {
+      "act": "Acto IV",
+      "timecode": "36:00 – 39:30",
+      "title": "Pacto junto al Fuego: Chelo y Diego Cruz (DIAL_03)",
+      "visual": "Puesto de Mocoví, embarcadero nocturno de Guayaramerín y conversación junto a la fogata con los dos caballos atrás.",
+      "dialogue": "Diego: «Los políticos mienten por vicio, patrón; el cuatrero miente solo por necesidad.» / Chelo: «Por eso en este llano solo confío en ti, Diego.»",
+      "audio": "Chisporroteo de leña, caballos inquietos, grillos amazónicos y guitarra del Acto 3.",
+      "transition": "dissolve 0.65 s: las brasas suben y se abren en la sabana dorada."
+    },
+    {
+      "act": "Acto IV",
+      "timecode": "39:30 – 44:00",
+      "title": "Cabalgata: El Grupo Achicándose (7 → 5 → 4 → 2 → 1)",
+      "visual": "De 7 jinetes en la sabana, 5 cruzando el río y 4 bajo tormenta, hasta el dron de 2, la separación al alba y Chelo solo en su caballo negro.",
+      "dialogue": "(Sin diálogo — épica visual del aislamiento progresivo.)",
+      "audio": "Coro épico del Beni sobre cascos reales y agua; crossfade sinusoidal de 2.6 s tras «que jamás será vencido» hacia cuerdas clásicas en la escena solitaria.",
+      "transition": "fadeblack 0.85 s: el polvo naranja del último paso se extingue en el ocaso."
+    },
+    {
+      "act": "Acto IV",
+      "timecode": "44:00 – 47:00",
+      "title": "Dúo Chelo & Diego · Seis Viñetas de Hermandad (DUO_01–06)",
+      "visual": "Cruce de río, selva con rayos de sol, galope bajo relámpagos, luna llena, primer plano de complicidad y llegada a la tranquera.",
+      "dialogue": "(Asentimiento y complicidad silenciosa en primer plano.)",
+      "audio": "Lluvia y trueno distante, brisa nocturna plateada y madera crujiendo al cruzar el portón.",
+      "transition": "fadeblack 0.85 s: la penumbra rural se ilumina con velas y faroles."
+    },
+    {
+      "act": "Acto V",
+      "timecode": "47:00 – 50:30",
+      "title": "Estancia El Teniente y los 8 Hijos (1996 · DIAL_06)",
+      "visual": "Avioneta vintage en pista selvática, formación V de los 8 herederos y brindis del Patriarca en galería colonial.",
+      "dialogue": "Dr. Chelo: «Nací en Sucre y levanté esta estancia… ¡ahora el Beni es de ustedes!»",
+      "audio": "Hélice de avioneta disolviéndose en viento de palmeras, copas de vino y cuerdas majestuosas (-14 LUFS).",
+      "transition": "fadeblack 0.85 s: la llama de la vela cede al azul acero del quirófano."
+    },
+    {
+      "act": "Acto V",
+      "timecode": "50:30 – 53:00",
+      "title": "Quirófano Acero-Azul: Chelo y Dr. Elmer (1996 · DIAL_05)",
+      "visual": "Dr. Chelo (63 años) junto a su 4° hijo Dr. Elmer Vargo con ampolla de anestesia y monitor CRT verde (cero sangre).",
+      "dialogue": "Dr. Elmer: «Papá, la presión está estable… ¿damos inicio?» / Dr. Chelo: «Adelante, hijo. Hoy el apellido Vargo se defiende con pulso firme.»",
+      "audio": "Pitidos limpios de monitor, quietud clínica y nota pedal de chelo anticipando 2020.",
+      "transition": "fadeblack 1.0 s: el brillo verde del monitor se vuelve lluvia nocturna en el cristal."
+    },
+    {
+      "act": "Acto V",
+      "timecode": "53:00 – 55:00",
+      "title": "Pandemia 2020 y Cierre del Anfitrión",
+      "visual": "Ventanal con lluvia nocturna, lámpara verde tenue y regreso a la silueta misteriosa del prólogo.",
+      "dialogue": "Anfitrión: «El cuerpo duerme en la pandemia… pero en Ariplantéater, la leyenda apenas comienza.»",
+      "audio": "Acto 4 con solo final, lluvia constante y un último acorde en La menor extinguiéndose en silencio.",
+      "transition": "fadeblack 2.6 s: silencio limpio de 1.5 s antes de créditos."
+    }
+  ],
+  "audio_tracks": [
+    {
+      "title": "Tráiler Corto Oficial · Anfitrión Misterioso (Voz Orson Welles Limpia)",
+      "duration": "1:46",
+      "audio_url": "/media/podcast/ep09-trailer-corto-anfitrion-orson-welles.mp3"
+    },
+    {
+      "title": "Opinión de MUSA sobre la Estructura y el Capítulo 1",
+      "duration": "1:43",
+      "audio_url": "/media/podcast/ep10-musa-opinion-anfitrion-y-cap1.mp3"
+    },
+    {
+      "title": "El Anestesiólogo · Elegía de Sombras (Instrumental Clásica)",
+      "duration": "2:07",
+      "audio_url": "/media/audio/el-anestesiologo-elegia-clasica-orquestal.mp3"
+    },
+    {
+      "title": "El Anestesiólogo · Tema Cinematográfico Vocal (Studio Master)",
+      "duration": "3:19",
+      "audio_url": "/media/audio/el-anestesiologo-tema-cinematico.mp3"
+    }
+  ]
+}

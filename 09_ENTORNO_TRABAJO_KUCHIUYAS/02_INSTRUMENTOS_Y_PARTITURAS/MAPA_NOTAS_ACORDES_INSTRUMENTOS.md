@@ -1,5 +1,5 @@
 # 🎼 MAPA MAESTRO DE INSTRUMENTOS, NOTAS Y STEMS · LOS KUCHIUYAS
-**Generado por `conector_instrumentos_notas_music.py`:** `2026-12-19 17:27` (`$0` API · `@flow-kuchiuyas-studio`)
+**Generado por `conector_instrumentos_notas_music.py`:** `2026-12-21 16:31` (`$0` API · `@flow-kuchiuyas-studio`)
 
 ## 1. Reloj Armonico del Piloto (*El Anestesiologo · 55 min*)
 - **Tonalidad Madre:** `La menor` (`A minor` — escala natural: `A, B, C, D, E, F, G`; armonica con sensible `G#` en cadencias `E7`).
@@ -39,7 +39,7 @@
 | `spanish-dance-kuchiuya` | Fandango Porcino (High-Energy Dance) | `128 BPM` | `3:27` |
 | `tema-cinematico-generico-ariplanteater` | Tema Musical Genérico · Obertura Ariplantéater (Sin Mezcla Vocal) | `85.5 BPM` | `2:56` |
 
-## 5. Stems Limpios y Audios MUSA Verificados en Disco (`6` Stems + `10` MP3 + `7` WhatsApp M4A + `34` Voces NFT)
+## 5. Stems Limpios y Audios MUSA Verificados en Disco (`7` Stems + `12` MP3 + `9` WhatsApp M4A + `34` Voces NFT)
 | Archivo | Estado | Tamano |
 | :--- | :---: | :---: |
 | `01_EL_ANESTESIOLOGO_REMASTER_CINEMATICO_LIMPIO.mp3` | LISTO | `12.65 MB` |
@@ -48,6 +48,7 @@
 | `03_EL_ANESTESIOLOGO_BED_INSTRUMENTAL_CINE.mp3` | LISTO | `9.84 MB` |
 | `04_EL_ANESTESIOLOGO_GUIA_VOCAL_CENTER.mp3` | LISTO | `8.20 MB` |
 | `05_EL_ANESTESIOLOGO_VERSION_INSTRUMENTAL_CLASICA_ORQUESTAL.mp3` | LISTO | `3.06 MB` |
+| `07_EL_ANESTESIOLOGO_TRAILER_EXTENDIDO_RIFFS_CRESCENDO.mp3` | LISTO | `6.63 MB` |
 | `01_MUSA_OPINION_HONESTA_Y_OPCIONES_SERIE_PILOTO.mp3` | LISTO | `5.06 MB` |
 | `02_PRODUCTO_A_TEMA_MUSICAL_CINEMATICO_GENERICO_3m20.mp3` | LISTO | `5.86 MB` |
 | `02_PRODUCTO_A_TEMA_MUSICAL_CINEMATICO_GENERICO_3m20_ORIGINAL_BACKUP.mp3` | LISTO | `4.03 MB` |
@@ -57,7 +58,9 @@
 | `06_MUSA_LINEAS_DE_TIEMPO_POR_ESCENARIO_Y_PERSONAJES_DE_EPOCA.mp3` | LISTO | `5.73 MB` |
 | `06_TRAILER_VOZ_ORSON_WELLES_MUSICA_CLASICA_SUAVE.mp3` | LISTO | `3.35 MB` |
 | `07_MUSA_SECUENCIAS_DRON_EXTERIORES_ROMERAL_TRINIDAD_BENI.mp3` | LISTO | `5.81 MB` |
+| `07_TRAILER_CORTO_ANFITRION_ORSON_WELLES_1m46.mp3` | LISTO | `2.98 MB` |
 | `08_MUSA_INFORME_COMPLETO_ECOSISTEMA_Y_LINEAS_PARALELAS_18DIC2026.mp3` | LISTO | `5.75 MB` |
+| `09_MUSA_OPINION_ANFITRION_TRAILER_CORTO_Y_CAP1.mp3` | LISTO | `2.56 MB` |
 
 ## 6. Perfil Oficial Google Flow Music & Servidor Local `flow-music-mcp v1.5.0`
 - **Binario MCP Local:** `/Users/kuchimac/herramientas-mcp/flow-music-mcp/target/release/flow-music-mcp` (`ACTIVO`)

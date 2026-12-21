@@ -68,6 +68,14 @@ def main() -> None:
             "Kuchi TV · Música, Video y Podcast | Los Kuchiuyas",
         ),
         build_url_block(
+            f"{BASE_URL}/pelicula",
+            today,
+            "weekly",
+            "0.95",
+            f"{BASE_URL}/media/pelicula/retratos/01_dr_chelo_vargo_1981_closeup.jpg",
+            "El Anestesiólogo · Capítulo 1, Retratos 35mm y Guion | Los Kuchiuyas",
+        ),
+        build_url_block(
             f"{BASE_URL}/privacidad.html",
             today,
             "monthly",

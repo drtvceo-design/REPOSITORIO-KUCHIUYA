@@ -1,5 +1,41 @@
 [
   {
+    "id": "el-anestesiologo-cronica-sombras-16x9",
+    "title": "El Anestesiólogo · Crónica Conectada en Sombras Sutiles (1953–2020)",
+    "subtitle": "Montaje Cronológico 16:9 · Transiciones Tenues en Oscuridad y Audio Continuo",
+    "duration": "2:04",
+    "badge": "ESTRENO CAP. 1",
+    "video_url": "/media/videos/el-anestesiologo-cronica-sombras-16x9.mp4",
+    "poster_url": "/media/videos/el-anestesiologo-cronica-sombras-poster.jpg"
+  },
+  {
+    "id": "el-anestesiologo-trailer-corto-anfitrion-16x9",
+    "title": "Tráiler Corto Oficial · El Anfitrión Misterioso (Voz Orson Welles)",
+    "subtitle": "Narración Barítono Limpia en Español sobre Cuerdas y Pampa Beniana",
+    "duration": "1:46",
+    "badge": "TRÁILER CORTO",
+    "video_url": "/media/videos/el-anestesiologo-trailer-corto-anfitrion-16x9.mp4",
+    "poster_url": "/media/videos/el-anestesiologo-trailer-corto-anfitrion-poster.jpg"
+  },
+  {
+    "id": "el-anestesiologo-cap1-mi-roca-pradel-16x9",
+    "title": "Apertura Capítulo 1 · Hacienda Mi Roca Pradel (1953)",
+    "subtitle": "Sucre, Pututus, Balcón Padre/Hijo y Flash-Forward al Beni (Acto 1)",
+    "duration": "1:07",
+    "badge": "CAPÍTULO 1",
+    "video_url": "/media/videos/el-anestesiologo-cap1-mi-roca-pradel-16x9.mp4",
+    "poster_url": "/media/videos/el-anestesiologo-cap1-mi-roca-pradel-poster.jpg"
+  },
+  {
+    "id": "el-anestesiologo-grupo-achicandose-16x9",
+    "title": "Cabalgata Épica · El Grupo Achicándose (7 → 5 → 4 → 2 → 1)",
+    "subtitle": "Chelo Vargo, Diego Cruz y Jinetes Kuchiuyas · Audio Nativo + Banda Sonora",
+    "duration": "0:55",
+    "badge": "ARCO ÉPICO",
+    "video_url": "/media/videos/el-anestesiologo-grupo-achicandose-16x9.mp4",
+    "poster_url": "/media/videos/el-anestesiologo-grupo-achicandose-poster.jpg"
+  },
+  {
     "id": "el-escandalo-la-secretaria-16x9",
     "title": "Videoclip Musical · «El Escándalo — La Secretaria Resuelve»",
     "subtitle": "Merengue-Salsa Sinfónico 134 BPM · Comedia Satírica Kuchi TV (16:9)",

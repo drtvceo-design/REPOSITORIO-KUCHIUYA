@@ -102,5 +102,31 @@
     "bytes": 3515469,
     "audio_url": "/media/podcast/ep08-trailer-orson-welles-orquesta-clasica.mp3",
     "cover_url": "/media/branding/podcast-kuchiuyas-cover-1400x1400.jpg"
+  },
+  {
+    "id": "ep09-trailer-corto-anfitrion-orson-welles",
+    "episode_number": 9,
+    "title": "Ep. 09 · Tráiler Corto Oficial: El Anfitrión Misterioso (Voz Limpia Sin Eco)",
+    "subtitle": "Barítono Tipo Orson Welles · Elegía de Sombras y Explosión Rock-Sinfónica en el Beni",
+    "description": "Versión limpia masterizada a -14.0 LUFS del Tráiler Corto de El Anestesiólogo: el Anfitrión sin nombre presenta la historia verdadera en la Bolivia mágica antes de abrir el Capítulo 1.",
+    "pub_date": "Sun, 20 Dec 2026 18:10:00 -0400",
+    "duration": "1:46",
+    "duration_sec": 106,
+    "bytes": 3129625,
+    "audio_url": "/media/podcast/ep09-trailer-corto-anfitrion-orson-welles.mp3",
+    "cover_url": "/media/branding/podcast-kuchiuyas-cover-1400x1400.jpg"
+  },
+  {
+    "id": "ep10-musa-opinion-anfitrion-y-cap1",
+    "episode_number": 10,
+    "title": "Ep. 10 · Opinión de MUSA sobre el Anfitrión Misterioso y el Capítulo 1",
+    "subtitle": "Dirección Narrativa · Voz Natural MUSA (Vindemiatrix)",
+    "description": "MUSA analiza la eficacia dramática del Anfitrión sin nombre, el pulso del Tráiler Corto de 1:46 y la apertura en Hacienda Mi Roca Pradel (1953).",
+    "pub_date": "Sun, 20 Dec 2026 18:15:00 -0400",
+    "duration": "1:43",
+    "duration_sec": 103,
+    "bytes": 2686297,
+    "audio_url": "/media/podcast/ep10-musa-opinion-anfitrion-y-cap1.mp3",
+    "cover_url": "/media/branding/podcast-kuchiuyas-cover-1400x1400.jpg"
   }
 ]

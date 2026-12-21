@@ -6,7 +6,7 @@
     <atom:link href="https://kuchiuyas.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>es</language>
     <description>Feed unificado de estrenos de música Suno AI, videos Kuchi TV, episodios de Podcast MUSA y lanzamientos de YouTube @KUCHIUYA.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 20:31:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:31:57 +0000</lastBuildDate>
     <item>
       <title>[Podcast] Ep. 01 · Tráiler Narrado: El Anestesiólogo (El Colla que Doblegó al Beni)</title>
       <link>https://kuchiuyas.com/kuchitv#ep01-trailer-narrado-el-anestesiologo</link>
@@ -72,10 +72,58 @@
       <category>Podcast</category>
     </item>
     <item>
+      <title>[Podcast] Ep. 09 · Tráiler Corto Oficial: El Anfitrión Misterioso (Voz Limpia Sin Eco)</title>
+      <link>https://kuchiuyas.com/kuchitv#ep09-trailer-corto-anfitrion-orson-welles</link>
+      <guid isPermaLink="false">podcast-ep09-trailer-corto-anfitrion-orson-welles</guid>
+      <pubDate>Sun, 20 Dec 2026 18:10:00 -0400</pubDate>
+      <description>Versión limpia masterizada a -14.0 LUFS del Tráiler Corto de El Anestesiólogo: el Anfitrión sin nombre presenta la historia verdadera en la Bolivia mágica antes de abrir el Capítulo 1.</description>
+      <category>Podcast</category>
+    </item>
+    <item>
+      <title>[Podcast] Ep. 10 · Opinión de MUSA sobre el Anfitrión Misterioso y el Capítulo 1</title>
+      <link>https://kuchiuyas.com/kuchitv#ep10-musa-opinion-anfitrion-y-cap1</link>
+      <guid isPermaLink="false">podcast-ep10-musa-opinion-anfitrion-y-cap1</guid>
+      <pubDate>Sun, 20 Dec 2026 18:15:00 -0400</pubDate>
+      <description>MUSA analiza la eficacia dramática del Anfitrión sin nombre, el pulso del Tráiler Corto de 1:46 y la apertura en Hacienda Mi Roca Pradel (1953).</description>
+      <category>Podcast</category>
+    </item>
+    <item>
+      <title>[Video] El Anestesiólogo · Crónica Conectada en Sombras Sutiles (1953–2020)</title>
+      <link>https://kuchiuyas.com/kuchitv#el-anestesiologo-cronica-sombras-16x9</link>
+      <guid isPermaLink="false">video-el-anestesiologo-cronica-sombras-16x9</guid>
+      <pubDate>Mon, 21 Dec 2026 20:31:57 +0000</pubDate>
+      <description>Montaje Cronológico 16:9 · Transiciones Tenues en Oscuridad y Audio Continuo (2:04)</description>
+      <category>Video</category>
+    </item>
+    <item>
+      <title>[Video] Tráiler Corto Oficial · El Anfitrión Misterioso (Voz Orson Welles)</title>
+      <link>https://kuchiuyas.com/kuchitv#el-anestesiologo-trailer-corto-anfitrion-16x9</link>
+      <guid isPermaLink="false">video-el-anestesiologo-trailer-corto-anfitrion-16x9</guid>
+      <pubDate>Mon, 21 Dec 2026 20:31:57 +0000</pubDate>
+      <description>Narración Barítono Limpia en Español sobre Cuerdas y Pampa Beniana (1:46)</description>
+      <category>Video</category>
+    </item>
+    <item>
+      <title>[Video] Apertura Capítulo 1 · Hacienda Mi Roca Pradel (1953)</title>
+      <link>https://kuchiuyas.com/kuchitv#el-anestesiologo-cap1-mi-roca-pradel-16x9</link>
+      <guid isPermaLink="false">video-el-anestesiologo-cap1-mi-roca-pradel-16x9</guid>
+      <pubDate>Mon, 21 Dec 2026 20:31:57 +0000</pubDate>
+      <description>Sucre, Pututus, Balcón Padre/Hijo y Flash-Forward al Beni (Acto 1) (1:07)</description>
+      <category>Video</category>
+    </item>
+    <item>
+      <title>[Video] Cabalgata Épica · El Grupo Achicándose (7 → 5 → 4 → 2 → 1)</title>
+      <link>https://kuchiuyas.com/kuchitv#el-anestesiologo-grupo-achicandose-16x9</link>
+      <guid isPermaLink="false">video-el-anestesiologo-grupo-achicandose-16x9</guid>
+      <pubDate>Mon, 21 Dec 2026 20:31:57 +0000</pubDate>
+      <description>Chelo Vargo, Diego Cruz y Jinetes Kuchiuyas · Audio Nativo + Banda Sonora (0:55)</description>
+      <category>Video</category>
+    </item>
+    <item>
       <title>[Video] Videoclip Musical · «El Escándalo — La Secretaria Resuelve»</title>
       <link>https://kuchiuyas.com/kuchitv#el-escandalo-la-secretaria-16x9</link>
       <guid isPermaLink="false">video-el-escandalo-la-secretaria-16x9</guid>
-      <pubDate>Sat, 19 Dec 2026 20:31:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:31:57 +0000</pubDate>
       <description>Merengue-Salsa Sinfónico 134 BPM · Comedia Satírica Kuchi TV (16:9) (3:38)</description>
       <category>Video</category>
     </item>
@@ -83,7 +131,7 @@
       <title>[Video] Reel Kuchi TV (9:16) · «El Escándalo — La Secretaria Resuelve»</title>
       <link>https://kuchiuyas.com/kuchitv#reel-kuchitv-el-escandalo-9x16</link>
       <guid isPermaLink="false">video-reel-kuchitv-el-escandalo-9x16</guid>
-      <pubDate>Sat, 19 Dec 2026 20:31:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:31:57 +0000</pubDate>
       <description>Cápsula Vertical Musical 134 BPM · Facebook Reels &amp; YouTube Shorts (0:48)</description>
       <category>Video</category>
     </item>
@@ -91,7 +139,7 @@
       <title>[Video] Duelo en la Oficina · «El Jefe y la Secretaria»</title>
       <link>https://kuchiuyas.com/kuchitv#duelo-oficina-jefe-y-secretaria-16x9</link>
       <guid isPermaLink="false">video-duelo-oficina-jefe-y-secretaria-16x9</guid>
-      <pubDate>Sat, 19 Dec 2026 20:31:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:31:57 +0000</pubDate>
       <description>Comedia Satírica Kuchi TV · Plano y Contraplano 16:9 (0:16)</description>
       <category>Video</category>
     </item>
@@ -99,7 +147,7 @@
       <title>[Video] Duelo en la Oficina · «El Jefe y la Secretaria» (Pantalla Dividida)</title>
       <link>https://kuchiuyas.com/kuchitv#duelo-oficina-jefe-y-secretaria-split-16x9</link>
       <guid isPermaLink="false">video-duelo-oficina-jefe-y-secretaria-split-16x9</guid>
-      <pubDate>Sat, 19 Dec 2026 20:31:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:31:57 +0000</pubDate>
       <description>Comedia Satírica Kuchi TV · Cara a Cara Simultáneo 16:9 (0:10)</description>
       <category>Video</category>
     </item>
@@ -107,7 +155,7 @@
       <title>[Video] Reel Kuchi TV (9:16) · «Cuando al Jefe le Falla el Pulso, Resuelve la Secretaria»</title>
       <link>https://kuchiuyas.com/kuchitv#reel-kuchitv-jefe-y-secretaria-9x16</link>
       <guid isPermaLink="false">video-reel-kuchitv-jefe-y-secretaria-9x16</guid>
-      <pubDate>Sat, 19 Dec 2026 20:31:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:31:57 +0000</pubDate>
       <description>Cápsula Vertical de Humor para Facebook Reels &amp; Shorts (0:10)</description>
       <category>Video</category>
     </item>
@@ -115,7 +163,7 @@
       <title>[Video] Videoclip Musical · «Somos Cerdos, Sí, Pero No del Corral»</title>
       <link>https://kuchiuyas.com/kuchitv#himno-somos-cerdos-coreografia</link>
       <guid isPermaLink="false">video-himno-somos-cerdos-coreografia</guid>
-      <pubDate>Sat, 19 Dec 2026 20:31:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:31:57 +0000</pubDate>
       <description>Coreografía Grupal Kuchiuyas · Exteriores Día y Noche (1:37)</description>
       <category>Video</category>
     </item>
@@ -123,7 +171,7 @@
       <title>[Video] Satoshi Porkamoto Explica la Inteligencia Artificial</title>
       <link>https://kuchiuyas.com/kuchitv#satoshi-porkamoto-explica-ia</link>
       <guid isPermaLink="false">video-satoshi-porkamoto-explica-ia</guid>
-      <pubDate>Sat, 19 Dec 2026 20:31:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:31:57 +0000</pubDate>
       <description>Cápsula en Español · Estudio Kuchi TV (0:10)</description>
       <category>Video</category>
     </item>
@@ -131,7 +179,7 @@
       <title>[Video] Kuchiuya Bailando · Ritmo Latin-Funk</title>
       <link>https://kuchiuyas.com/kuchitv#kuchiuya-bailando-flow</link>
       <guid isPermaLink="false">video-kuchiuya-bailando-flow</guid>
-      <pubDate>Sat, 19 Dec 2026 20:31:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:31:57 +0000</pubDate>
       <description>Sesión Musical · Estudio Kuchi TV (0:10)</description>
       <category>Video</category>
     </item>
@@ -139,7 +187,7 @@
       <title>[Video] Tráiler · Universo Narrativo Los Kuchiuyas</title>
       <link>https://kuchiuyas.com/kuchitv#trailer-oficial-los-kuchiuyas</link>
       <guid isPermaLink="false">video-trailer-oficial-los-kuchiuyas</guid>
-      <pubDate>Sat, 19 Dec 2026 20:31:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:31:57 +0000</pubDate>
       <description>Adelanto Cinematográfico Ariplantéater · 16:9 (0:57)</description>
       <category>Video</category>
     </item>
@@ -147,7 +195,7 @@
       <title>[Video] Reel Kuchi TV (9:16) · Somos Cerdos, Sí, Pero No del Corral</title>
       <link>https://kuchiuyas.com/kuchitv#reel-kuchitv-somos-cerdos-9x16</link>
       <guid isPermaLink="false">video-reel-kuchitv-somos-cerdos-9x16</guid>
-      <pubDate>Sat, 19 Dec 2026 20:31:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:31:57 +0000</pubDate>
       <description>Formato Vertical Facebook Reels &amp; YouTube Shorts (0:20)</description>
       <category>Video</category>
     </item>
@@ -155,7 +203,7 @@
       <title>[Música] El Escándalo · La Secretaria Resuelve</title>
       <link>https://kuchiuyas.com/#ocio</link>
       <guid isPermaLink="false">music-el-escandalo-la-secretaria-resuelve</guid>
-      <pubDate>Sat, 19 Dec 2026 20:31:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:31:57 +0000</pubDate>
       <description>Merengue-Salsa Sinfónico de Comedia · Flow Music (Lyria 4) · 134 BPM · 3:40</description>
       <category>Música</category>
     </item>
@@ -163,7 +211,7 @@
       <title>[Música] El Anestesiólogo · Elegía de Sombras (Versión Instrumental Clásica Orquestal)</title>
       <link>https://kuchiuyas.com/#ocio</link>
       <guid isPermaLink="false">music-el-anestesiologo-elegia-clasica-orquestal</guid>
-      <pubDate>Sat, 19 Dec 2026 20:31:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:31:57 +0000</pubDate>
       <description>Orquesta de Cámara Suave · La menor · Master -15 LUFS · 85 BPM · 2:07</description>
       <category>Música</category>
     </item>
@@ -171,7 +219,7 @@
       <title>[Música] El Anestesiólogo · Tema Cinematográfico Vocal (Studio Mid/Side Master)</title>
       <link>https://kuchiuyas.com/#ocio</link>
       <guid isPermaLink="false">music-el-anestesiologo-tema-cinematico</guid>
-      <pubDate>Sat, 19 Dec 2026 20:31:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:31:57 +0000</pubDate>
       <description>Serie-Película Ariplantéater · La menor · Master EBU R128 -14 LUFS · 85.5 BPM · 3:19</description>
       <category>Música</category>
     </item>
@@ -179,7 +227,7 @@
       <title>[Música] El Anestesiólogo · El Colla que Doblegó al Beni (Studio Remaster)</title>
       <link>https://kuchiuyas.com/#ocio</link>
       <guid isPermaLink="false">music-el-anestesiologo-chelo-vargo</guid>
-      <pubDate>Sat, 19 Dec 2026 20:31:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:31:57 +0000</pubDate>
       <description>Balada Épica de Sudachonia (1952–2020) · Master Limpio 320 kbps · 85.5 BPM · 7:10</description>
       <category>Música</category>
     </item>
@@ -187,7 +235,7 @@
       <title>[Música] Somos Cerdos, Sí, Pero No del Corral</title>
       <link>https://kuchiuyas.com/#ocio</link>
       <guid isPermaLink="false">music-himno-somos-cerdos</guid>
-      <pubDate>Sat, 19 Dec 2026 20:31:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:31:57 +0000</pubDate>
       <description>Himno Libertario de Ariplanteater · Suno AI · 118 BPM · 1:37</description>
       <category>Música</category>
     </item>
@@ -195,7 +243,7 @@
       <title>[Música] Pájaro Quema Maíz (Albur del Altiplano)</title>
       <link>https://kuchiuyas.com/#ocio</link>
       <guid isPermaLink="false">music-pajaro-quema-maiz</guid>
-      <pubDate>Sat, 19 Dec 2026 20:31:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:31:57 +0000</pubDate>
       <description>Cumbia-Sátira Picaresca · Suno AI · 104 BPM · 3:42</description>
       <category>Música</category>
     </item>
@@ -203,7 +251,7 @@
       <title>[Música] El Espejo No Miente (Tres Edades)</title>
       <link>https://kuchiuyas.com/#ocio</link>
       <guid isPermaLink="false">music-el-espejo-no-miente</guid>
-      <pubDate>Sat, 19 Dec 2026 20:31:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:31:57 +0000</pubDate>
       <description>Crónica de Inocencia, Conflicto y Encarnación · Suno AI · 110 BPM · 2:06</description>
       <category>Música</category>
     </item>
@@ -211,7 +259,7 @@
       <title>[Música] La Verdad Material del Hocico</title>
       <link>https://kuchiuyas.com/#ocio</link>
       <guid isPermaLink="false">music-la-verdad-material</guid>
-      <pubDate>Sat, 19 Dec 2026 20:31:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:31:57 +0000</pubDate>
       <description>Rock-Blues de Colmillos Negros · Suno AI · 124 BPM · 3:09</description>
       <category>Música</category>
     </item>
@@ -219,7 +267,7 @@
       <title>[Música] Fandango Porcino (High-Energy Dance)</title>
       <link>https://kuchiuyas.com/#ocio</link>
       <guid isPermaLink="false">music-spanish-dance-kuchiuya</guid>
-      <pubDate>Sat, 19 Dec 2026 20:31:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:31:57 +0000</pubDate>
       <description>Pista Nocturna de Cabaret &amp; Ocio · Suno AI · 128 BPM · 3:27</description>
       <category>Música</category>
     </item>
@@ -227,7 +275,7 @@
       <title>[Música] Tema Musical Genérico · Obertura Ariplantéater (Sin Mezcla Vocal)</title>
       <link>https://kuchiuyas.com/#ocio</link>
       <guid isPermaLink="false">music-tema-cinematico-generico-ariplanteater</guid>
-      <pubDate>Sat, 19 Dec 2026 20:31:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:31:57 +0000</pubDate>
       <description>Banda Sonora Instrumental · La menor · -16 LUFS · 85.5 BPM · 2:56</description>
       <category>Música</category>
     </item>
