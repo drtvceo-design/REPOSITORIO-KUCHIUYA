@@ -1,7 +1,7 @@
 # Catálogo Maestro de Selección — `62` Escenas (SUCRE · LA PAZ · CHAPARE · EL BENI · `1953–2020`)
 
 - **Proyecto en Google Flow ULTRA:** **https://flow.google.com/project/c50f2548-f458-4bac-9765-2318764fe94f**
-- **Cuenta activa:** `drtvceo@gmail.com` (**ULTRA**) · **`8,800` créditos restantes** (`49` escenas renderizadas en Flow ULTRA · `\$0.00` de API de AI Studio)
+- **Cuenta activa:** `drtvceo@gmail.com` (**ULTRA**) · **`8,656` créditos restantes** (`49` escenas activas + `6` reemplazos canónicos `FIX_*` renderizados en Flow ULTRA · `\$0.00` de API de AI Studio)
 - **Capturas de cuadrícula guardadas localmente:** [`00_CAPTURAS_SELECCION_FLOW_ULTRA/`](./00_CAPTURAS_SELECCION_FLOW_ULTRA/)
   - [01_grid_BEN03_BEN02_BEN01_SUC03.png](./00_CAPTURAS_SELECCION_FLOW_ULTRA/01_grid_BEN03_BEN02_BEN01_SUC03.png)
   - [02_grid_SUC02_SUC01_LPZ03_LPZ02.png](./00_CAPTURAS_SELECCION_FLOW_ULTRA/02_grid_SUC02_SUC01_LPZ03_LPZ02.png)
@@ -14,7 +14,9 @@
   - [09_grid_DUO02_DUO01.png](./00_CAPTURAS_SELECCION_FLOW_ULTRA/09_grid_DUO02_DUO01.png)
   - [10_grid_DIAL06_DIAL05_DIAL04_DIAL03.png](./00_CAPTURAS_SELECCION_FLOW_ULTRA/10_grid_DIAL06_DIAL05_DIAL04_DIAL03.png)
   - [11_grid_DIAL02_DIAL01.png](./00_CAPTURAS_SELECCION_FLOW_ULTRA/11_grid_DIAL02_DIAL01.png)
-  - [12_grid_ALBA04_ALBA03_ALBA02_ALBA01.png](./00_CAPTURAS_SELECCION_FLOW_ULTRA/12_grid_ALBA04_ALBA03_ALBA02_ALBA01.png) *(nueva tanda `ALBA` PG-13)*
+  - [12_grid_ALBA04_ALBA03_ALBA02_ALBA01.png](./00_CAPTURAS_SELECCION_FLOW_ULTRA/12_grid_ALBA04_ALBA03_ALBA02_ALBA01.png) *(tanda `ALBA` PG-13)*
+  - [13_grid_FIX_DIAL04_DIAL03_DIAL02_DIAL01.png](./00_CAPTURAS_SELECCION_FLOW_ULTRA/13_grid_FIX_DIAL04_DIAL03_DIAL02_DIAL01.png) *(correcciones canónicas `FIX_DIAL_01–04`)*
+  - [14_grid_FIX_CAB08_CAB07.png](./00_CAPTURAS_SELECCION_FLOW_ULTRA/14_grid_FIX_CAB08_CAB07.png) *(correcciones canónicas `FIX_CAB_07–08`)*
 
 > **Estado de descarga:** **`27` clips de Google Flow ULTRA + `13` clips HD de YouTube (`40` escenas en disco = `120` MP4s empaquetados!)**. Faltan por descargar **`22` clips** (`CAB_03–CAB_08`, `DUO_01–DUO_06`, `DIAL_01–DIAL_06` y `ALBA_01–ALBA_04`, `0` créditos extra). Al guardarlos en [`05_EXTERIORES_FLOW_ULTRA_CAP1/`](../05_EXTERIORES_FLOW_ULTRA_CAP1/), ejecuta los ensambladores y `empaquetar_banco_rellenos_5_lineas.py` para completar **`62` escenas × `3` modos = `186` MP4s**.
 
@@ -97,7 +99,7 @@
 
 ## 6. ARCO DE CABALGATA — EL GRUPO ACHICÁNDOSE (`7 → 5 → 4 → 2 → 1` · Línea 03 / Flow ULTRA)
 
-Continuidad exacta de **Chelo Vargo** (cabello rubio rizado, camisa a rayas, chaleco de cuero, sombrero a la espalda, caballo negro) y **Diego Cruz** (cabello negro engominado, misma ropa, caballo alazán) con otros jinetes cerdos humanoides y audio ambiente nativo:
+Continuidad física **CORREGIDA Y GRABADA (`2026-12-21`)**: **Dr. Chelo Vargo** (**cabello negro** engominado con sienes plateadas en `1981`, orejas caídas/porcinas, hocico pronunciado) y **Diego «El Chato» Cruz** (**cabello café claro** ondulado/rizado, ojos claros, orejas puntiagudas) junto a otros jinetes cerdos humanoides:
 
 | Selección | Código | Tarjeta en Flow ULTRA | UUID / Archivo Destino | Estado | Nota Curatorial |
 | :---: | :--- | :--- | :--- | :--- | :--- |
@@ -107,8 +109,8 @@ Continuidad exacta de **Chelo Vargo** (cabello rubio rizado, camisa a rayas, cha
 | ⭐⭐⭐ | `CAB_04` | `Wild-boar riders galloping down …` | `708f0aec-b04d-4748-bdf4-439fe9ca2ec6` → `29_cab_04_duo_dron_alto.mp4` | En Flow (`0` créd.) | **10/10:** dron alto épico sobre sendero sinuoso revelando **solo 2 jinetes**. |
 | ⭐⭐⭐ | `CAB_05` | `Humanoid boar men riding horses` | `49447cda-fe41-4129-88d0-7923c20f7eda` → `30_cab_05_duo_perfil_lateral.mp4` | En Flow (`0` créd.) | **10/10:** perfil lateral dinámico al galope, continuidad exacta de ropa y caballos. |
 | ⭐⭐⭐ | `CAB_06` | `Wild-boar riders riding away` | `9f046f2e-bb1c-41fb-88c5-c91170a0c288` → `31_cab_06_duo_trasero_sol.mp4` | En Flow (`0` créd.) | **10/10:** tres cuartos trasero a contraluz naranja rumbo a la selva amazónica. |
-| ⭐⭐⭐ | `CAB_07` | `Boar riders parting on trail` | `3933724c-8a20-4868-a0dd-a74f47b6a23e` → `32_cab_07_separacion_dos_a_uno.mp4` | En Flow (`0` créd.) | **10/10:** bifurcación al alba; Diego se aleja y Chelo gira a mirarlo (**2 → 1**). |
-| ⭐⭐⭐ | `CAB_08` | `Wild-boar man riding horse` | `84709171-f6d6-499c-9c5e-93d0793e38ab` → `33_cab_08_solo_chelo_ocaso.mp4` | En Flow (`0` créd.) | **10/10:** **1 solo jinete** — Chelo en su caballo negro atravesando la sabana vacía. |
+| ⭐⭐⭐ | `CAB_07` | `Wild-boar riders parting at fork` (`FIX_CAB_07`) | `96ae283a-2c8d-4db2-ac0a-8133d26e04ec` → `32_cab_07_separacion_dos_a_uno.mp4` | En Flow (`0` créd.) | **10/10:** Diego (**café claro**) se aleja y **Chelo (cabello negro)** queda mirando (**2 → 1**). |
+| ⭐⭐⭐ | `CAB_08` | `Wild-boar man riding horse` (`FIX_CAB_08`) | `2b5d2fa7-c767-4f59-aea2-e39f84b1b960` → `33_cab_08_solo_chelo_ocaso.mp4` | En Flow (`0` créd.) | **10/10:** **1 solo jinete** — **Chelo (cabello negro)** en su caballo negro al ocaso. |
 
 ---
 
@@ -133,9 +135,9 @@ Biblia completa de diálogos: [`04_ESCENAS_CON_DIALOGO_ESPANOL_PERSONAJES_KUCHIU
 
 | Selección | Código | Tarjeta en Flow ULTRA | UUID / Archivo Destino | Estado | Nota Curatorial (`100%` Cerdos Humanoides) |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| ⭐⭐⭐ | `DIAL_01` | `Boar father and son talking` | `58751ff0-b1d0-4350-b5ee-c77a14621559` → `40_dial_01_balcon_1953_padre_hijo.mp4` | En Flow (`0` créd.) | **10/10:** balcón terracota/blanco de 1953, Don Maclovio y Chelo adolescente. |
-| ⭐⭐⭐ | `DIAL_02` | `Humanoid pigs discussing in study` | `25887589-b8f8-4f06-aa02-aee4a44b682c` → `41_dial_02_maestro_discipulo_1970.mp4` | En Flow (`0` créd.) | **10/10:** Dr. Zacarías con gafas/éter y Chelo 1970 en estudio colonial. |
-| ⭐⭐⭐ | `DIAL_03` | `Boar characters speaking by camp…` | `f6a82ea5-7f9b-427a-a397-f29d624ef1a8` → `42_dial_03_pacto_chelo_diego_1981.mp4` | En Flow (`0` créd.) | **10/10:** pacto junto al fuego entre Diego Cruz y Chelo con caballos atrás. |
-| ⭐⭐⭐ | `DIAL_04` | `Boar doctor and nurse talking` | `7e92d986-b760-4e95-b14a-88db1d12b45f` → `43_dial_04_hospital_trinidad_chelo_rosa.mp4` | En Flow (`0` créd.) | **10/10:** pasillo lluvioso de 1982, Enfermera Rosa con cofia y Dr. Chelo. |
+| ⭐⭐⭐ | `DIAL_01` | `Boars conversing on balcony` (`FIX_DIAL_01`) | `99928739-8a71-4dcb-b039-0e5e331db49e` → `40_dial_01_balcon_1953_padre_hijo.mp4` | En Flow (`0` créd.) | **10/10:** balcón terracota/blanco 1953, Don Maclovio y **Chelo adolescente (cabello negro)**. |
+| ⭐⭐⭐ | `DIAL_02` | `Pig professor speaking in study` (`FIX_DIAL_02`) | `4bd05471-64ad-48e4-a60d-4306300e0649` → `41_dial_02_maestro_discipulo_1970.mp4` | En Flow (`0` créd.) | **10/10:** Dr. Zacarías con gafas/éter y **Chelo 1970 (cabello negro)** en estudio colonial. |
+| ⭐⭐⭐ | `DIAL_03` | `Boars talking near campfire` (`FIX_DIAL_03`) | `b7134da0-94b8-47ad-a2d8-48401ac37013` → `42_dial_03_pacto_chelo_diego_1981.mp4` | En Flow (`0` créd.) | **10/10:** izq. Diego (**café claro**) / der. **Chelo (cabello negro)** junto al fuego. |
+| ⭐⭐⭐ | `DIAL_04` | `Pigs discussing surgery in hospital` (`FIX_DIAL_04`) | `5245a83c-cd8d-4cd5-b856-6e991bb1780f` → `43_dial_04_hospital_trinidad_chelo_rosa.mp4` | En Flow (`0` créd.) | **10/10:** pasillo húmedo 1982, **Dr. Chelo (cabello negro)** y Enf. Rosa con cofia. |
 | ⭐⭐⭐ | `DIAL_05` | `Boars performing surgery in hosp…` | `9ac0503f-00b1-40ac-a4c7-cbb0ca884911` → `44_dial_05_quirofano_1996_chelo_elmer.mp4` | En Flow (`0` créd.) | **10/10:** quirófano 1996 acero-azul, Dr. Chelo y Dr. Elmer Vargo (cero sangre). |
 | ⭐⭐⭐ | `DIAL_06` | `Boar patriarch addressing family…` | `085b386f-4680-47e9-90ce-d317a1c8c6b6` → `45_dial_06_prole_hijos_mesa_estancia.mp4` | En Flow (`0` créd.) | **10/10:** brindis con velas y faroles; patriarca e hijos 100% porcinos humanoides. |

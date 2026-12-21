@@ -344,10 +344,10 @@ def main() -> None:
         ("05_FASE2_DUO_SELVA_Y_ATARDECER", 2, "31_cab_06_duo_trasero_sol.mp4", YT_DIR / "13_dos_jinetes_selva_verde_rifles.mp4", 5.0, 0.0, 1.04, False, 0.45, "trot", False, "Fase 2 · Selva verde"),
         ("05_FASE2_DUO_SELVA_Y_ATARDECER", 2, "32_cab_07_separacion_dos_a_uno.mp4", YT_DIR / "05_dos_jinetes_contraluz_galope.mp4", 5.2, 0.0, 1.02, False, 0.46, "trot", True, "Fase 2 · Contraluz/Separación"),
         ("05_FASE2_DUO_SELVA_Y_ATARDECER", 2, "31_cab_06_duo_trasero_sol.mp4", YT_DIR / "12_dos_jinetes_atardecer_heroico.mp4", 4.6, 0.0, 1.02, False, 0.42, "trot", True, "Fase 2 · Atardecer heroico"),
-        # --- FASE 3: SOLO 1 JINETE — CHELO EN CABALLO NEGRO AL OCASO ---
-        ("06_FASE3_SOLO_CHELO_CABALLO_NEGRO", 3, "33_cab_08_solo_chelo_ocaso.mp4", YT_DIR / "11_jinete_caballo_negro_palmeras.mp4", 4.0, 0.0, 1.00, False, 0.44, "walk", True, "Fase 3 · Chelo solo (abierto)"),
-        ("06_FASE3_SOLO_CHELO_CABALLO_NEGRO", 3, "33_cab_08_solo_chelo_ocaso.mp4", YT_DIR / "11_jinete_caballo_negro_palmeras.mp4", 3.6, 0.25, 1.18, True, 0.36, "walk", True, "Fase 3 · Chelo solo (cerrado)"),
-        ("06_FASE3_SOLO_CHELO_CABALLO_NEGRO", 3, "33_cab_08_solo_chelo_ocaso.mp4", YT_DIR / "02_jinete_revolver_sol.mp4", 4.6, 0.0, 1.04, False, 0.40, "walk", True, "Fase 3 · Silueta final al sol"),
+        # --- FASE 3: SOLO 1 JINETE — DR. CHELO VARGO (cabello negro; no usar 11_jinete_caballo_negro que es Diego Cruz café claro) ---
+        ("06_FASE3_SOLO_CHELO_CABALLO_NEGRO", 3, "33_cab_08_solo_chelo_ocaso.mp4", YT_DIR / "02_jinete_revolver_sol.mp4", 4.0, 0.0, 1.02, False, 0.42, "walk", True, "Fase 3 · Silueta solitaria al sol"),
+        ("06_FASE3_SOLO_CHELO_CABALLO_NEGRO", 3, "33_cab_08_solo_chelo_ocaso.mp4", YT_DIR / "01_dr_chelo_quirofano.mp4", 3.2, 0.0, 1.06, False, 0.36, "walk", True, "Fase 3 · Dr. Chelo (cabello negro)"),
+        ("06_FASE3_SOLO_CHELO_CABALLO_NEGRO", 3, "33_cab_08_solo_chelo_ocaso.mp4", YT_DIR / "02_jinete_revolver_sol.mp4", 3.8, 0.2, 1.14, True, 0.38, "walk", True, "Fase 3 · Ocaso solitario final"),
     ]
 
     print("=== Montando Arco de Cabalgata: Grupo Achicándose (7 → 5 → 4 → 2 → 1) ===", flush=True)

@@ -162,8 +162,10 @@ def main() -> None:
         (FLOW_DIR / "19_ben_pista_avioneta_1996.mp4", 5.0, 0.0, None, "soft"),
         (FLOW_DIR / "23_ext_pro_ocho_herederos_beni_1996.mp4", 5.4, 0.0, None, "soft"),
         (FLOW_DIR / "25_ext_elm_dr_elmer_quirofano_1996.mp4", 5.2, 0.0, None, "shadow"),
-        # Cierre · Soledad & Pandemia 2020 (Anfitrión Noir)
-        (YT_DIR / "11_jinete_caballo_negro_palmeras.mp4", 2.0, 0.0, 2.05, "shadow"),
+        # Cierre · Soledad & Pandemia 2020 (Chelo cabello negro / silueta oscura, NO 11_jinete_caballo_negro que es Diego)
+        (FLOW_DIR / "33_cab_08_solo_chelo_ocaso.mp4", 5.0, 0.0, None, "shadow"),
+        (YT_DIR / "02_jinete_revolver_sol.mp4", 3.6, 0.0, None, "shadow"),
+        (YT_DIR / "01_dr_chelo_quirofano.mp4", 3.0, 0.0, None, "shadow"),
         (FLOW_DIR / "10_relleno_L5_pandemia_anfitrion_noir.mp4", 6.5, 0.0, None, "shadow"),
     ]
 

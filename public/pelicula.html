@@ -126,7 +126,7 @@
     </section>
 
     <section class="panel" id="retratos">
-      <h2>Galería Oficial · 8 Retratos Faciales 35mm Hiperrealistas</h2>
+      <h2 id="portraitsHeading">Galería Oficial · Retratos Faciales 35mm Hiperrealistas</h2>
       <p class="muted" style="margin-bottom:16px;">Close-up cinematográficos de piel humana, ojos humanos, hocico porcino y orejas puntiagudas coherentes con el metraje de la historia.</p>
       <div class="portraits-grid" id="portraitsGrid"></div>
     </section>
@@ -182,6 +182,8 @@
       selectVideo(0);
 
       const pGrid = document.getElementById('portraitsGrid');
+      const pHead = document.getElementById('portraitsHeading');
+      if (pHead) pHead.textContent = `Galería Oficial · ${data.portraits.length} Retratos Faciales 35mm Hiperrealistas`;
       data.portraits.forEach(p => {
         const card = document.createElement('article');
         card.className = 'p-card';

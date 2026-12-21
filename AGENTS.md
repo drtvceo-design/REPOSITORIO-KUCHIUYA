@@ -1,6 +1,6 @@
 # AGENTS.md — GOBERNANZA CREATIVA MULTIAGENTE, MULTICUENTA & MULTI-MODELO (`@flow-kuchiuyas-studio` · `kuchiuyas.com` · `Kuchi TV`)
 
-- **Última sincronización:** `2026-12-19` (`v2.8.2` · coordinado con Holding Eleusis Ícono S.A. `v1.5.0`)
+- **Última sincronización:** `2026-12-21` (`v2.9.1` · coordinado con Holding Eleusis Ícono S.A. `v1.5.0`)
 - **Estilo Visual Unificado:** `@flow-kuchiuyas-studio` (`35mm` anamórfico · Obsidiana `#0B080D` · Oro Barroco `#F2B84B` · Pergamino `#F8F1E4` · Carmesí `#A8202A` · Esmeralda `#2ED19E`)
 - **Galería Central de Estudio (1 Clic):** `/Users/kuchimac/Desktop/kuchiuyas.com/00_GALERIA_FOTOS_Y_VIDEOS/00_ABRIR_GALERIA_VISUAL.html` (`./kuchiuyas_workspace.sh galeria`)
 - **Workspace Maestro Creativo:** `/Users/kuchimac/Desktop/kuchiuyas.com/KUCHIUYAS_KUCHITV_MASTER_MULTICUENTA_MULTIAGENTE.code-workspace`
@@ -12,6 +12,7 @@
 
 ## 2. Canon de Personajes (Reserva para la Historia), Serie-Película MUSA y Kuchi TV
 - **6 Estirpes Canónicas en los 10 Continentes de Ariplantéater (`PLANETA TIERRA`):** *Kuchiuyas* (`16`), *Por-Suinus* (`11`), *Jabanchos* (`8`), *Tujskarij* (`7`), *Dijous / Dujminios* (`6`) y *Pukakuchis* (`6`) -> **`54` fichas de personajes en reserva narrativa**, `100` personajes históricos con anagramas matemáticos exactos, `90` albures finos no explícitos y `34` voces humanas naturales (`-16 LUFS`).
+- **Canon Físico Inmutable de Protagonistas (`2026-12-21` — PROHIBIDO INVERTIR):** **Dr. Chelo Vargo Vergoglio (`KUCHIUYA-NFT-033`)** es de **cabello negro** (oscuro engominado con sienes plateadas en `1981`, canoso en `1996–2020`), ojos oscuros/avellana, hocico porcino pronunciado y orejas caídas/porcinas. **Diego «El Chato» Cruz (`KUCHIUYA-NFT-053`)** es de **cabello café claro** (ondulado/rizado), ojos claros expresivos, hocico porcino y orejas puntiagudas (referencia: `diego_cruz_referencia_facial_35mm.jpg`).
 - **Estudio MUSA (`agente-musa-creatividad-kuchiuya`, voz `Vindemiatrix`):** Dirige las `6` Mesas del **Capítulo 1 / Piloto `55 min` (*El Anestesiólogo: La Máscara de Éter y el Río Rojo*)** en `La menor · 85.5 BPM`, `4` sets análogos de Bolivia en Sudachonia y `9` secuencias dron.
 - **Kuchi TV (`kuchiuyas.com/kuchitv` & `facebook.com/kuchiuya/`, `55.5K+`) & `6` Playlists YouTube `@KUCHIUYA` (`UC9gM7kV8JNR4As6a_ifoY1A`):** Conducción satírica de **Dr. Agapito Vélez Ovando**, **Gral. Aquiles Baeza Parada** y **Dr. Aquiles Castro Vergara**, más cápsulas de comedia (*Duelo en la Oficina: Jefe y Secretaria* `16:9` y `Reel 9:16`), Jukebox musical (`8` pistas) y Podcast (`7` episodios).
 

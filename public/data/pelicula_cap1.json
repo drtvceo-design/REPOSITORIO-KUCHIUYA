@@ -46,7 +46,7 @@
       "role": "Protagonista · «El Patrón / Dr. Mortis»",
       "era": "Beni · 1981",
       "image_url": "/media/pelicula/retratos/01_dr_chelo_vargo_1981_closeup.jpg",
-      "bio": "Jabancho de cuna sucrense que sobrevivió al asedio de 1953 y se convirtió en leyenda médica y territorial en la pampa del Beni."
+      "bio": "Jabancho de cuna sucrense (**cabello negro con sienes plateadas**, orejas caídas/porcinas y hocico pronunciado) que sobrevivió al asedio de 1953 y se convirtió en leyenda médica y territorial en el Beni."
     },
     {
       "id": "diego-1981",
@@ -54,7 +54,7 @@
       "role": "Aliado Fiel · Cuatrero de Mocoví",
       "era": "Mocoví · 1981",
       "image_url": "/media/pelicula/retratos/02_diego_cruz_el_chato_1981_closeup.jpg",
-      "bio": "Kuchiuya nacido junto al río Mamoré. Pragmático y leal: «los políticos mienten por vicio; el cuatrero miente solo por necesidad»."
+      "bio": "Kuchiuya nacido junto al río Mamoré (**cabello café claro ondulado**, ojos claros y orejas puntiagudas). Pragmático y leal: «los políticos mienten por vicio; el cuatrero miente solo por necesidad»."
     },
     {
       "id": "maclovio-1953",
@@ -103,6 +103,54 @@
       "era": "Penumbra · 2020",
       "image_url": "/media/pelicula/retratos/08_anfitrion_misterioso_noir_closeup.jpg",
       "bio": "Testigo invisible cuya verdadera identidad se revela paso a paso entre gotas de lluvia, recuerdos y sombras."
+    },
+    {
+      "id": "chelo-mansion-1981",
+      "name": "Dr. Chelo Vargo · Madrugada en Trinidad",
+      "role": "Mansión Vargo · Bajo el Mosquitero",
+      "era": "Trinidad · 1981",
+      "image_url": "/media/pelicula/retratos/09_chelo_vargo_1981_mansion_trinidad_mosquitero.jpg",
+      "bio": "Sofocante madrugada de 1981 bajo la pirámide de tul: cabello negro con sienes plateadas, piel curtida por el sudor tropical justo antes de los golpes en la puerta."
+    },
+    {
+      "id": "marcial-fabricano",
+      "name": "Marcial Fabricano Torogil",
+      "role": "Líder de las Tierras Bajas (Ficción Ariplantéater)",
+      "era": "Beni · 1981–1996",
+      "image_url": "/media/pelicula/retratos/10_marcial_fabricano_torogil.jpg",
+      "bio": "Personaje ficticio satírico del universo Ariplantéater que encarna la resistencia ancestral del monte frente a la expansión territorial."
+    },
+    {
+      "id": "latino-oriente-1981",
+      "name": "Elenco · Criollo del Oriente",
+      "role": "Kuchiuya Latino (Camisa Desabrochada)",
+      "era": "Trinidad · 1981",
+      "image_url": "/media/pelicula/retratos/11_latino_camisa_desabrochada.jpg",
+      "bio": "Retrato realista de piel trigueña, hocico y orejas porcinas en la humedad vespertina de las calles coloniales benianas."
+    },
+    {
+      "id": "indigena-tierras-bajas",
+      "name": "Elenco · Indígena de Tierras Bajas",
+      "role": "Guardián del Mamoré",
+      "era": "Beni · 1981",
+      "image_url": "/media/pelicula/retratos/12_indigena_tierras_bajas.jpg",
+      "bio": "Fisonomía morena amazónica integrada con hocico porcino y orejas puntiagudas bajo la luz filtrada de las palmeras."
+    },
+    {
+      "id": "mujer-mestiza-oriente",
+      "name": "Elenco · Mujer Mestiza del Oriente",
+      "role": "Sociedad Colonial Beniana",
+      "era": "Beni · 1981",
+      "image_url": "/media/pelicula/retratos/13_mujer_mestiza_oriente.jpg",
+      "bio": "Piel trigueña luminosa, mirada cálida y rasgos porcinos sutiles en la galería sombreada de la casona."
+    },
+    {
+      "id": "militar-ejercito-verde",
+      "name": "Elenco · Oficial del Ejército",
+      "role": "Uniforme Verde Olivo (1980–1981)",
+      "era": "La Paz · 1980",
+      "image_url": "/media/pelicula/retratos/14_militar_ejercito_verde_1980.jpg",
+      "bio": "Tensión de época en la plaza colonial envuelta en neblina; uniforme verde olivo sin alusiones a personas reales vivas."
     }
   ],
   "timeline": [
