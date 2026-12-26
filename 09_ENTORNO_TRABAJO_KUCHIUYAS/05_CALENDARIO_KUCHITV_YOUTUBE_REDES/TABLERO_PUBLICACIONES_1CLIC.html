@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Tablero de Publicaciones 1-Clic · Kuchi TV &amp; @KUCHIUYA</title>
   <style>
-    :root { --bg:#0B080D; --card:#15101A; --gold:#F2B84B; --cream:#F8F1E4; --jade:#2ED19E; --muted:#CBBFA8; --border:rgba(242,184,75,0.25); }
+    :root { --bg:#0B080D; --card:#15101A; --card-hi:#1E1426; --gold:#F2B84B; --cream:#F8F1E4; --jade:#2ED19E; --crimson:#E04F5F; --muted:#CBBFA8; --border:rgba(242,184,75,0.25); }
     * { box-sizing:border-box; margin:0; padding:0; }
     body { background:radial-gradient(circle at top right,#23152C,var(--bg) 55%); color:var(--cream); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; padding:24px 18px 60px; line-height:1.55; }
     .wrap { max-width:1180px; margin:0 auto; }
@@ -16,13 +16,16 @@
     .btn:hover { border-color:var(--gold); }
     .btn-gold { background:var(--gold); color:#120D06; border-color:transparent; }
     .btn-jade { background:var(--jade); color:#051610; border-color:transparent; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(350px,1fr)); gap:16px; }
+    .btn-crimson { background:var(--crimson); color:#fff; border-color:transparent; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(360px,1fr)); gap:16px; }
     .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px; display:flex; flex-direction:column; gap:10px; }
+    .card.featured { background:var(--card-hi); border:2px solid var(--gold); box-shadow:0 10px 28px rgba(0,0,0,0.45); }
     .tag { display:inline-block; font-size:0.72rem; font-weight:700; padding:3px 9px; border-radius:999px; background:rgba(46,209,158,0.14); color:var(--jade); width:fit-content; }
+    .tag.urgent { background:rgba(242,184,75,0.2); color:var(--gold); }
     .card h2 { font-size:1.05rem; color:var(--gold); }
-    .copy-box { background:#09070B; border:1px solid rgba(255,255,255,0.1); border-radius:10px; padding:12px; font-size:0.86rem; white-space:pre-wrap; color:var(--cream); }
-    .comment-box { background:rgba(242,184,75,0.06); border:1px dashed var(--border); border-radius:10px; padding:10px; font-size:0.82rem; white-space:pre-wrap; color:var(--muted); }
-    .actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:auto; }
+    .copy-box { background:#09070B; border:1px solid rgba(255,255,255,0.1); border-radius:10px; padding:12px; font-size:0.84rem; white-space:pre-wrap; color:var(--cream); max-height:280px; overflow-y:auto; }
+    .comment-box { background:rgba(242,184,75,0.06); border:1px dashed var(--border); border-radius:10px; padding:10px; font-size:0.81rem; white-space:pre-wrap; color:var(--muted); }
+    .actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:auto; padding-top:4px; }
     .asset { font-family:monospace; font-size:0.75rem; color:var(--muted); word-break:break-all; }
   </style>
 </head>
@@ -30,20 +33,52 @@
   <div class="wrap">
     <header>
       <div>
-        <h1>📣 Tablero Maestro 1-Clic · Kuchi TV (10 Videos · 10 Pistas · 8 Podcasts)</h1>
-        <p class="sub">Copia en 1 clic sin texto crudo de IA ni enlaces en el cuerpo de Facebook (enlaces en el 1er comentario para máximo alcance).</p>
+        <h1>📣 Tablero Maestro 1-Clic · Kuchi TV &amp; YouTube @KUCHIUYA</h1>
+        <p class="sub">Edición lista en 1 clic para YouTube Studio (<code>4lPEMRp8w8o</code>) y publicación nativa en Facebook Kuchi TV (sin enlaces en el cuerpo para máximo alcance).</p>
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <a class="btn btn-crimson" href="https://studio.youtube.com/video/4lPEMRp8w8o/edit" target="_blank">✏️ Editar Video 4lPEMRp8w8o (YouTube)</a>
         <a class="btn btn-gold" href="https://www.facebook.com/kuchiuya/" target="_blank">📘 Abrir Facebook Kuchi TV</a>
-        <a class="btn btn-jade" href="https://studio.youtube.com/channel/UC9gM7kV8JNR4As6a_ifoY1A" target="_blank">▶ YouTube Studio</a>
-        <a class="btn" href="https://kuchiuyas.com/kuchitv" target="_blank">🌐 Ver Hub en Vivo</a>
-        <a class="btn" href="../PANEL_AREA_TRABAJO_LOS_KUCHIUYAS.html">← Panel Área de Trabajo</a>
+        <a class="btn btn-jade" href="http://127.0.0.1:8790" target="_blank">🎛️ Control Remoto :8790</a>
+        <a class="btn" href="https://www.youtube.com/watch?v=4lPEMRp8w8o" target="_blank">▶ Ver Video 4lPEMRp8w8o</a>
       </div>
     </header>
     <div class="grid" id="postsGrid"></div>
   </div>
   <script>
     const POSTS = [
+      {
+        featured: true,
+        net: "YOUTUBE STUDIO · EDICIÓN DIRECTA (ID: 4lPEMRp8w8o)",
+        title: "★ #YT-01 · Editar Publicación en YouTube: «CORRUPCIÓN EN LA CAJA NACIONAL | Justicia de Papel»",
+        asset: "Miniatura: /Users/kuchimac/Mi unidad/SUNO/00_VIDEOCLIP_CAJA_NACIONAL_CINE_REALISTA/03_VIDEOCLIP_FINAL/MINIATURA_YOUTUBE_FACEBOOK_16x9.jpg | Video v3.0: Caja_Nacional_Cine_Realista_16x9.mp4",
+        ytTitle: "CORRUPCIÓN EN LA CAJA NACIONAL | Justicia de Papel y la Verdad Material (Videoclip Oficial)",
+        ytTags: "Caja Nacional, Justicia de Papel, Verdad Material, Corrupcion en la Caja Nacional, Rock Sinfonico Espanol, Opera Rock Bolivia, Sucre Bolivia, Defensa Ciudadana, Debido Proceso, Los Kuchiuyas, Kuchi TV, Musica Protesta Bolivia, Balada Rock Epica, Videoclip Oficial 2026",
+        link: "https://studio.youtube.com/video/4lPEMRp8w8o/edit",
+        linkLabel: "✏️ Abrir YouTube Studio",
+        body: "Cuando un sello faltante o una simple fotocopia pesan más que la libertad y la dignidad humana, el ritualismo burocrático se convierte en una condena anticipada.\n\n«Justicia de Papel · La Verdad Material» es una ópera-rock sinfónica filmada en estética cinematográfica realista entre la lluvia, los pasillos cerrados, los estrados y el amanecer sobre la arquitectura colonial y neoclásica de Sucre, Bolivia. Un clamor artístico y ciudadano frente al abuso institucional, la indefensión y el triunfo final de la Verdad Material.\n\nCAPÍTULOS DEL VIDEOCLIP:\n00:00 Obertura Acústica y Tormenta sobre la Ciudad Blanca\n00:28 Verso I · El Asedio en la Penumbra Institucional\n00:51 Verso II · Sombra del Estrado y Libertad Quebrada\n01:16 Puente Dramático · La Prueba Intocada en el Papel\n02:00 Estribillo I · ¡Ay, Justicia de Papel!\n02:38 Acto de Prisión · Privado de Luz y Aire\n03:20 Indefensión tras la Ventanilla Cerrada\n03:55 El Quiebre Dorado · Despierta la Verdad Material\n04:41 Solo Eléctrico y Clamor Sinfónico en Sucre\n04:59 Estribillo II · El Rito frente a la Verdad\n05:34 Clímax Final · Se Rompen las Cadenas y Triunfa el Honor\n\nCANALES OFICIALES Y MÚSICA:\n• Hub Musical y Audiovisual Kuchi TV: https://kuchiuyas.com/kuchitv\n• Facebook Kuchi TV (55.5K+): https://www.facebook.com/kuchiuya/\n• Suscríbete en YouTube @KUCHIUYA: https://www.youtube.com/@KUCHIUYA\n• Podcast Oficial RSS: https://kuchiuyas.com/podcast.xml\n\nTu voz también cuenta: comparte en los comentarios si alguna vez enfrentaste el muro de la burocracia o de una justicia reducida a trámites y sellos.\n\n#JusticiaDePapel #VerdadMaterial #SucreBolivia #DefensaCiudadana",
+        comment: "Título (91 car.): CORRUPCIÓN EN LA CAJA NACIONAL | Justicia de Papel y la Verdad Material (Videoclip Oficial)\nPlaylist: KUCHIROCK (PLpC8WYJbj_uJvNwsXrCEm2Xm1b9Tif4uW) | Categoría: Música | No es contenido para niños"
+      },
+      {
+        featured: true,
+        net: "FACEBOOK KUCHI TV (55.5K+) · VIDEO NATIVO 16:9",
+        title: "★ #FB-01 · Publicación en Facebook: «Justicia de Papel · La Verdad Material» (06:24)",
+        asset: "/Users/kuchimac/Mi unidad/SUNO/00_VIDEOCLIP_CAJA_NACIONAL_CINE_REALISTA/03_VIDEOCLIP_FINAL/Caja_Nacional_Cine_Realista_16x9.mp4 (444.44 MB v3.0) + MINIATURA_YOUTUBE_FACEBOOK_16x9.jpg",
+        link: "https://www.facebook.com/kuchiuya/",
+        linkLabel: "📘 Abrir Facebook Kuchi TV",
+        body: "⚖️🌧️ «¡Ay, justicia de papel, que mi vida destrozó! Por faltar un simple sello, mi calvario comenzó...»\n\nEstrenamos el videoclip cinematográfico completo (06:24) de nuestra ópera-rock sinfónica ambientada bajo la lluvia, las ventanillas cerradas y el alba de Sucre: una historia sobre lo que ocurre cuando la burocracia y el ritualismo aplastan la libertad, hasta que despierta la Verdad Material.\n\nSúbele el volumen con audífonos y mira el giro completo a partir del minuto 02:00 y 03:55.\n\n¿Alguna vez sentiste que en una institución pesaba más un sello o una fotocopia que la verdad real? Te leemos en los comentarios 👇",
+        comment: "▶ Míralo en Full HD 1080p con capítulos en YouTube (@KUCHIUYA): https://www.youtube.com/watch?v=4lPEMRp8w8o\n🎵 Escucha nuestro Jukebox completo y Podcast en vivo: https://kuchiuyas.com/kuchitv"
+      },
+      {
+        featured: true,
+        net: "FACEBOOK REELS & YOUTUBE SHORTS · HOOK 9:16",
+        title: "★ #REEL-01 · Reel / Short Vertical (0:59): «Despierta la Verdad Material»",
+        asset: "/Users/kuchimac/Mi unidad/SUNO/00_VIDEOCLIP_CAJA_NACIONAL_CINE_REALISTA/03_VIDEOCLIP_FINAL/Caja_Nacional_Cine_Realista_HOOK_9x16.mp4 (79.19 MB)",
+        link: "https://www.facebook.com/kuchiuya/",
+        linkLabel: "📱 Subir Reel en Facebook",
+        body: "⚡⚖️ Cuando caen las cadenas de la justicia de papel y despierta la Verdad Material sobre los cielos de Sucre.\n\nEscucha el clímax sinfónico de 59 segundos con audífonos 🎸🔥\n\n¿Verdad real o puro trámite de ventanilla? Comenta abajo 👇",
+        comment: "🎬 Videoclip completo (06:24) disponible en YouTube: https://www.youtube.com/watch?v=4lPEMRp8w8o"
+      },
       {
         net: "FACEBOOK KUCHI TV · ESTRENO VIDEOCLIP 16:9",
         title: "#00A · Videoclip Oficial (3:38): «El Escándalo — La Secretaria Resuelve»",
@@ -152,21 +187,24 @@
     }
 
     document.getElementById('postsGrid').innerHTML = POSTS.map((p, i) => `
-      <article class="card">
-        <span class="tag">${p.net}</span>
+      <article class="card ${p.featured ? 'featured' : ''}">
+        <span class="tag ${p.featured ? 'urgent' : ''}">${p.net}</span>
         <h2>${p.title}</h2>
         <div class="asset">Archivo: ${p.asset}</div>
         <div class="copy-box" id="b-${i}"></div>
         ${p.comment ? `<div class="comment-box" id="c-${i}"></div>` : ''}
         <div class="actions">
-          <button type="button" class="btn btn-gold" onclick="cp(POSTS[${i}].body, this)">📋 Copiar Copy</button>
-          ${p.comment ? `<button type="button" class="btn btn-jade" onclick="cp(POSTS[${i}].comment, this)">💬 Copiar 1er Comentario</button>` : ''}
+          ${p.ytTitle ? `<button type="button" class="btn btn-crimson" onclick="cp(POSTS[${i}].ytTitle, this)">📋 Copiar Título</button>` : ''}
+          <button type="button" class="btn btn-gold" onclick="cp(POSTS[${i}].body, this)">${p.ytTitle ? '📋 Copiar Descripción + Capítulos' : '📋 Copiar Copy'}</button>
+          ${p.ytTags ? `<button type="button" class="btn" onclick="cp(POSTS[${i}].ytTags, this)">🏷️ Copiar Etiquetas</button>` : ''}
+          ${p.comment && !p.ytTitle ? `<button type="button" class="btn btn-jade" onclick="cp(POSTS[${i}].comment, this)">💬 Copiar 1er Comentario</button>` : ''}
+          ${p.link ? `<a class="btn btn-jade" href="${p.link}" target="_blank">${p.linkLabel || 'Abrir'}</a>` : ''}
         </div>
       </article>
     `).join('');
     POSTS.forEach((p, i) => {
       document.getElementById('b-' + i).textContent = p.body;
-      if (p.comment) document.getElementById('c-' + i).textContent = "1er comentario / notas:\n" + p.comment;
+      if (p.comment) document.getElementById('c-' + i).textContent = (p.ytTitle ? "Ficha YouTube Studio:\n" : "1er comentario / notas:\n") + p.comment;
     });
   </script>
 </body>

@@ -1,5 +1,5 @@
 # 🎼 MAPA MAESTRO DE INSTRUMENTOS, NOTAS Y STEMS · LOS KUCHIUYAS
-**Generado por `conector_instrumentos_notas_music.py`:** `2026-12-21 16:31` (`$0` API · `@flow-kuchiuyas-studio`)
+**Generado por `conector_instrumentos_notas_music.py`:** `2026-12-23 10:21` (`$0` API · `@flow-kuchiuyas-studio`)
 
 ## 1. Reloj Armonico del Piloto (*El Anestesiologo · 55 min*)
 - **Tonalidad Madre:** `La menor` (`A minor` — escala natural: `A, B, C, D, E, F, G`; armonica con sensible `G#` en cadencias `E7`).
@@ -28,6 +28,7 @@
 ## 4. Himnos y Pistas Publicadas en Jukebox (`public/data/tracks.json`)
 | ID | Titulo | Tempo | Duracion |
 | :--- | :--- | :---: | :---: |
+| `el-pulso-del-valor` | Mi Propia Ley · El Pulso del Valor | `105 BPM` | `3:00` |
 | `el-escandalo-la-secretaria-resuelve` | El Escándalo · La Secretaria Resuelve | `134 BPM` | `3:40` |
 | `el-anestesiologo-elegia-clasica-orquestal` | El Anestesiólogo · Elegía de Sombras (Versión Instrumental Clásica Orquestal) | `85 BPM` | `2:07` |
 | `el-anestesiologo-tema-cinematico` | El Anestesiólogo · Tema Cinematográfico Vocal (Studio Mid/Side Master) | `85.5 BPM` | `3:19` |
@@ -62,7 +63,15 @@
 | `08_MUSA_INFORME_COMPLETO_ECOSISTEMA_Y_LINEAS_PARALELAS_18DIC2026.mp3` | LISTO | `5.75 MB` |
 | `09_MUSA_OPINION_ANFITRION_TRAILER_CORTO_Y_CAP1.mp3` | LISTO | `2.56 MB` |
 
-## 6. Perfil Oficial Google Flow Music & Servidor Local `flow-music-mcp v1.5.0`
+## 6. Motor Musical Principal: Suno AI (`https://suno.com/@drtapiavargas` · `ELEUSIS RADIO`) → Google
+- **Perfil Oficial Suno (Motor Principal):** [https://suno.com/@drtapiavargas](https://suno.com/@drtapiavargas) (`ELEUSIS RADIO`)
+- **Flujo Oficial:** La música se crea en **Suno AI (`@drtapiavargas`)**, se masteriza localmente con `ffmpeg` (`$0`) y se transfiere a **Google Flow ULTRA / Veo 3.1**, **Google Drive Hub**, **NotebookLM** y **`kuchiuyas.com`**.
+- **Catálogo Sincronizado (Conector 8):** `09_ENTORNO_TRABAJO_KUCHIUYAS/02_INSTRUMENTOS_Y_PARTITURAS/CATALOGO_SUNO_DRTAPIAVARGAS.md`
+- **Puente Suno → Google:** `scripts/suno_a_google_bridge.py` (`./kuchiuyas_workspace.sh suno-google`)
+- **Bandeja de Entrada Local:** `09_ENTORNO_TRABAJO_KUCHIUYAS/02_INSTRUMENTOS_Y_PARTITURAS/suno_inbox/`
+- **Perfil y Presets Suno v5:** `/Users/kuchimac/Desktop/kuchiuyas.com/plugins/flow-kuchiuyas-studio-workspace/PERFIL_SUNO_KUCHIUYAS.md` (`LISTO`) · Config: `/Users/kuchimac/Desktop/kuchiuyas.com/09_ENTORNO_TRABAJO_KUCHIUYAS/02_INSTRUMENTOS_Y_PARTITURAS/suno_config.json` (`LISTO`)
+
+## 7. Perfil Auxiliar Google Flow Music & Servidor Local `flow-music-mcp v1.5.0`
 - **Binario MCP Local:** `/Users/kuchimac/herramientas-mcp/flow-music-mcp/target/release/flow-music-mcp` (`ACTIVO`)
 - **Perfil Chrome Aislado y Descargas:** `/Users/kuchimac/.flow-music-mcp` (`downloads/`)
 - **Plantilla Oficial Producer & Flujos (`/prologo`, `/sucre1953`, `/beni1981`, `/mocovi1996`, `/jukebox`):** `/Users/kuchimac/Desktop/kuchiuyas.com/plugins/flow-kuchiuyas-studio-workspace/PERFIL_FLOW_MUSIC_KUCHIUYAS.md` (`LISTO`)

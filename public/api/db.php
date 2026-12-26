@@ -158,6 +158,21 @@ function get_db(): PDO
         );
     ');
 
+    $pdo->exec('
+        CREATE TABLE IF NOT EXISTS vip_music_requests (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            vip_alias TEXT NOT NULL,
+            song_title TEXT NOT NULL,
+            genre_route TEXT NOT NULL,
+            style_prompt TEXT NOT NULL,
+            lyrics_or_idea TEXT NOT NULL,
+            suno_song_url TEXT NOT NULL DEFAULT "",
+            status TEXT NOT NULL DEFAULT "pendiente",
+            ip_hash TEXT NOT NULL DEFAULT "",
+            created_at TEXT NOT NULL
+        );
+    ');
+
     seed_initial_data($pdo);
     return $pdo;
 }

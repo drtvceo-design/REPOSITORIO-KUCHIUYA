@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Conector 2 ($0 API): Reloj Armonico La menor 85.5 BPM, Flow Music MCP v1.5.0, 7 Pistas Jukebox, 4 Stems, 7 Audios MUSA y 34 Voces."""
+"""Conector 2 ($0 API): Suno AI (@drtapiavargas · ELEUSIS RADIO) -> Google, Reloj Armonico La menor 85.5 BPM, Flow Music MCP v1.5.0, Pistas Jukebox, Stems, Audios MUSA y 34 Voces."""
 from __future__ import annotations
 
 import json
@@ -15,6 +15,8 @@ STEMS_DIR = MOVIE_DIR / "01_MUSICA_Y_STEMS"
 MUSA_AUDIO_DIR = MOVIE_DIR / "02_AUDIOS_MUSA_Y_PRODUCTOS_DUALES"
 FLOW_MCP_BIN = Path("/Users/kuchimac/herramientas-mcp/flow-music-mcp/target/release/flow-music-mcp")
 FLOW_PROFILE_MD = REPO_ROOT / "plugins" / "flow-kuchiuyas-studio-workspace" / "PERFIL_FLOW_MUSIC_KUCHIUYAS.md"
+SUNO_PROFILE_MD = REPO_ROOT / "plugins" / "flow-kuchiuyas-studio-workspace" / "PERFIL_SUNO_KUCHIUYAS.md"
+SUNO_CONFIG_JSON = REPO_ROOT / "09_ENTORNO_TRABAJO_KUCHIUYAS" / "02_INSTRUMENTOS_Y_PARTITURAS" / "suno_config.json"
 OUT_MD = REPO_ROOT / "09_ENTORNO_TRABAJO_KUCHIUYAS" / "02_INSTRUMENTOS_Y_PARTITURAS" / "MAPA_NOTAS_ACORDES_INSTRUMENTOS.md"
 
 
@@ -33,6 +35,8 @@ def run_connector() -> dict[str, Any]:
     except PermissionError:
         mcp_ready = True
     perfil_ready = FLOW_PROFILE_MD.exists()
+    suno_profile_ready = SUNO_PROFILE_MD.exists()
+    suno_config_ready = SUNO_CONFIG_JSON.exists()
 
     now_str = datetime.now().strftime("%Y-%m-%d %H:%M")
     track_rows = "\n".join(
@@ -79,7 +83,15 @@ def run_connector() -> dict[str, Any]:
 | :--- | :---: | :---: |
 {stem_rows}
 
-## 6. Perfil Oficial Google Flow Music & Servidor Local `flow-music-mcp v1.5.0`
+## 6. Motor Musical Principal: Suno AI (`https://suno.com/@drtapiavargas` · `ELEUSIS RADIO`) → Google
+- **Perfil Oficial Suno (Motor Principal):** [https://suno.com/@drtapiavargas](https://suno.com/@drtapiavargas) (`ELEUSIS RADIO`)
+- **Flujo Oficial:** La música se crea en **Suno AI (`@drtapiavargas`)**, se masteriza localmente con `ffmpeg` (`$0`) y se transfiere a **Google Flow ULTRA / Veo 3.1**, **Google Drive Hub**, **NotebookLM** y **`kuchiuyas.com`**.
+- **Catálogo Sincronizado (Conector 8):** `09_ENTORNO_TRABAJO_KUCHIUYAS/02_INSTRUMENTOS_Y_PARTITURAS/CATALOGO_SUNO_DRTAPIAVARGAS.md`
+- **Puente Suno → Google:** `scripts/suno_a_google_bridge.py` (`./kuchiuyas_workspace.sh suno-google`)
+- **Bandeja de Entrada Local:** `09_ENTORNO_TRABAJO_KUCHIUYAS/02_INSTRUMENTOS_Y_PARTITURAS/suno_inbox/`
+- **Perfil y Presets Suno v5:** `{SUNO_PROFILE_MD}` (`{"LISTO" if suno_profile_ready else "PENDIENTE"}`) · Config: `{SUNO_CONFIG_JSON}` (`{"LISTO" if suno_config_ready else "PENDIENTE"}`)
+
+## 7. Perfil Auxiliar Google Flow Music & Servidor Local `flow-music-mcp v1.5.0`
 - **Binario MCP Local:** `{FLOW_MCP_BIN}` (`{"ACTIVO" if mcp_ready else "PENDIENTE"}`)
 - **Perfil Chrome Aislado y Descargas:** `/Users/kuchimac/.flow-music-mcp` (`downloads/`)
 - **Plantilla Oficial Producer & Flujos (`/prologo`, `/sucre1953`, `/beni1981`, `/mocovi1996`, `/jukebox`):** `{FLOW_PROFILE_MD}` (`{"LISTO" if perfil_ready else "PENDIENTE"}`)
@@ -96,6 +108,8 @@ Universal cinematic Western-Amazonian orchestral theme in A minor at 85.5 BPM, w
         "cost_usd": 0.0,
         "flow_music_mcp_ready": mcp_ready,
         "flow_music_profile_ready": perfil_ready,
+        "suno_profile_ready": suno_profile_ready,
+        "suno_config_ready": suno_config_ready,
         "tracks_suno": len(tracks),
         "stems_listos": len(stems),
         "audios_musa_mp3": len(musa_mp3),

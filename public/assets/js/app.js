@@ -191,7 +191,7 @@
 
       const [nfts, tracks, videos, podcasts, socialSync, albures, historia, filosofia, multichain, governance, i18n] = await Promise.all([
         fetchJson('/data/nfts.json?v=20261215v2'),
-        fetchJson('/data/tracks.json?v=20261218v1'),
+        fetchJson('/data/tracks.json?v=20261222v1'),
         fetchJson('/data/videos.json?v=20261218v1').catch(() => []),
         fetchJson('/data/podcasts.json?v=20261218v1').catch(() => []),
         fetchJson('/api/social_sync.php').catch(() => null),

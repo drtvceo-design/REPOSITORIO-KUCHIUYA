@@ -1,5 +1,21 @@
 [
   {
+    "id": "justicia-de-papel-la-verdad-material",
+    "title": "Justicia de Papel · La Verdad Material",
+    "subtitle": "Ópera-Rock Sinfónica · Sucre, Bolivia · Master EBU R128 -14 LUFS",
+    "bpm": "92 BPM",
+    "duration": "6:24",
+    "audio_url": "/media/audio/justicia-de-papel-la-verdad-material.mp3"
+  },
+  {
+    "id": "el-pulso-del-valor",
+    "title": "Mi Propia Ley · El Pulso del Valor",
+    "subtitle": "Himno Mariachi Sinfónico Universal · Master EBU R128 -14 LUFS",
+    "bpm": "105 BPM",
+    "duration": "3:00",
+    "audio_url": "/media/audio/el-pulso-del-valor.mp3"
+  },
+  {
     "id": "el-escandalo-la-secretaria-resuelve",
     "title": "El Escándalo · La Secretaria Resuelve",
     "subtitle": "Merengue-Salsa Sinfónico de Comedia · Flow Music (Lyria 4)",

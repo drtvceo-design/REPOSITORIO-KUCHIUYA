@@ -1,0 +1,288 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2026-12-22",
+  "judicial_firewall": "ACTIVE_ZERO_MIX",
+  "profile": {
+    "handle": "drtapiavargas",
+    "display_name": "ELEUSIS RADIO",
+    "user_id": "8befce57-14df-44fd-a973-18fcd93c763c",
+    "profile_url": "https://suno.com/@drtapiavargas",
+    "create_url": "https://suno.com/create",
+    "labs_url": "https://suno.com/labs",
+    "hooks_url": "https://suno.com/me/hooks",
+    "hooks_create_url": "https://suno.com/hooks/create",
+    "albums_url": "https://suno.com/me/albums",
+    "studio_url": "https://suno.com/studio",
+    "plan_status": "Pro (verified 2026-12-22: 2,180 credits remaining, v6.1, Labs & Hooks enabled)",
+    "active_model": "v6.1 (Pro)",
+    "suno_studio_access": "preview_only_requires_premier_for_edit_export_midi_advanced_stems",
+    "premier_reference_price": "$24 USD/mes (anual, incluye Studio + MIDI + Advanced Stems + 10,000 créditos/mes + 60 descargas/mes)",
+    "bio": "Estudio musical multigénero de Los Kuchiuyas & Ariplantéater (Sudachonia) · ELEUSIS RADIO. Rock-ópera sinfónica, orquestal (El Anestesiólogo), cumbia-sátira, ska latino, corridos épicos y bolero noir concebidos para cine 35mm y Kuchi TV. kuchiuyas.com | youtube.com/@KUCHIUYA",
+    "social_links": [
+      "https://kuchiuyas.com",
+      "https://www.youtube.com/@KUCHIUYA",
+      "https://www.facebook.com/kuchiuya/"
+    ]
+  },
+  "music_videos_studio": {
+    "folder": "10_VIDEOS_MUSICALES_SUNO_KUCHIUYAS",
+    "upload_inbox": "10_VIDEOS_MUSICALES_SUNO_KUCHIUYAS/01_SUBIR_MUSICA_SUNO",
+    "lyrics_dir": "10_VIDEOS_MUSICALES_SUNO_KUCHIUYAS/02_LETRAS_Y_PROMPTS_SUNO",
+    "masters_dir": "10_VIDEOS_MUSICALES_SUNO_KUCHIUYAS/03_MASTERS_AUDIO_Y_CUES_FLOW",
+    "clips_dir": "10_VIDEOS_MUSICALES_SUNO_KUCHIUYAS/04_CLIPS_VIDEO_INTERPRETADOS_KUCHIUYAS",
+    "finals_dir": "10_VIDEOS_MUSICALES_SUNO_KUCHIUYAS/05_VIDEOS_MUSICALES_FINALES",
+    "playlist_dir": "10_VIDEOS_MUSICALES_SUNO_KUCHIUYAS/06_PLAYLIST_KUCHI_TV_SUNO",
+    "hooks_dir": "10_VIDEOS_MUSICALES_SUNO_KUCHIUYAS/07_SUNO_HOOKS_9x16",
+    "create_url": "https://suno.com/create",
+    "labs_url": "https://suno.com/labs",
+    "hooks_url": "https://suno.com/me/hooks",
+    "hooks_create_url": "https://suno.com/hooks/create",
+    "albums_url": "https://suno.com/me/albums",
+    "labs_tools": [
+      "Genre Wheel",
+      "Listen and Rank",
+      "MILO-1080 (MIDI 16-track preview)",
+      "Blue Days (preview)"
+    ],
+    "hooks_spec": {
+      "aspect_ratio": "9:16",
+      "resolution": "1080x1920",
+      "min_sec": 10,
+      "max_sec": 240,
+      "max_mb": 200
+    },
+    "playlist_id": "f5b96548-cdee-4776-b76a-9a34ff9c52e5",
+    "playlist_name": "Kuchi TV · ELEUSIS RADIO",
+    "playlist_cover_url": "https://cdn2.suno.ai/image_23e08f1c-6fa9-4053-9796-c8eab891f043.jpeg",
+    "playlist_tracks_verified": 10,
+    "playlist_url": "https://suno.com/playlist/f5b96548-cdee-4776-b76a-9a34ff9c52e5",
+    "playlist_api_url": "https://studio-api.prod.suno.com/api/playlist/f5b96548-cdee-4776-b76a-9a34ff9c52e5/?page=1",
+    "notebook_compositor_url": "https://notebook.google.com/notebook/75f9d976-09a9-4274-a13a-b610041ca6fb",
+    "editorial_concept": "Canciones creadas en Suno con letras y estilos musicales libres/distintos al lore de Los Kuchiuyas, pero cuyos videoclips son cantados e interpretados en cámara por personajes Kuchiuyas (@flow-kuchiuyas-studio 35mm).",
+    "remote_control_port": 8790,
+    "judicial_firewall": "ACTIVE_ZERO_MIX"
+  },
+  "eleusis_radio_facebook": {
+    "station_name": "ELEUSIS RADIO · Kuchi TV 24/7",
+    "facebook_page_url": "https://www.facebook.com/kuchiuya/",
+    "facebook_live_producer_url": "https://www.facebook.com/live/producer",
+    "web_radio_url": "https://kuchiuyas.com/radio",
+    "vip_music_web_url": "https://kuchiuyas.com/vip-musica",
+    "radio_dir": "10_VIDEOS_MUSICALES_SUNO_KUCHIUYAS/08_ELEUSIS_RADIO_FACEBOOK",
+    "env_key_path": "~/.config/kuchiuyas/facebook_live.env",
+    "albums_url": "https://suno.com/me/albums",
+    "albums_count_verified": 0,
+    "judicial_firewall": "ACTIVE_ZERO_MIX"
+  },
+  "automation": {
+    "auto_master": true,
+    "upload_drive": true,
+    "publish_jukebox": false,
+    "drive_account": "drtvceo@gmail.com",
+    "drive_hub_id": "1jbN22hzWIM7zuXxFjq5vgKyLkAlGLUNc",
+    "drive_subfolder_name": "00_MUSICA_SUNO_DRTAPIAVARGAS_A_GOOGLE",
+    "drive_folder_id": "1LOVmtq5KcB7EzzHiraFdDhB4EGcAhis6",
+    "mastering": {
+      "sample_rate_hz": 48000,
+      "wav_codec": "pcm_s24le",
+      "loudness_target_lufs": -14,
+      "mp3_bitrate": "320k",
+      "whatsapp_m4a_bitrate": "128k",
+      "whatsapp_loudness_lufs": -16,
+      "veo_clip_block_sec": 8
+    },
+    "judicial_firewall": "ACTIVE_ZERO_MIX"
+  },
+  "suno_v5_presets": {
+    "anestesiologo_epico": {
+      "label": "El Anestesiólogo · Épico Sinfónico",
+      "bpm": "85.5 BPM",
+      "key": "A minor",
+      "style_prompt": "Epic cinematic symphonic rock-opera theme in A minor at 85.5 BPM, Spanish nylon guitar intro blooming into sweeping orchestral strings, weeping solo cello, noble low French horns, dry taiko drums, soaring clean electric baritone guitar motif, commanding dramatic Spanish vocals, wide transparent studio mix, dynamic 8-second phrasing for 35mm cinema cuts",
+      "exclude_styles": "muddy distortion wall, mumble vocals, lo-fi hiss, abrupt silence, clipping, autotune",
+      "paired_flow_style": "35mm anamorphic cinema live-action, dramatic obsidian (#0B080D) and warm baroque gold (#F2B84B) lighting, epic Sudachonia highlands and Amazonian river vistas, beat-synced 8s shots"
+    },
+    "anestesiologo_prologo": {
+      "label": "El Anestesiólogo · Prólogo / Vigilia",
+      "bpm": "85.5 BPM",
+      "key": "A minor",
+      "style_prompt": "Intimate baroque chamber instrumental in A minor at 85.5 BPM, progression Am - Fmaj7 - Dm9 - E7sus4, solo Spanish nylon guitar arpeggios, warm acoustic contrabass heartbeat, delicate solo cello melody, subtle room reverb, transparent cinematic score designed under voiceover narration and opening titles",
+      "exclude_styles": "drums, vocals, electric guitar, heavy bass, EDM synth, distortion, crowd noise",
+      "paired_flow_style": "Intimate chiaroscuro 35mm opening sequence, colonial Sucre courtyard at dusk, slow dolly movement synced to 85.5 BPM pulse"
+    },
+    "anestesiologo_mocovi_climax": {
+      "label": "El Anestesiólogo · Clímax Mocoví",
+      "bpm": "85.5 BPM",
+      "key": "A minor",
+      "style_prompt": "Grand Western-Amazonian orchestral climax in A minor at 85.5 BPM, progression Am - F - C - G, booming dry bombo leguero and taiko hits, roaring low brass and French horns, soaring string ostinato, clean heroic electric baritone lead, sweeping heroic male choir chants, crystal-clear wide theatrical master",
+      "exclude_styles": "muddy mix, trap hi-hats, pop autotune, muffled drums, fade out",
+      "paired_flow_style": "Sweeping 35mm aerial drone shots over golden pampas and galloping riders at sunset, dramatic slow-motion cuts every 8 seconds"
+    },
+    "cumbia_satira_kuchiuya": {
+      "label": "Kuchi TV · Cumbia-Sátira",
+      "bpm": "106 BPM",
+      "key": "G minor",
+      "style_prompt": "Vibrant epic cinematic cumbia-satire with sharp expressive keytar melody, heavy punchy electric bass, crisp acoustic guiro and timbales, punchy Latin brass hooks, staccato rhythmic piano chords, theatrical charismatic Spanish vocals with picaresque comedic timing, clean modern wide stereo mix",
+      "exclude_styles": "muffled vocals, muddy sub-bass, harsh clipping, monotonous drone, sad ballad",
+      "paired_flow_style": "Vibrant full-color 35mm theatrical satire, expressive anthropomorphic Kuchiuya hosts on baroque gold studio stage, energetic dance cuts synced to brass hits"
+    },
+    "ska_merengue_comedia": {
+      "label": "Kuchi TV · Ska / Merengue Sinfónico",
+      "bpm": "132 BPM",
+      "key": "C minor",
+      "style_prompt": "High-energy vibrant Latin ska and symphonic merengue-salsa fusion at 132 BPM, brisk offbeat guitar, blazing syncopated horn section, rolling tactile bassline, sweeping orchestral hits on dramatic peaks, joyful witty Spanish vocals, crisp punchy broadcast-ready master built for danceable music video",
+      "exclude_styles": "slow tempo, gloomy ambient, distorted wall of sound, robotic autotune, muddy percussion",
+      "paired_flow_style": "Lively full-color 35mm office comedy dance choreography, fast whip-pans on horn stabs, golden rim lighting"
+    },
+    "corrido_mariachi_sudachonia": {
+      "label": "Sudachonia · Corrido / Mariachi Épico",
+      "bpm": "116 BPM",
+      "key": "D minor",
+      "style_prompt": "Epic cinematic Mexican corrido and mariachi-banda crossover at 116 BPM, expressive accordion, acoustic vihuela, guitarron and bajo sexto, bright mariachi trumpets building into monumental orchestral strings and deep snare marching percussion, storytelling charismatic male vocals, rich theatrical stereo master",
+      "exclude_styles": "electronic EDM drop, mumble rap, flat dynamics, lo-fi static, autotune",
+      "paired_flow_style": "35mm Western-Latin epic full color, dust trails, riders on horseback across dramatic canyon ridge, bold close-ups synced to trumpet swells"
+    },
+    "bolero_noir_cabaret": {
+      "label": "Ariplantéater · Bolero Noir Cabaret",
+      "bpm": "92 BPM",
+      "key": "A minor",
+      "style_prompt": "Sultry cinematic bolero noir cabaret at 92 BPM in A minor, velvet requinto guitar, upright brushed jazz bass, muted smoky trumpet, warm Rhodes piano, sweeping vintage strings, intimate husky dramatic Spanish vocals, luxurious late-night studio clarity",
+      "exclude_styles": "heavy metal, fast EDM, harsh screaming, crowded distortion, robotic voice",
+      "paired_flow_style": "Moody 35mm neo-noir golden velvet cabaret lighting, slow camera glides, warm practical tungsten lamps"
+    },
+    "mariachi_sinfonico_heroico": {
+      "label": "Mariachi Sinfónico Épico Heroico (A Mi Ley)",
+      "bpm": "76 BPM",
+      "key": "D minor -> E minor",
+      "vocal_gender": "Male",
+      "workspace_suno": "cancion epica mariachi",
+      "style_prompt": "Grand epic heroic symphonic mariachi ballad-anthem in D minor modulating to E minor for the final climax, 76 BPM dramatic slow-march building into triumphant 3/4 and 4/4 ranchera grandeur. Opening with solo resonant acoustic vihuela, deep guitarrón heartbeat, and weeping solo violin, expanding into soaring twin mariachi trumpets, full 60-piece Hollywood symphonic string orchestra, noble French horns, booming orchestral timpani, harp glissandos, and dramatic cymbal swells. Commanding baritone-tenor Mexican male vocalist with immense operatic vibrato, raw tear-filled grit, proud rubato phrasing, and soaring sustained climax notes. Wide lush concert-hall stereo master, transparent dynamic range from intimate whisper to earth-shaking fortissimo, cinematic pauses every 8 seconds built for 35mm full-color music video.",
+      "exclude_styles": "autotune, trap hi-hats, EDM synth, reggaeton beat, lo-fi hiss, muddy distortion, flat pop vocals, robotic phrasing, fast club tempo, muffled trumpets",
+      "paired_flow_style": "Monumental 35mm anamorphic cinema live-action in vibrant full color, golden-hour baroque lighting (#F2B84B) against obsidian shadows (#0B080D), heroic rider and orchestra silhouette, dramatic 8-second beat-synced swells"
+    },
+    "mariachi_alegre_epico_el_romeral": {
+      "label": "Hacienda El Romeral · Mariachi Alegre / Corrido Épico Sinfónico",
+      "bpm": "124 BPM",
+      "key": "G major -> A major",
+      "vocal_gender": "Male",
+      "workspace_suno": "cancion epica mariachi",
+      "style_prompt": "Ultra-catchy, super melodic, joyful and festive epic symphonic mariachi corrido anthem in G major modulating to A major for the triumphant finale, 124 BPM brisk bouncy 2/4 ranchera-corrido gallop bursting with pride and celebration. Unforgettable sing-along chorus hook, sparkling twin mariachi trumpets playing bright melodic fanfares, lush 60-piece symphonic string orchestra, crisp soaring mariachi violins, lively rhythmic vihuela strumming, punchy bouncing guitarrón bassline, playful accordion countermelodies, noble French horns, and triumphant timpani accents. Commanding, smiling, charismatic Mexican male baritone-tenor vocalist with rich melodic vibrato, crystal-clear Spanish diction, warm joyful phrasing, and soaring triumphant chorus belts. Lush wide studio stereo master, energetic dynamic punch, and vibrant 35mm cinema cadence.",
+      "exclude_styles": "sad ballad, slow gloomy dirge, autotune, trap hi-hats, EDM synth, reggaeton, muddy distortion, lo-fi hiss, muffled trumpets, robotic vocals",
+      "paired_flow_style": "Joyful vibrant full-color 35mm anamorphic cinema live-action at Hacienda El Romeral (30 km north of Sucre toward Poroma): terracotta manor house with white quoins, black lanterns, white swan fountain, colonial chapel bell tower, turquoise river, stone-arch and hanging bridges, red cliffs, cornfields, eucalyptus, and a blue-and-yellow macaw synced to 122 BPM brass hits"
+    },
+    "folklore_boliviano_el_romeral": {
+      "label": "Hacienda El Romeral · Folclore Boliviano (Cueca / Bailecito / Huayño)",
+      "bpm": "114 BPM",
+      "key": "G major -> A major",
+      "vocal_gender": "Male",
+      "workspace_suno": "cancion epica mariachi",
+      "style_prompt": "Joyful, super melodic, ultra-catchy Bolivian folkloric anthem blending vibrant Chuquisaca cueca, festive Andean bailecito, and upbeat huayño with sweeping symphonic strings in G major modulating to A major for the triumphant finale, 114 BPM lively rhythmic pulse full of warmth, pride, and celebration. Sparkling bright Bolivian charango strumming and rapid melodic tremolo, soaring bamboo quena flute and warm zampoña panpipes playing unforgettable hook melodies, crisp criollo acoustic guitars, bouncing bombo legüero and chajchas goat-hoof shakers, expressive valley accordion and violin flourishes, and lush orchestral string swells. Passionate, charismatic Bolivian male vocalist with rich folkloric vibrato, clear joyful Spanish phrasing, warm multi-voice Andean chorus harmonies, and celebratory shout energy. Wide modern studio stereo master built for vibrant 35mm full-color music video.",
+      "exclude_styles": "mariachi trumpets, Mexican corrido, guitarrón, sad slow dirge, autotune, trap hi-hats, EDM synth, reggaeton, muddy distortion, lo-fi hiss, robotic vocals",
+      "paired_flow_style": "Joyful vibrant full-color 35mm Bolivian folkloric music video at Hacienda El Romeral (30 km north of Sucre toward Poroma): white-handkerchief cueca dancers, charango and quena musicians in the calicanto patio, ceibos, molles, nogales, colonial chapel and bell tower, turquoise river and bridges synced to 114 BPM bombo legüero"
+    },
+    "balada_epica_big_band_48_compases": {
+      "label": "Ruta A · Balada Épica Sinfónica Big Band (48 compases · Doble Ola)",
+      "bpm": "74 BPM",
+      "key": "D major -> E major (+2st)",
+      "vocal_gender": "Male",
+      "style_prompt": "Epic symphonic Traditional Pop and Big Band anthem in 4/4 at 74 BPM (Andante maestoso), dramatic French chanson architecture in 48 bars with Double Wave dynamic arc, anacrusis phrasing and conversational rubato. Male dramatic baritone rising to heroic baritenor belting (A2 to G#4), crystal-clear Spanish diction up front (-14 LUFS, zero distortion wall, zero mud). Phase 1 intimate colla voce clean guitar arpeggios and cello pedal pp over chromatic line cliché (D-Dmaj7-D7-B7); Phase 2 walking upright bass, cross-stick on 2 & 4, octave vocal leap and modal mixture (G to Gm6); Phase 3 forte chorus with warm trombones, horns and legato strings; Phase 4 subito mp spiccato strings into explosive timpani/brass orchestral riser; Phase 5 direct key modulation UP +2 semitones to E Major fortissimo march tutti, broken cadence (C#m7-Am6-F#m7-B7), allargando to 58 BPM with 8-beat held note and clean dry cutoff.",
+      "exclude_styles": "muddy distortion wall, mumble vocals, trap hi-hats, autotune abuse, lo-fi hiss, clipping, flat dynamics, abrupt fade out, robotic phrasing",
+      "paired_flow_style": "Monumental 35mm theatrical stage performance, spotlight chiaroscuro in obsidian and baroque gold (#F2B84B), anthropomorphic Kuchiuya baritone vocalist with full orchestra behind"
+    },
+    "power_rock_sinfonico_sincopado": {
+      "label": "Ruta B · Power-Rock Sinfónico Sincopado (3+3+3+3+2+2)",
+      "bpm": "82 BPM",
+      "key": "B minor -> D major -> E major (+2st)",
+      "vocal_gender": "Male",
+      "style_prompt": "Epic syncopated symphonic power-rock anthem at 82 BPM in 4/4 (3+3+3+3+2+2 guitar accent pattern in parallel thirds), crystal-clear studio master (-14 LUFS, zero distortion wall, zero mud). Intimate dry B minor verses with acoustic steel-string syncopated riff and deep vocals, rising pre-chorus with spiccato strings and concert timpani, explosive D Major chorus with clean soaring baritenor vocals and symphonic brass, half-time trap-rock bridge with massive orchestral riser and short tactical silence, modulating UP +2 semitones to E Major for a heroic finale with clean dry orchestral cutoff.",
+      "exclude_styles": "muddy distortion wall, mumble screaming, lo-fi hiss, clipping, robotic autotune, flat dynamics, fade out",
+      "paired_flow_style": "Dynamic 35mm live-action rock concert cinema, blazing golden backlighting, anthropomorphic Kuchiuya guitarist and vocalist synced to syncopated hits"
+    },
+    "himno_mariachi_epico_sinfonico": {
+      "label": "Ruta C · Himno Mariachi Épico Sinfónico",
+      "bpm": "76 BPM",
+      "key": "B minor -> D major -> E major (+2st)",
+      "vocal_gender": "Male",
+      "style_prompt": "Epic cinematic symphonic mariachi anthem at 76 BPM in 4/4, wide concert-hall master (-14 LUFS, zero distortion wall, zero mud). Memorable twin trumpet intro in thirds with sweeping violins, intimate dramatic B minor octosyllabic verses with low strings, vihuela and guitarrón, rising pre-chorus with timpani, radiant D Major pentatonic sing-along chorus with soaring trumpet countermelodies and open-vowel Spanish hooks, dramatic modulation UP +2 semitones to E Major stadium climax with near-operatic male baritone-tenor sustained notes and classic clean dry cutoff.",
+      "exclude_styles": "autotune, trap hi-hats, EDM synth, reggaeton beat, muddy distortion wall, lo-fi hiss, muffled trumpets, robotic phrasing",
+      "paired_flow_style": "Grand 35mm full-color mariachi-symphonic spectacle, golden courtyard lanterns, anthropomorphic Kuchiuya vocalists and brass players"
+    },
+    "hit_bailable_cumbia_pop_urbana": {
+      "label": "Ruta D1 · Hit Bailable · Cumbia-Pop / Electro-Brass (Prende la Pista)",
+      "bpm": "104 BPM",
+      "key": "B minor -> D major -> E major (+2st)",
+      "vocal_gender": "Male",
+      "style_prompt": "Ultra-catchy radio hit Latin cumbia-pop and electro-brass anthem at 104 BPM in 4/4, explosive dancefloor energy with crystal-clear modern studio mix (-14 LUFS, zero distortion wall, zero mud). Intimate rhythmic B minor verses with punchy syncopated electric bass, crisp acoustic güiro, congas, and clean muted electric guitar offbeats, rising into a bright D Major anthemic sing-along chorus driven by blazing twin trumpets, expressive accordion riff hook, sharp keytar lead, and tight timbales rolls. Half-time breakdown bridge with clapping crowd and massive brass/timpani riser into a short tactical silence, exploding UP +2 semitones to E Major for a stadium fiesta finale. Charismatic commanding Spanish male baritone-tenor vocal up front, joyful rhythmic phrasing, open-vowel belt hooks, and clean dry cutoff ending.",
+      "exclude_styles": "muddy distortion wall, mumble vocals, lo-fi hiss, clipping, robotic autotune, gloomy sad ballad, heavy metal screaming, abrupt fade out, flat dynamics, muddy sub-bass",
+      "paired_flow_style": "Vibrant full-color 35mm retro-baroque ballroom dancefloor, obsidian (#0B080D) and gold (#F2B84B) spotlights, emerald accents (#2ED19E), charismatic Kuchiuya band performing and crowds dancing"
+    },
+    "hit_bailable_salsa_merengue_fiesta": {
+      "label": "Ruta D2 · Hit Bailable · Merengue-Salsa de Fiesta (Fuego en la Madrugada)",
+      "bpm": "128 BPM",
+      "key": "A minor -> C major -> D major (+2st)",
+      "vocal_gender": "Male",
+      "style_prompt": "Explosive tropical dance hit blending crisp high-energy merengue and symphonic salsa-mambo at 128 BPM in 4/4, stadium fiesta clarity (-14 LUFS, zero distortion wall, zero mud). Driving tambora, bright güira, tight congas, virtuosic piano montuno, punchy syncopated tumbao bass, and blazing big band brass section (twin trumpets and trombones in tight unison stabs). Dramatic A minor verses opening into an irresistible sunny C Major chorus with call-and-response choir harmonies. Explosive percussive mambo break with timpani and brass riser into a brief tactical pause, then direct key modulation UP +2 semitones to D Major for an unforgettable euphoric finale. Joyful commanding Spanish male vocalist up front with sharp rhythmic swing, soaring open vowels, and clean dry horn cutoff.",
+      "exclude_styles": "slow tempo, sad dirge, muddy distortion wall, mumble vocals, autotune abuse, lo-fi hiss, clipping, trap hi-hats, gloomy ambient, robotic phrasing",
+      "paired_flow_style": "Lush full-color 35mm tropical rooftop fiesta at night, warm tungsten lanterns, crimson (#A8202A) and gold lighting, Kuchiuya salsa singer and brass band with spinning dancers"
+    },
+    "hit_bailable_latin_disco_funk_pop": {
+      "label": "Ruta D3 · Hit Bailable · Latin Nu-Disco / Funk-Pop (Ritmo Sin Freno)",
+      "bpm": "120 BPM",
+      "key": "F# minor -> A major -> B major (+2st)",
+      "vocal_gender": "Male",
+      "style_prompt": "Modern radio smash Latin nu-disco and funk-pop dance anthem at 120 BPM in 4/4, sparkling wide stereo studio master (-14 LUFS, zero distortion wall, zero mud). Virtuosic punchy slap electric bass, crisp wah-wah rhythm guitar, shimmering classic disco string runs, four-on-the-floor tight acoustic kick drum with crisp claps on 2 and 4, Latin conga syncopation, and razor-sharp brass punches. Cool hypnotic F# minor verses building with rising disco strings into a euphoric A Major chorus built for crowds. Funky breakdown bridge with slap bass solo, crowd claps, and orchestral timpani/brass riser into a brief silence, exploding UP +2 semitones to B Major for a gleaming stadium finale. Charismatic soulful Spanish male vocal up front with crisp diction, effortless falsetto accents, and clean dry cutoff.",
+      "exclude_styles": "muddy distortion wall, mumble vocals, heavy metal screaming, lo-fi hiss, clipping, sluggish tempo, sad dirge, robotic autotune, muddy sub-bass, flat dynamics",
+      "paired_flow_style": "Luxurious full-color 35mm retro-baroque disco nightclub, glowing obsidian-and-gold floor panels, Kuchiuya frontman in sunglasses and gold blazer with slap bassist and synchronized dancers"
+    }
+  },
+  "suno_playlists_recommended": [
+    {
+      "code": "G1",
+      "name": "Kuchi TV · ELEUSIS RADIO",
+      "playlist_id": "f5b96548-cdee-4776-b76a-9a34ff9c52e5",
+      "url": "https://suno.com/playlist/f5b96548-cdee-4776-b76a-9a34ff9c52e5",
+      "unique_songs": 8,
+      "purpose": "Multigénero insignia de Kuchi TV para videoclips 35mm interpretados por personajes Kuchiuyas"
+    },
+    {
+      "code": "G2",
+      "name": "Folclore Boliviano · El Romeral",
+      "playlist_id": "3093b922-d579-4eea-bb6f-3836ffda4106",
+      "url": "https://suno.com/playlist/3093b922-d579-4eea-bb6f-3836ffda4106",
+      "unique_songs": 6,
+      "purpose": "Cueca, tinku, caporal, taquirari, carnavalito y bailecito sinfónico de Bolivia"
+    },
+    {
+      "code": "G3",
+      "name": "Mariachi y Corridos Épicos",
+      "playlist_id": "3ba94042-a076-48bc-b2bc-aaf7d9e9cfd9",
+      "url": "https://suno.com/playlist/3ba94042-a076-48bc-b2bc-aaf7d9e9cfd9",
+      "unique_songs": 1,
+      "purpose": "Himnos mariachi, ranchera sinfónica y corridos épicos con modulaciones ascendentes"
+    },
+    {
+      "code": "G4",
+      "name": "Sinfónico, Baladas y El Anestesiólogo",
+      "playlist_id": "056d3749-a108-48c6-bd7c-610046edff89",
+      "url": "https://suno.com/playlist/056d3749-a108-48c6-bd7c-610046edff89",
+      "unique_songs": 0,
+      "purpose": "Baladas épicas Big Band (48 compases), rock-ópera y banda sonora cinematográfica en La menor"
+    },
+    {
+      "code": "G5",
+      "name": "Cumbia, Salsa, Merengue y Fiesta",
+      "playlist_id": "87eb1d85-3b0e-4f1b-a5b1-5ca359ada85f",
+      "url": "https://suno.com/playlist/87eb1d85-3b0e-4f1b-a5b1-5ca359ada85f",
+      "unique_songs": 0,
+      "purpose": "Hits bailables: cumbia-pop, merengue-salsa, ska latino y nu-disco para pista de baile"
+    },
+    {
+      "code": "G6",
+      "name": "Rock, Metal Industrial y Noir",
+      "playlist_id": "28a2157b-14c4-434f-a0ca-2f8e2e80cf89",
+      "url": "https://suno.com/playlist/28a2157b-14c4-434f-a0ca-2f8e2e80cf89",
+      "unique_songs": 4,
+      "purpose": "Power-rock sincopado, metal industrial cinemático, spoken word y bolero noir"
+    }
+  ]
+}

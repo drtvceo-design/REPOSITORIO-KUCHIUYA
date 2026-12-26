@@ -23,11 +23,28 @@
     {
       "name": "05 · Skills del Workspace",
       "path": "../.agents/skills"
+    },
+    {
+      "name": "06 · Galería Multimedia 1 Clic",
+      "path": "../00_GALERIA_FOTOS_Y_VIDEOS"
     }
   ],
   "settings": {
     "files.autoSave": "afterDelay",
     "editor.wordWrap": "on",
-    "markdown.preview.breaks": true
+    "markdown.preview.breaks": true,
+    "python.defaultInterpreterPath": "/Users/kuchimac/Desktop/kuchiuyas.com/.venv/bin/python",
+    "search.followSymlinks": false,
+    "files.exclude": {
+      "**/.DS_Store": true,
+      "**/__pycache__": true,
+      "**/Icon*": true
+    },
+    "search.exclude": {
+      "**/.venv/**": true,
+      "**/*.mp4": true,
+      "**/*.mp3": true,
+      "**/*.wav": true
+    }
   }
 }

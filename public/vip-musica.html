@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crear Música VIP · Kuchi TV &amp; ELEUSIS RADIO</title>
+  <meta name="description" content="Estudio VIP para crear tu propia canción con prompts profesionales de Suno AI y enviarla a ELEUSIS RADIO 24/7 y Kuchi TV." />
+  <meta property="og:site_name" content="Kuchi TV · ELEUSIS RADIO" />
+  <meta property="og:locale" content="es_BO" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kuchiuyas.com/vip-musica" />
+  <meta property="og:title" content="⭐ Crear Música VIP · Kuchi TV &amp; ELEUSIS RADIO" />
+  <meta property="og:description" content="Arma tu prompt profesional, crea tu canción en tu cuenta de Suno AI y postúlala para ELEUSIS RADIO 24/7 y videoclips de Kuchi TV." />
+  <meta property="og:image" content="https://kuchiuyas.com/media/branding/og-kuchiuyas-social-1200x630.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://kuchiuyas.com/vip-musica" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <style>
+    :root {
+      --bg:#0b080d; --card:#151019; --card2:#1c1522; --border:rgba(242,184,75,.28);
+      --gold:#f2b84b; --cream:#f8f1e4; --muted:#b7ab9e; --jade:#2ed19e; --crimson:#a8202a;
+    }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+      background:radial-gradient(circle at top,#281736 0%,var(--bg) 56%);
+      color:var(--cream); line-height:1.5; min-height:100vh;
+    }
+    a { color:var(--gold); text-decoration:none; }
+    .wrap { max-width:1160px; margin:0 auto; padding:22px 18px 64px; }
+    .topbar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; padding-bottom:14px; border-bottom:1px solid var(--border); margin-bottom:22px; }
+    .btn { display:inline-flex; align-items:center; gap:7px; padding:10px 15px; border-radius:999px; font-weight:700; font-size:13.5px; cursor:pointer; border:1px solid var(--border); background:var(--card); color:var(--cream); transition:.16s; }
+    .btn:hover { border-color:var(--gold); transform:translateY(-1px); }
+    .btn-gold { background:linear-gradient(135deg,#f2b84b,#c98b20); color:#0b080d; border:none; }
+    .btn-jade { background:rgba(46,209,158,.16); border-color:var(--jade); color:var(--jade); }
+    .hero { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:24px; margin-bottom:20px; box-shadow:0 20px 60px rgba(0,0,0,.5); }
+    h1 { margin:6px 0; font-size:clamp(1.65rem,4vw,2.35rem); color:var(--gold); }
+    h2 { margin:0 0 12px; color:var(--gold); font-size:1.12rem; }
+    .muted { color:var(--muted); margin:0; font-size:.92rem; }
+    .kicker { font-size:12px; letter-spacing:1.3px; text-transform:uppercase; color:var(--jade); font-weight:800; }
+    .grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-bottom:20px; }
+    @media(max-width:860px){ .grid-2 { grid-template-columns:1fr; } }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:18px; }
+    label { display:block; font-size:.82rem; color:var(--muted); margin:10px 0 4px; }
+    input, select, textarea { width:100%; background:#0f0a14; border:1px solid rgba(242,184,75,.28); color:var(--cream); border-radius:10px; padding:10px 12px; font-size:.9rem; font-family:inherit; }
+    textarea { min-height:110px; resize:vertical; }
+    pre.out { background:#09060b; border:1px solid rgba(46,209,158,.28); border-radius:12px; padding:12px; color:var(--cream); font-size:.82rem; white-space:pre-wrap; overflow:auto; max-height:280px; margin:10px 0; }
+    .row { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+    .item { padding:10px 12px; border-radius:10px; background:rgba(255,255,255,.03); border:1px solid rgba(255,255,255,.08); margin-bottom:8px; }
+    .item strong { color:var(--gold); }
+    .badge { font-family:monospace; font-size:11px; padding:2px 8px; border-radius:999px; background:rgba(46,209,158,.14); color:var(--jade); }
+    .pl-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; margin-top:10px; }
+    .pl-card { display:block; padding:12px; border-radius:12px; background:var(--card2); border:1px solid var(--border); color:var(--cream); }
+    .pl-card:hover { border-color:var(--gold); background:rgba(242,184,75,.12); }
+    .pl-card strong { display:block; color:var(--gold); font-size:.9rem; }
+    .pl-card small { color:var(--muted); font-size:.78rem; }
+    .toast { position:fixed; bottom:18px; right:18px; background:var(--gold); color:#0b080d; padding:10px 16px; border-radius:11px; font-weight:700; opacity:0; pointer-events:none; transition:.2s; }
+    .toast.show { opacity:1; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <a class="btn" href="/">← Inicio</a>
+      <a class="btn" href="/radio">📻 Radio 24/7</a>
+      <a class="btn" href="/kuchitv">📺 Kuchi TV</a>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <a class="btn btn-gold" href="https://suno.com/create" target="_blank" rel="noopener">✨ Abrir Suno Create ↗</a>
+      <a class="btn" href="https://www.facebook.com/kuchiuya/" target="_blank" rel="noopener">Facebook Kuchi TV</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <span class="kicker">⭐ ESTUDIO INTERACTIVO VIP · SUNO AI CUSTOM</span>
+    <h1>Crea tu Música y Postúlala a ELEUSIS RADIO</h1>
+    <p class="muted">Arma aquí tu prompt profesional de estudio (<code>-14 LUFS</code>, mezcla limpia y modulación épica <code>+2 semitonos</code>), créala en <strong>tu propia cuenta de Suno AI</strong> y envía tu enlace para sonar en <strong>ELEUSIS RADIO 24/7</strong> o en un videoclip de <strong>Kuchi TV</strong>.</p>
+  </section>
+
+  <section class="grid-2">
+    <div class="card">
+      <h2>1 · Generador VIP de Prompts para Suno</h2>
+      <label for="vipAlias">Tu Alias VIP</label>
+      <input id="vipAlias" type="text" maxlength="60" placeholder="Ej. Capitán del Valle">
+      <label for="songTitle">Título de tu canción</label>
+      <input id="songTitle" type="text" maxlength="100" placeholder="Ej. Noche de Oro y Fiesta">
+      <label for="genreRoute">Ruta musical oficial</label>
+      <select id="genreRoute" onchange="buildPrompt()">
+        <option value="cumbia-pop">Cumbia-Pop / Electro-Brass (104 BPM · Bailable)</option>
+        <option value="merengue-salsa">Merengue-Salsa de Fiesta (128 BPM · Tropical)</option>
+        <option value="latin-disco">Latin Nu-Disco / Funk-Pop (120 BPM · Club)</option>
+        <option value="folclore-boliviano">Folclore Boliviano (Cueca / Caporal / Tinku · 114–128 BPM)</option>
+        <option value="mariachi-epico">Mariachi Épico Sinfónico (76 BPM · Estadio)</option>
+        <option value="balada-bigband">Balada Sinfónica Big Band 48 Compases (74 BPM)</option>
+      </select>
+      <label for="lyricsIdea">Tu letra, dedicatoria o idea de canción</label>
+      <textarea id="lyricsIdea" maxlength="2500" placeholder="Escribe tus versos o describe de qué trata tu canción..." oninput="buildPrompt()"></textarea>
+      <label for="sunoUrl">Enlace de tu canción creada en Suno (opcional al postular)</label>
+      <input id="sunoUrl" type="url" placeholder="https://suno.com/song/...">
+      <div class="row">
+        <button class="btn btn-gold" onclick="copyAndOpenSuno()">📋 Copiar Prompt y Abrir Suno Create</button>
+        <button class="btn btn-jade" onclick="submitVip()">🚀 Enviar a ELEUSIS RADIO</button>
+      </div>
+      <div id="formMsg" class="muted" style="margin-top:8px;"></div>
+    </div>
+
+    <div class="card">
+      <h2>2 · Tu Paquete Listo para Copiar en Suno</h2>
+      <p class="muted" style="font-size:.82rem;">Pega estos 4 bloques en <code>Custom Mode</code> dentro de <a href="https://suno.com/create" target="_blank" rel="noopener">suno.com/create</a> (siempre usando tu propia cuenta).</p>
+      <pre class="out" id="promptOut"></pre>
+      <div class="row">
+        <button class="btn" onclick="copyOut()">📋 Copiar Paquete Completo</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" style="margin-bottom:20px;">
+    <h2>3 · Listas Oficiales por Género en Suno (@drtapiavargas)</h2>
+    <div class="pl-grid" id="playlistsBox">
+      <a class="pl-card" href="https://suno.com/playlist/f5b96548-cdee-4776-b76a-9a34ff9c52e5" target="_blank" rel="noopener">
+        <strong>G1 · Kuchi TV · ELEUSIS RADIO</strong>
+        <small>Multigénero insignia (8 temas únicos)</small>
+      </a>
+      <a class="pl-card" href="https://suno.com/playlist/3093b922-d579-4eea-bb6f-3836ffda4106" target="_blank" rel="noopener">
+        <strong>G2 · Folclore Boliviano · El Romeral</strong>
+        <small>Cueca, tinku, caporal y bailecito (6 temas)</small>
+      </a>
+      <a class="pl-card" href="https://suno.com/playlist/3ba94042-a076-48bc-b2bc-aaf7d9e9cfd9" target="_blank" rel="noopener">
+        <strong>G3 · Mariachi y Corridos Épicos</strong>
+        <small>Himnos mariachi y corridos (1 tema)</small>
+      </a>
+      <a class="pl-card" href="https://suno.com/playlist/056d3749-a108-48c6-bd7c-610046edff89" target="_blank" rel="noopener">
+        <strong>G4 · Sinfónico, Baladas y El Anestesiólogo</strong>
+        <small>Big Band 48 compases y banda sonora</small>
+      </a>
+      <a class="pl-card" href="https://suno.com/playlist/87eb1d85-3b0e-4f1b-a5b1-5ca359ada85f" target="_blank" rel="noopener">
+        <strong>G5 · Cumbia, Salsa, Merengue y Fiesta</strong>
+        <small>Hits bailables y nu-disco</small>
+      </a>
+      <a class="pl-card" href="https://suno.com/playlist/28a2157b-14c4-434f-a0ca-2f8e2e80cf89" target="_blank" rel="noopener">
+        <strong>G6 · Rock, Metal Industrial y Noir</strong>
+        <small>Power-rock, industrial y noir (4 temas)</small>
+      </a>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>4 · Muro en Vivo de Propuestas VIP</h2>
+    <div id="vipWall"><p class="muted">Cargando propuestas VIP...</p></div>
+  </section>
+</div>
+<div class="toast" id="toast">Copiado</div>
+
+<script>
+const ROUTES = {
+  "cumbia-pop": {
+    label: "Cumbia-Pop / Electro-Brass (104 BPM)",
+    style: "Ultra-catchy radio hit Latin cumbia-pop and electro-brass anthem at 104 BPM in 4/4, explosive dancefloor energy (-14 LUFS, zero distortion wall, zero mud). B minor verses with punchy bass, crisp güiro and congas, bright D Major chorus with twin trumpets and accordion hook, modulating UP +2 semitones to E Major finale. Clear charismatic Spanish male vocal up front, clean dry cutoff.",
+    exclude: "muddy distortion wall, mumble vocals, lo-fi hiss, clipping, robotic autotune, sad dirge"
+  },
+  "merengue-salsa": {
+    label: "Merengue-Salsa de Fiesta (128 BPM)",
+    style: "Explosive tropical dance hit blending crisp merengue and symphonic salsa-mambo at 128 BPM in 4/4 (-14 LUFS, zero distortion wall, zero mud). Tambora, güira, piano montuno, tumbao bass, blazing twin trumpets and trombones, A minor to C Major to D Major (+2 semitones). Joyful Spanish vocal up front, clean dry horn cutoff.",
+    exclude: "slow tempo, sad dirge, muddy distortion wall, autotune abuse, lo-fi hiss, clipping"
+  },
+  "latin-disco": {
+    label: "Latin Nu-Disco / Funk-Pop (120 BPM)",
+    style: "Modern radio smash Latin nu-disco and funk-pop dance anthem at 120 BPM in 4/4 (-14 LUFS, zero distortion wall, zero mud). Slap electric bass, wah-wah guitar, shimmering disco strings, four-on-the-floor kick and claps, sharp brass punches, F# minor to A Major to B Major (+2 semitones). Soulful Spanish vocal, clean dry cutoff.",
+    exclude: "muddy distortion wall, mumble vocals, lo-fi hiss, clipping, robotic autotune, gloomy ambient"
+  },
+  "folclore-boliviano": {
+    label: "Folclore Boliviano (114–128 BPM)",
+    style: "Joyful melodic Bolivian folkloric anthem blending Chuquisaca cueca, tinku, saya caporal and huayño with sweeping symphonic strings (-14 LUFS, zero distortion wall, zero mud). Sparkling charango, bamboo quena and zampoña panpipes, bombo legüero, festive brass and warm Andean chorus harmonies. Passionate clear Spanish vocal.",
+    exclude: "trap hi-hats, EDM synth, reggaeton, muddy distortion wall, lo-fi hiss, robotic vocals"
+  },
+  "mariachi-epico": {
+    label: "Mariachi Épico Sinfónico (76 BPM)",
+    style: "Epic cinematic symphonic mariachi anthem at 76 BPM in 4/4 (-14 LUFS, zero distortion wall, zero mud). Twin trumpet intro in thirds, dramatic B minor verses with vihuela and guitarrón, radiant D Major pentatonic chorus, direct modulation UP +2 semitones to E Major stadium climax. Commanding baritone-tenor Spanish vocal, clean dry cutoff.",
+    exclude: "autotune, trap hi-hats, EDM synth, muddy distortion wall, lo-fi hiss, muffled trumpets"
+  },
+  "balada-bigband": {
+    label: "Balada Sinfónica Big Band 48 Compases (74 BPM)",
+    style: "Epic symphonic Traditional Pop and Big Band anthem in 4/4 at 74 BPM, Double Wave 48-bar architecture (-14 LUFS, zero distortion wall, zero mud). Intimate colla voce clean guitar and cello line cliché (D-Dmaj7-D7-B7), walking bass and cross-stick with G to Gm6 modal mixture, forte brass chorus, subito mp spiccato riser, modulating UP +2 semitones to E Major fortissimo march, allargando to 58 BPM clean cutoff. Male baritone-tenor (A2-G#4).",
+    exclude: "muddy distortion wall, mumble vocals, trap hi-hats, autotune abuse, lo-fi hiss, clipping"
+  }
+};
+
+function toast(m){
+  const t = document.getElementById('toast');
+  t.textContent = m; t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'), 2200);
+}
+function esc(s){
+  return String(s||'').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+}
+
+function buildPrompt(){
+  const title = document.getElementById('songTitle').value.trim() || 'Mi Canción VIP';
+  const r = ROUTES[document.getElementById('genreRoute').value];
+  const idea = document.getElementById('lyricsIdea').value.trim() || '[Escribe aquí tu letra o tema principal]';
+  const txt = `1. TITLE:\n${title}\n\n2. STYLE OF MUSIC:\n${r.style}\n\n3. EXCLUDE STYLES:\n${r.exclude}\n\n4. LYRICS:\n[Intro]\n\n[Verse 1]\n${idea}\n\n[Chorus: Explosive Hook]\n\n[Bridge: Rising Tension, Short Silence]\n\n[Chorus: Direct Key Modulation UP +2 Semitones]\n\n[Outro: Clean Dry Cutoff]`;
+  document.getElementById('promptOut').textContent = txt;
+}
+
+async function copyOut(){
+  buildPrompt();
+  try { await navigator.clipboard.writeText(document.getElementById('promptOut').textContent); toast('Paquete Suno copiado'); }
+  catch(e){ toast('Selecciona y copia el bloque'); }
+}
+async function copyAndOpenSuno(){
+  await copyOut();
+  window.open('https://suno.com/create', '_blank', 'noopener');
+}
+
+async function submitVip(){
+  const msg = document.getElementById('formMsg');
+  const payload = {
+    vip_alias: document.getElementById('vipAlias').value.trim(),
+    song_title: document.getElementById('songTitle').value.trim(),
+    genre_route: ROUTES[document.getElementById('genreRoute').value].label,
+    style_prompt: ROUTES[document.getElementById('genreRoute').value].style,
+    lyrics_or_idea: document.getElementById('lyricsIdea').value.trim(),
+    suno_song_url: document.getElementById('sunoUrl').value.trim()
+  };
+  msg.textContent = 'Enviando propuesta...';
+  try {
+    const r = await fetch('/api/vip_music.php', {
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body: JSON.stringify(payload)
+    });
+    const d = await r.json();
+    if(d.ok){
+      msg.textContent = '✅ ¡Propuesta registrada! Quedó en revisión para ELEUSIS RADIO / Kuchi TV.';
+      document.getElementById('sunoUrl').value = '';
+      toast('Enviado a ELEUSIS RADIO');
+      loadWall();
+    } else {
+      msg.textContent = '⛔ ' + (d.error || 'No se pudo enviar.');
+    }
+  } catch(e){
+    msg.textContent = 'Error de conexión al enviar.';
+  }
+}
+
+async function loadWall(){
+  const box = document.getElementById('vipWall');
+  try {
+    const r = await fetch('/api/vip_music.php');
+    const d = await r.json();
+    const items = d.items || [];
+    if(!items.length){
+      box.innerHTML = '<p class="muted">Sé el primero en enviar tu creación VIP para sonar en ELEUSIS RADIO.</p>';
+      return;
+    }
+    box.innerHTML = items.map(it => `
+      <div class="item">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+          <strong>${esc(it.song_title)}</strong>
+          <span class="badge">${esc(it.status)}</span>
+        </div>
+        <div class="muted" style="font-size:.82rem;">por <b>${esc(it.vip_alias)}</b> · ${esc(it.genre_route)}</div>
+        ${it.suno_song_url ? `<a style="font-size:.82rem;" href="${esc(it.suno_song_url)}" target="_blank" rel="noopener">Escuchar en Suno ↗</a>` : ''}
+      </div>
+    `).join('');
+  } catch(e){
+    box.innerHTML = '<p class="muted">Muro VIP listo al publicar en el servidor PHP.</p>';
+  }
+}
+
+buildPrompt();
+loadWall();
+</script>
+</body>
+</html>

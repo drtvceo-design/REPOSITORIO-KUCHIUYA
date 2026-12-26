@@ -1,8 +1,15 @@
 {
-  "updated_at_utc": "2026-12-21T20:32:03.201945+00:00",
-  "version": "2.8.0",
+  "updated_at_utc": "2026-12-23T14:22:15.662629+00:00",
+  "version": "2.9.2",
   "total_api_spend_usd": 0.0,
   "judicial_firewall": "ACTIVE_ZERO_MIX",
+  "suno_studio": {
+    "profile_url": "https://suno.com/@drtapiavargas",
+    "handle": "drtapiavargas",
+    "display_name": "ELEUSIS RADIO",
+    "user_id": "8befce57-14df-44fd-a973-18fcd93c763c",
+    "primary_music_engine": "Suno AI (@drtapiavargas) -> Google Flow/Drive/NotebookLM"
+  },
   "style_studio": {
     "handle": "@flow-kuchiuyas-studio",
     "collection_id": "715aed3d-decc-4a56-8edd-7b5a17f1a66a",
@@ -73,7 +80,9 @@
       "cost_usd": 0.0,
       "flow_music_mcp_ready": true,
       "flow_music_profile_ready": true,
-      "tracks_suno": 10,
+      "suno_profile_ready": true,
+      "suno_config_ready": true,
+      "tracks_suno": 11,
       "stems_listos": 7,
       "audios_musa_mp3": 12,
       "audios_musa_whatsapp_m4a": 9,
@@ -112,6 +121,7 @@
         "/Users/kuchimac/Desktop/kuchiuyas.com/09_ENTORNO_TRABAJO_KUCHIUYAS/03_PAQUETES_NOTEBOOKLM/01_FUENTE_NOTEBOOKLM_CANON_ARIPLANTEATER_Y_FILOSOFIA.md",
         "/Users/kuchimac/Desktop/kuchiuyas.com/09_ENTORNO_TRABAJO_KUCHIUYAS/03_PAQUETES_NOTEBOOKLM/02_FUENTE_NOTEBOOKLM_SERIE_PILOTO_55MIN_Y_6_MESAS_MUSA.md",
         "/Users/kuchimac/Desktop/kuchiuyas.com/09_ENTORNO_TRABAJO_KUCHIUYAS/03_PAQUETES_NOTEBOOKLM/04_CANON_UNIFICADO_3_CUADERNOS_ARIPLANTEATER_DINASTIA_VARGO.md",
+        "/Users/kuchimac/Desktop/kuchiuyas.com/09_ENTORNO_TRABAJO_KUCHIUYAS/03_PAQUETES_NOTEBOOKLM/05_FUENTE_NOTEBOOKLM_DISCOGRAFIA_SUNO_DRTAPIAVARGAS.md",
         "/Users/kuchimac/Desktop/kuchiuyas.com/09_ENTORNO_TRABAJO_KUCHIUYAS/03_PAQUETES_NOTEBOOKLM/03_INDICE_SINCRONIZACION_DRIVE_Y_NOTEBOOKLM.md"
       ]
     },
@@ -125,7 +135,7 @@
       "youtube_target_playlists": 6,
       "youtube_videos_auditados": 30,
       "videos_catalogo_web": 14,
-      "tracks_catalogo": 10,
+      "tracks_catalogo": 11,
       "podcasts_catalogo": 10,
       "podcast_rss_ok": true,
       "feed_rss_ok": true,
@@ -165,6 +175,39 @@
         "personajes_canon": 51,
         "banners": 10
       }
+    },
+    {
+      "conector": "suno_drtapiavargas",
+      "status": "OK",
+      "cost_usd": 0.0,
+      "sync_mode": "live_ok",
+      "profile_url": "https://suno.com/@drtapiavargas",
+      "display_name": "ELEUSIS RADIO",
+      "user_id": "8befce57-14df-44fd-a973-18fcd93c763c",
+      "public_clips": 21,
+      "public_clips_unique": 10,
+      "public_duplicates_filtered": 11,
+      "kuchi_tv_playlist_url": "https://suno.com/playlist/f5b96548-cdee-4776-b76a-9a34ff9c52e5",
+      "kuchi_tv_playlist_clips": 8,
+      "kuchi_tv_playlist_sync_mode": "live_ok",
+      "create_url": "https://suno.com/create",
+      "labs_url": "https://suno.com/labs",
+      "hooks_url": "https://suno.com/me/hooks",
+      "hooks_create_url": "https://suno.com/hooks/create",
+      "albums_url": "https://suno.com/me/albums",
+      "radio_web_url": "https://kuchiuyas.com/radio",
+      "total_plays": 264,
+      "total_likes": 2,
+      "local_unique_audio": 49,
+      "local_with_suno_id": 18,
+      "duplicates_grouped": 25,
+      "blocked_skipped": 3,
+      "output_public_json": "public/data/suno_drtapiavargas.json",
+      "output_local_json": "/Users/kuchimac/Desktop/kuchiuyas.com/09_ENTORNO_TRABAJO_KUCHIUYAS/02_INSTRUMENTOS_Y_PARTITURAS/suno_drtapiavargas_inventario_local.json",
+      "output_playlist_json": "/Users/kuchimac/Desktop/kuchiuyas.com/10_VIDEOS_MUSICALES_SUNO_KUCHIUYAS/06_PLAYLIST_KUCHI_TV_SUNO/playlist_kuchi_tv_suno.json",
+      "output_playlist_md": "/Users/kuchimac/Desktop/kuchiuyas.com/10_VIDEOS_MUSICALES_SUNO_KUCHIUYAS/06_PLAYLIST_KUCHI_TV_SUNO/CATALOGO_PLAYLIST_KUCHI_TV.md",
+      "output_catalog_md": "/Users/kuchimac/Desktop/kuchiuyas.com/09_ENTORNO_TRABAJO_KUCHIUYAS/02_INSTRUMENTOS_Y_PARTITURAS/CATALOGO_SUNO_DRTAPIAVARGAS.md",
+      "output_notebook_md": "/Users/kuchimac/Desktop/kuchiuyas.com/09_ENTORNO_TRABAJO_KUCHIUYAS/03_PAQUETES_NOTEBOOKLM/05_FUENTE_NOTEBOOKLM_DISCOGRAFIA_SUNO_DRTAPIAVARGAS.md"
     }
   ]
 }

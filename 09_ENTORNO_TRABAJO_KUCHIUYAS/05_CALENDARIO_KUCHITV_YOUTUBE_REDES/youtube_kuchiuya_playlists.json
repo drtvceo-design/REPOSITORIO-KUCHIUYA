@@ -4,15 +4,16 @@
     "channel_id": "UC9gM7kV8JNR4As6a_ifoY1A",
     "title": "EL KUCHIUYA QUE TE DEFIENDE DE LOS BANCOS",
     "style_handle": "@flow-kuchiuyas-studio",
-    "audited_at": "2026-12-18"
+    "audited_at": "2026-12-23"
   },
   "active_public_playlists": [
     {
       "playlist_id": "PLpC8WYJbj_uJvNwsXrCEm2Xm1b9Tif4uW",
       "title": "KUCHIROCK",
       "description": "PANACEA ICONO KUCHIUYAS ROCK.",
-      "current_item_count": 8,
+      "current_item_count": 9,
       "cleanup_actions": [
+        "Agregar nuevo estreno 4lPEMRp8w8o (Corrupción en la Caja Nacional | Justicia de Papel y la Verdad Material)",
         "Retirar video externo XXYlFuWEuKI (The Weeknd - Save Your Tears) para proteger retencion del canal",
         "Mover UKeMlaso9so (El Grafeno Serie 1) y koeXUTUi2LE (Presentacion Eleusis) a Playlist PL-06 Ciencia e Innovacion"
       ]
@@ -35,6 +36,7 @@
       "title": "KUCHIROCK & JUKEBOX SUNO AI",
       "playlist_id": "PLpC8WYJbj_uJvNwsXrCEm2Xm1b9Tif4uW",
       "existing_video_ids": [
+        "4lPEMRp8w8o",
         "SZSIb6uWfeo",
         "GsNNAhB1Y0o",
         "-B19nG9L2uI",
@@ -51,6 +53,7 @@
       "code": "PL-03",
       "title": "EL KUCHIUYA ANTIBANCOS · DEFENSA PATRIMONIAL",
       "existing_video_ids": [
+        "4lPEMRp8w8o",
         "3tGUEF-BFkw",
         "1_4Zdwp2C-k",
         "Hy6A_qJyo9I",

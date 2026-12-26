@@ -1,5 +1,23 @@
 [
   {
+    "id": "justicia-de-papel-verdad-material-16x9",
+    "title": "Videoclip Oficial · «Justicia de Papel — La Verdad Material»",
+    "subtitle": "Ópera-Rock Sinfónica 92 BPM · Cine Realista en Sucre, Bolivia (16:9)",
+    "duration": "6:24",
+    "badge": "ESTRENO VIDEOCLIP",
+    "video_url": "/media/videos/justicia-de-papel-verdad-material-16x9.mp4",
+    "poster_url": "/media/videos/justicia-de-papel-verdad-material-poster.jpg"
+  },
+  {
+    "id": "reel-kuchitv-justicia-de-papel-9x16",
+    "title": "Short / Reel (9:16) · «Privado de Luz y Aire — Justicia de Papel»",
+    "subtitle": "Cápsula Vertical 9:16 · YouTube Shorts & Facebook Reels",
+    "duration": "0:42",
+    "badge": "SHORT 9:16",
+    "video_url": "/media/videos/justicia-de-papel-verdad-material-reel-9x16.mp4",
+    "poster_url": "/media/videos/justicia-de-papel-verdad-material-poster.jpg"
+  },
+  {
     "id": "el-anestesiologo-cronica-sombras-16x9",
     "title": "El Anestesiólogo · Crónica Conectada en Sombras Sutiles (1953–2020)",
     "subtitle": "Montaje Cronológico 16:9 · Transiciones Tenues en Oscuridad y Audio Continuo",

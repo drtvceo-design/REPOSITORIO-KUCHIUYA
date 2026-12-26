@@ -95,6 +95,8 @@
       <a href="/" class="btn">← Volver a kuchiuyas.com</a>
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
         <a href="/pelicula" class="btn btn-gold">🎬 El Anestesiólogo</a>
+        <a href="/radio" class="btn">📻 Radio 24/7</a>
+        <a href="/vip-musica" class="btn">⭐ Crear Música VIP</a>
         <a href="https://www.facebook.com/kuchiuya/" target="_blank" rel="noopener noreferrer" class="btn">📘 Facebook Kuchi TV (55.5K+)</a>
         <a href="https://www.youtube.com/@KUCHIUYA" target="_blank" rel="noopener noreferrer" class="btn btn-jade">▶ YouTube @KUCHIUYA</a>
         <a href="/podcast.xml" target="_blank" rel="noopener" class="btn">🎙️ RSS Podcast</a>
@@ -207,7 +209,7 @@
       const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
       try {
         const [tracks, videos, podcasts, sync] = await Promise.all([
-          fetch('/data/tracks.json?v=20261219v3').then(r => r.json()),
+          fetch('/data/tracks.json?v=20261222v1').then(r => r.json()),
           fetch('/data/videos.json?v=20261219v3').then(r => r.json()),
           fetch('/data/podcasts.json?v=20261219v3').then(r => r.json()),
           fetch('/api/social_sync.php').then(r => r.json()).catch(() => null),

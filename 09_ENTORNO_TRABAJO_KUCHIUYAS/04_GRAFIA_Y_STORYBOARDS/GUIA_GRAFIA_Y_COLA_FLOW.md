@@ -1,5 +1,5 @@
 # 🎨 GUIA DE GRAFIA VISUAL, @flow-kuchiuyas-studio & GOOGLE FLOW ULTRA
-**Generado por `conector_flow_grafia_visual.py`:** `2026-12-21 16:31` (`$0` API)
+**Generado por `conector_flow_grafia_visual.py`:** `2026-12-23 10:21` (`$0` API)
 
 ## 1. Estilo Oficial Conectado (`@flow-kuchiuyas-studio`)
 - **Handle en Gemini:** `@flow-kuchiuyas-studio` (`collection_id: 715aed3d-decc-4a56-8edd-7b5a17f1a66a`).

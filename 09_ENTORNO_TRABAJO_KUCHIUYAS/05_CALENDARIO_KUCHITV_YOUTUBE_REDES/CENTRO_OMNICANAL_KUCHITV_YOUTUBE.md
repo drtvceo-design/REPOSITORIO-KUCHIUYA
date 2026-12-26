@@ -1,11 +1,11 @@
 # 📡 CENTRO OMNICANAL: KUCHI TV (`55K+`), YOUTUBE `@KUCHIUYA` PLAYLISTS & REDES (`@flow-kuchiuyas-studio`)
-**Generado por `conector_redes_kuchitv_youtube.py`:** `2026-12-21 16:31` (`$0` API · Cero auto-despliegue)
+**Generado por `conector_redes_kuchitv_youtube.py`:** `2026-12-23 15:17` (`$0` API · Cero auto-despliegue)
 
 ## 1. Mapa de Canales Oficiales
 | Canal | Destino | Formato Prioritario | Regla Editorial / Tecnica |
 | :--- | :--- | :--- | :--- |
 | **Kuchi TV (Facebook 55K+)** | `facebook.com/kuchiuya/` | `9:16 Reels / 16:9 nativo` | Mesa editorial: Dr. Agapito (036), Gral. Aquiles (035), Dr. Castro (034); video nativo con `@flow-kuchiuyas-studio` sin links salientes |
-| **YouTube @KUCHIUYA** | `youtube.com/@KUCHIUYA/playlists` | `6 Playlists 16:9 + Shorts` | Canal `UC9gM7kV8JNR4As6a_ifoY1A` (*EL KUCHIUYA QUE TE DEFIENDE DE LOS BANCOS*): `30` videos propios organizados en `6` listas |
+| **YouTube @KUCHIUYA** | `youtube.com/@KUCHIUYA/playlists` | `6 Playlists 16:9 + Shorts` | Canal `UC9gM7kV8JNR4As6a_ifoY1A` (*EL KUCHIUYA QUE TE DEFIENDE DE LOS BANCOS*): `31` videos propios organizados en `6` listas |
 | **YouTube @ECONOMIAPANACEA** | `youtube.com/@ECONOMIAPANACEA` | `16:9` | Economia libertaria, Blockchain Algorand/Solana/Flow y critica satirica al Chanchofiat |
 | **Web Oficial & White Paper** | `kuchiuyas.com` | `Web / ARC-3 / AR` | Portal interactivo 54 NFTs, camara local `/kuchiavatar` y `/whitepaper.html` |
 | **Cronicas Literarias** | `porno.kuchiuyas.com` | `WordPress Hostinger` | Solo via `ssh hostinger-kuchiuyas` + `wp-cli` (prohibido auto-deploy) |
@@ -15,8 +15,8 @@
 | Codigo | Playlist Oficial | Videos Propios Mapeados | ID / Estado en YouTube |
 | :--- | :--- | :---: | :--- |
 | `PL-01` | **SERIE-PELICULA · EL ANESTESIOLOGO & ARIPLANTEATER** | `3` videos actuales | `Crear en YouTube Studio` |
-| `PL-02` | **KUCHIROCK & JUKEBOX SUNO AI** | `10` videos actuales | `PLpC8WYJbj_uJvNwsXrCEm2Xm1b9Tif4uW` |
-| `PL-03` | **EL KUCHIUYA ANTIBANCOS · DEFENSA PATRIMONIAL** | `6` videos actuales | `Crear en YouTube Studio` |
+| `PL-02` | **KUCHIROCK & JUKEBOX SUNO AI** | `11` videos actuales | `PLpC8WYJbj_uJvNwsXrCEm2Xm1b9Tif4uW` |
+| `PL-03` | **EL KUCHIUYA ANTIBANCOS · DEFENSA PATRIMONIAL** | `7` videos actuales | `Crear en YouTube Studio` |
 | `PL-04` | **BLOCKCHAIN, $PANAS, $CERDOCOIN & TOKENIZACION MULTICHAIN** | `5` videos actuales | `Crear en YouTube Studio` |
 | `PL-05` | **KUCHI TV · SATIRA PICARESCA, ALBUR FINO & MESA EDITORIAL** | `3` videos actuales | `Crear en YouTube Studio` |
 | `PL-06` | **CIENCIA, TECNOLOGIA & UNIVERSO ELEUSIS-PANACEA** | `4` videos actuales | `Crear en YouTube Studio` |
@@ -24,10 +24,12 @@
 ## 3. Videos Publicados en Portal Web (`public/data/videos.json`)
 | ID | Titulo | Duracion | Ruta Web |
 | :--- | :--- | :---: | :--- |
-| `el-anestesiologo-cronica-sombras-16x9` | El Anestesiólogo · Crónica Conectada en Sombras Sutiles (1953–2020) | `2:04` | `/media/videos/el-anestesiologo-cronica-sombras-16x9.mp4` |
+| `justicia-de-papel-verdad-material-16x9` | Videoclip Oficial · «Justicia de Papel — La Verdad Material» | `6:24` | `/media/videos/justicia-de-papel-verdad-material-16x9.mp4` |
+| `reel-kuchitv-justicia-de-papel-9x16` | Short / Reel (9:16) · «Privado de Luz y Aire — Justicia de Papel» | `0:42` | `/media/videos/justicia-de-papel-verdad-material-reel-9x16.mp4` |
+| `el-anestesiologo-cronica-sombras-16x9` | El Anestesiólogo · Crónica Conectada en Sombras Sutiles (1953–2020) | `2:08` | `/media/videos/el-anestesiologo-cronica-sombras-16x9.mp4` |
 | `el-anestesiologo-trailer-corto-anfitrion-16x9` | Tráiler Corto Oficial · El Anfitrión Misterioso (Voz Orson Welles) | `1:46` | `/media/videos/el-anestesiologo-trailer-corto-anfitrion-16x9.mp4` |
 | `el-anestesiologo-cap1-mi-roca-pradel-16x9` | Apertura Capítulo 1 · Hacienda Mi Roca Pradel (1953) | `1:07` | `/media/videos/el-anestesiologo-cap1-mi-roca-pradel-16x9.mp4` |
-| `el-anestesiologo-grupo-achicandose-16x9` | Cabalgata Épica · El Grupo Achicándose (7 → 5 → 4 → 2 → 1) | `0:55` | `/media/videos/el-anestesiologo-grupo-achicandose-16x9.mp4` |
+| `el-anestesiologo-grupo-achicandose-16x9` | Cabalgata Épica · El Grupo Achicándose (7 → 5 → 4 → 2 → 1) | `0:58` | `/media/videos/el-anestesiologo-grupo-achicandose-16x9.mp4` |
 | `el-escandalo-la-secretaria-16x9` | Videoclip Musical · «El Escándalo — La Secretaria Resuelve» | `3:38` | `/media/videos/el-escandalo-la-secretaria-16x9.mp4` |
 | `reel-kuchitv-el-escandalo-9x16` | Reel Kuchi TV (9:16) · «El Escándalo — La Secretaria Resuelve» | `0:48` | `/media/videos/el-escandalo-la-secretaria-reel-9x16.mp4` |
 | `duelo-oficina-jefe-y-secretaria-16x9` | Duelo en la Oficina · «El Jefe y la Secretaria» | `0:16` | `/media/videos/duelo-jefe-secretaria-contraplano-16x9.mp4` |
@@ -43,4 +45,4 @@
 - **Podcast RSS (`/podcast.xml`) & Feed (`/feed.xml`):** `ACTIVO` / `ACTIVO` (`10` episodios)
 - **Batch Prompts Kuchi TV (Enero 2027):** `PRESENTE` (`KUCHITV_BATCH_FLOW_PROMPTS_ENERO2027.md`)
 - **Reel `9:16` Promocional (*Somos Cerdos*):** `PRESENTE` (`REEL_9x16_KUCHITV_SOMOS_CERDOS_PROMO.mp4`)
-- **Pistas Jukebox listas para Shorts/Reels:** `10`
+- **Pistas Jukebox listas para Shorts/Reels:** `12`

@@ -1,0 +1,122 @@
+{
+  "updated_at": "2026-12-22T22:52:00-04:00",
+  "account": "https://suno.com/@drtapiavargas",
+  "display_name": "ELEUSIS RADIO",
+  "web_radio_url": "https://kuchiuyas.com/radio",
+  "vip_music_url": "https://kuchiuyas.com/vip-musica",
+  "playlists": [
+    {
+      "code": "G1",
+      "name": "Kuchi TV · ELEUSIS RADIO",
+      "playlist_id": "f5b96548-cdee-4776-b76a-9a34ff9c52e5",
+      "url": "https://suno.com/playlist/f5b96548-cdee-4776-b76a-9a34ff9c52e5",
+      "description": "Música multigénero bailable y cinematográfica de Kuchi TV y Eleusis Radio.",
+      "genre_group": "Multigénero · Videos Kuchi TV",
+      "bpm_range": "95–134 BPM",
+      "is_public": true,
+      "unique_songs_count": 8,
+      "cover_url": "https://cdn2.suno.ai/image_23e08f1c-6fa9-4053-9796-c8eab891f043.jpeg",
+      "local_tracks_mapped": [
+        "el-escandalo-la-secretaria-resuelve",
+        "spanish-dance-kuchiuya",
+        "pajaro-quema-maiz"
+      ]
+    },
+    {
+      "code": "G2",
+      "name": "Folclore Boliviano · El Romeral",
+      "playlist_id": "3093b922-d579-4eea-bb6f-3836ffda4106",
+      "url": "https://suno.com/playlist/3093b922-d579-4eea-bb6f-3836ffda4106",
+      "description": "Cueca, tinku, caporal, taquirari, carnavalito y bailecito sinfónico de Bolivia.",
+      "genre_group": "Folclore Boliviano · Chuquisaca",
+      "bpm_range": "114–128 BPM",
+      "is_public": true,
+      "unique_songs_count": 6,
+      "suno_songs": [
+        "Corazón de Caliza (3:57)",
+        "Bajo el Ceibo en Flor (3:27)",
+        "Pañuelo en el Puente (3:30)",
+        "Caporal de El Romeral (3:40)",
+        "Hacienda El Romeral (4:39)",
+        "Carnaval de San Roque (3:09)"
+      ]
+    },
+    {
+      "code": "G3",
+      "name": "Mariachi y Corridos Épicos",
+      "playlist_id": "3ba94042-a076-48bc-b2bc-aaf7d9e9cfd9",
+      "url": "https://suno.com/playlist/3ba94042-a076-48bc-b2bc-aaf7d9e9cfd9",
+      "description": "Himnos mariachi, ranchera sinfónica y corridos épicos con modulaciones ascendentes.",
+      "genre_group": "Ruta C · Mariachi & Corridos",
+      "bpm_range": "76–116 BPM",
+      "is_public": true,
+      "unique_songs_count": 1,
+      "suno_songs": [
+        "A Mi Ley y Sin Rodillas (5:28)"
+      ],
+      "local_tracks_mapped": [
+        "el-pulso-del-valor"
+      ]
+    },
+    {
+      "code": "G4",
+      "name": "Sinfónico, Baladas y El Anestesiólogo",
+      "playlist_id": "056d3749-a108-48c6-bd7c-610046edff89",
+      "url": "https://suno.com/playlist/056d3749-a108-48c6-bd7c-610046edff89",
+      "description": "Baladas épicas Big Band, rock-ópera y banda sonora cinematográfica en La menor.",
+      "genre_group": "Ruta A · Sinfónico & 48 Compases",
+      "bpm_range": "72–85.5 BPM",
+      "is_public": true,
+      "unique_songs_count": 0,
+      "local_tracks_mapped": [
+        "el-anestesiologo-chelo-vargo",
+        "el-anestesiologo-tema-cinematico",
+        "el-anestesiologo-elegia-clasica-orquestal",
+        "tema-cinematico-generico-ariplanteater"
+      ]
+    },
+    {
+      "code": "G5",
+      "name": "Cumbia, Salsa, Merengue y Fiesta",
+      "playlist_id": "87eb1d85-3b0e-4f1b-a5b1-5ca359ada85f",
+      "url": "https://suno.com/playlist/87eb1d85-3b0e-4f1b-a5b1-5ca359ada85f",
+      "description": "Hits bailables: cumbia-pop, merengue-salsa, ska latino y nu-disco para bailar.",
+      "genre_group": "Ruta D · Hits Bailables",
+      "bpm_range": "104–134 BPM",
+      "is_public": true,
+      "unique_songs_count": 0,
+      "local_tracks_mapped": [
+        "el-escandalo-la-secretaria-resuelve",
+        "pajaro-quema-maiz",
+        "spanish-dance-kuchiuya"
+      ],
+      "ready_prompts": [
+        "01_HIT_BAILABLE_PRENDE_LA_PISTA_CUMBIA_POP.md",
+        "02_HIT_BAILABLE_FUEGO_EN_LA_MADRUGADA_SALSA_MERENGUE.md",
+        "03_HIT_BAILABLE_RITMO_SIN_FRENO_LATIN_FUNK_DISCO.md"
+      ]
+    },
+    {
+      "code": "G6",
+      "name": "Rock, Metal Industrial y Noir",
+      "playlist_id": "28a2157b-14c4-434f-a0ca-2f8e2e80cf89",
+      "url": "https://suno.com/playlist/28a2157b-14c4-434f-a0ca-2f8e2e80cf89",
+      "description": "Power-rock sincopado, metal industrial cinemático, spoken word y bolero noir.",
+      "genre_group": "Ruta B · Rock & Industrial",
+      "bpm_range": "82–175 BPM",
+      "is_public": true,
+      "unique_songs_count": 4,
+      "suno_songs": [
+        "La Verdad Material (3:09)",
+        "El Espejo No Miente (2:06)",
+        "Centenial (3:40)",
+        "El Sleeper Eterno (3:04)"
+      ],
+      "local_tracks_mapped": [
+        "himno-somos-cerdos",
+        "la-verdad-material",
+        "el-espejo-no-miente"
+      ]
+    }
+  ]
+}

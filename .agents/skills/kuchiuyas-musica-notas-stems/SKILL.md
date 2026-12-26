@@ -1,6 +1,6 @@
 ---
 name: kuchiuyas-musica-notas-stems
-description: Dirige la arquitectura musical cinematografica en La menor a 85.5 BPM para la Serie-Pelicula El Anestesiologo, el perfil y Producer de Google Flow Music (con flow-music-mcp v1.5.0 en ~/.flow-music-mcp), el Jukebox Suno AI (7 pistas publicadas), los 4 stems limpios en ffmpeg, los 7 audios hablados de MUSA (voz Vindemiatrix) y la auditoria de 34 voces humanas naturales de personajes (-16 LUFS, 44.1 kHz). Usese cuando el usuario trabaje en musica, perfil de Flow Music, acordes, instrumentos, Suno AI, mezcla de trailers, locuciones TTS o stems del entorno Kuchiuyas.
+description: Dirige la arquitectura musical multigenero con Suno AI (https://suno.com/@drtapiavargas · ELEUSIS RADIO) como motor principal hacia Google Flow/Veo/Drive/NotebookLM, reloj armonico en La menor a 85.5 BPM para El Anestesiologo, perfil auxiliar Flow Music (flow-music-mcp v1.5.0), stems limpios en ffmpeg, audios MUSA (voz Vindemiatrix) y 34 voces humanas naturales (-16 LUFS, 44.1 kHz). Usese cuando el usuario trabaje en musica, Suno AI, Flow Music, acordes, instrumentos, mezcla de trailers, locuciones TTS o stems del entorno Kuchiuyas.
 ---
 
 # kuchiuyas-musica-notas-stems
@@ -37,10 +37,13 @@ Coordina la direccion musical y audiovisual **multigenero** (siempre vibrante, e
    - **Producto B (Trailer Narrado / Audio MUSA):** Locucion humana real `Vindemiatrix` normalizada a `-16 LUFS` (`44.1 kHz`, estereo, `128 kbps`), aplicando `sidechaincompress` sobre la cama instrumental y limpieza espectral en `310 Hz` y `3.2 kHz`, exportando par `.mp3` + `_WHATSAPP.m4a`.
 2. Verifica que las 34 locuciones de personajes en `public/media/voices/` conserven hashes `SHA-256` unicos (cero duplicados) enlazados en `public/data/nfts.json`.
 
-### 3. Sincronizar Inventario con el Conector Local `$0` API y `flow-music-mcp`
+### 3. Sincronizar Cuenta Suno `@drtapiavargas` → Google, Conector `$0` API y `flow-music-mcp`
 
-1. Ejecuta `python3 conectores/conector_instrumentos_notas_music.py` en `09_ENTORNO_TRABAJO_KUCHIUYAS` para auditar automaticamente pistas de `tracks.json`, stems en disco, audios de MUSA (`.mp3` y `.m4a`) y las 34 voces naturales, regenerando `02_INSTRUMENTOS_Y_PARTITURAS/MAPA_NOTAS_ACORDES_INSTRUMENTOS.md`.
-2. Opera **Google Flow Music** mediante `PERFIL_FLOW_MUSIC_KUCHIUYAS.md` y el servidor MCP local `/Users/kuchimac/herramientas-mcp/flow-music-mcp/target/release/flow-music-mcp` (`v1.5.0`, perfil aislado `--home /Users/kuchimac/.flow-music-mcp` y descargas automaticas en `~/.flow-music-mcp/downloads`), manteniendo `ffmpeg` local (`$0`) y cero llamadas pagas no autorizadas a APIs de audio/voz.
+1. **Motor Musical Principal — Suno AI (`https://suno.com/@drtapiavargas` · `ELEUSIS RADIO`):** Crea la música primero en Suno, descárgala a `09_ENTORNO_TRABAJO_KUCHIUYAS/02_INSTRUMENTOS_Y_PARTITURAS/suno_inbox/` y ejecuta:
+   - `./kuchiuyas_workspace.sh suno` (Conector 8: actualiza `public/data/suno_drtapiavargas.json`, `CATALOGO_SUNO_DRTAPIAVARGAS.md` y la fuente NotebookLM `05_FUENTE_NOTEBOOKLM_DISCOGRAFIA_SUNO_DRTAPIAVARGAS.md`).
+   - `./kuchiuyas_workspace.sh suno-google --input "<archivo>" --title "<titulo>"` (genera masters `48 kHz/24-bit WAV`, `320k MP3`, `128k M4A` y hoja de cues de `8 s` para **Google Flow ULTRA / Veo 3.1**, con flags opcionales `--publish-jukebox` y `--upload-drive`).
+2. Ejecuta `./kuchiuyas_workspace.sh sync` (o `.venv/bin/python 09_ENTORNO_TRABAJO_KUCHIUYAS/conectores/conector_instrumentos_notas_music.py`) para auditar pistas de `tracks.json`, stems en disco, audios de MUSA (`.mp3` y `.m4a`) y las 34 voces naturales, regenerando `02_INSTRUMENTOS_Y_PARTITURAS/MAPA_NOTAS_ACORDES_INSTRUMENTOS.md`.
+3. **Auxiliar — Google Flow Music:** Opera `PERFIL_FLOW_MUSIC_KUCHIUYAS.md` y `/Users/kuchimac/herramientas-mcp/flow-music-mcp/target/release/flow-music-mcp` (`v1.5.0`, perfil aislado `--home /Users/kuchimac/.flow-music-mcp`), manteniendo `ffmpeg` local (`$0`) y cero llamadas pagas no autorizadas a APIs de audio/voz.
 
 ## Gotchas
 

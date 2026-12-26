@@ -1,0 +1,110 @@
+{
+  "captured_at": "2026-12-22T22:29:12-04:00",
+  "source": "session_verified_browser_inspection",
+  "playlist_id": "f5b96548-cdee-4776-b76a-9a34ff9c52e5",
+  "playlist_url": "https://suno.com/playlist/f5b96548-cdee-4776-b76a-9a34ff9c52e5",
+  "playlist_name": "Kuchi TV · ELEUSIS RADIO",
+  "description": "Música multigénero de Kuchi TV & ELEUSIS RADIO (@drtapiavargas) para videos 35mm de Los Kuchiuyas. Radio: kuchiuyas.com/radio · FB: facebook.com/kuchiuya/ · YT: @KUCHIUYA",
+  "image_url": "https://cdn2.suno.ai/image_23e08f1c-6fa9-4053-9796-c8eab891f043.jpeg",
+  "is_public": true,
+  "clips_count": 8,
+  "duplicates_removed": [
+    {
+      "id": "d1e89310-f0cc-4735-aadf-7c0bda54de8e",
+      "title": "⸻ (Remastered) (1x)",
+      "duration": "1:07",
+      "reason": "Toma repetida/corta removida de la playlist; se conserva ⸻ (Remastered x2) (2:47)"
+    }
+  ],
+  "note": "Playlist pública en Suno sin repetidos; sus 8 canciones individuales están actualmente privadas (is_public: false). Al publicarlas en Suno, la API pública las expondrá automáticamente.",
+  "clips": [
+    {
+      "id": "ed80974d-95c6-4858-92d8-2395eb1f74e6",
+      "title": "Paco me mira con SU CARA pirulo",
+      "duration": "3:47",
+      "duration_sec": 227,
+      "tags": "Balada Rítmica",
+      "song_url": "https://suno.com/song/ed80974d-95c6-4858-92d8-2395eb1f74e6",
+      "is_public": false,
+      "visibility": "private_in_suno",
+      "play_count": 0
+    },
+    {
+      "id": "490e9373-91b1-4c7d-92e6-83783afa61f7",
+      "title": "🗣️ Verso 1 (Evo)",
+      "duration": "2:59",
+      "duration_sec": 179,
+      "tags": "Pop Urbano",
+      "song_url": "https://suno.com/song/490e9373-91b1-4c7d-92e6-83783afa61f7",
+      "is_public": false,
+      "visibility": "private_in_suno",
+      "play_count": 0
+    },
+    {
+      "id": "758296c5-4621-4d1b-bcd6-556c2c7cfdf0",
+      "title": "Don Carmelo",
+      "duration": "2:27",
+      "duration_sec": 147,
+      "tags": "Electro-Pop",
+      "song_url": "https://suno.com/song/758296c5-4621-4d1b-bcd6-556c2c7cfdf0",
+      "is_public": false,
+      "visibility": "private_in_suno",
+      "play_count": 0
+    },
+    {
+      "id": "d3417d1d-8204-48a5-a426-9825ff2578c8",
+      "title": "El Kuchiuya Baila",
+      "duration": "2:24",
+      "duration_sec": 144,
+      "tags": "Electro-Pop",
+      "song_url": "https://suno.com/song/d3417d1d-8204-48a5-a426-9825ff2578c8",
+      "is_public": false,
+      "visibility": "private_in_suno",
+      "play_count": 0
+    },
+    {
+      "id": "250cc152-5fbc-4e6b-ad77-9a83e4499e1d",
+      "title": "Create a high-energy, danceable Spanish- 2",
+      "duration": "3:13",
+      "duration_sec": 193,
+      "tags": "",
+      "song_url": "https://suno.com/song/250cc152-5fbc-4e6b-ad77-9a83e4499e1d",
+      "is_public": false,
+      "visibility": "private_in_suno",
+      "play_count": 0
+    },
+    {
+      "id": "31a25846-83ec-436e-bca1-837adead918a",
+      "title": "⸻ (Remastered x2)",
+      "duration": "2:47",
+      "duration_sec": 167,
+      "tags": "Flamenca",
+      "song_url": "https://suno.com/song/31a25846-83ec-436e-bca1-837adead918a",
+      "is_public": false,
+      "visibility": "private_in_suno",
+      "play_count": 0
+    },
+    {
+      "id": "a878ee6b-b319-44fe-a966-f43aed1c077b",
+      "title": "En la cuna del deseo y el tren del pecad",
+      "duration": "3:14",
+      "duration_sec": 194,
+      "tags": "Flamenco",
+      "song_url": "https://suno.com/song/a878ee6b-b319-44fe-a966-f43aed1c077b",
+      "is_public": false,
+      "visibility": "private_in_suno",
+      "play_count": 0
+    },
+    {
+      "id": "a1c6f5e7-0690-4646-9d4e-6ca58e1a9c19",
+      "title": "Paco Gertes",
+      "duration": "2:39",
+      "duration_sec": 159,
+      "tags": "Reguetón",
+      "song_url": "https://suno.com/song/a1c6f5e7-0690-4646-9d4e-6ca58e1a9c19",
+      "is_public": false,
+      "visibility": "private_in_suno",
+      "play_count": 0
+    }
+  ]
+}

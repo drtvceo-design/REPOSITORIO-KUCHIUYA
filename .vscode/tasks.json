@@ -4,7 +4,7 @@
     {
       "label": "[FLOW-KUCHIUYAS] 1 · Sincronizar Todos los Conectores ($0 API)",
       "type": "shell",
-      "command": "python3 ${workspaceFolder}/09_ENTORNO_TRABAJO_KUCHIUYAS/conectores/hub_conectores_kuchiuyas.py --sync-all",
+      "command": "${workspaceFolder}/.venv/bin/python ${workspaceFolder}/09_ENTORNO_TRABAJO_KUCHIUYAS/conectores/hub_conectores_kuchiuyas.py --sync-all",
       "group": {
         "kind": "build",
         "isDefault": true
@@ -17,7 +17,7 @@
     {
       "label": "[FLOW-KUCHIUYAS] 2 · Auditar 54 Anagramas ARC-3, 6 Razas y 10 Contratos Multichain",
       "type": "shell",
-      "command": "python3 ${workspaceFolder}/09_ENTORNO_TRABAJO_KUCHIUYAS/conectores/conector_ariplanteater_nft_chain.py",
+      "command": "${workspaceFolder}/.venv/bin/python ${workspaceFolder}/09_ENTORNO_TRABAJO_KUCHIUYAS/conectores/conector_ariplanteater_nft_chain.py",
       "presentation": {
         "reveal": "always"
       }
@@ -25,7 +25,7 @@
     {
       "label": "[FLOW-KUCHIUYAS] 3 · Auditar Musica La menor 85.5 BPM, Stems, MUSA y 34 Voces",
       "type": "shell",
-      "command": "python3 ${workspaceFolder}/09_ENTORNO_TRABAJO_KUCHIUYAS/conectores/conector_instrumentos_notas_music.py",
+      "command": "${workspaceFolder}/.venv/bin/python ${workspaceFolder}/09_ENTORNO_TRABAJO_KUCHIUYAS/conectores/conector_instrumentos_notas_music.py",
       "presentation": {
         "reveal": "always"
       }
@@ -33,7 +33,7 @@
     {
       "label": "[FLOW-KUCHIUYAS] 4 · Auditar Grafia @flow-kuchiuyas-studio y Cola Flow ULTRA",
       "type": "shell",
-      "command": "python3 ${workspaceFolder}/09_ENTORNO_TRABAJO_KUCHIUYAS/conectores/conector_flow_grafia_visual.py",
+      "command": "${workspaceFolder}/.venv/bin/python ${workspaceFolder}/09_ENTORNO_TRABAJO_KUCHIUYAS/conectores/conector_flow_grafia_visual.py",
       "presentation": {
         "reveal": "always"
       }
@@ -41,7 +41,7 @@
     {
       "label": "[FLOW-KUCHIUYAS] 5 · Auditar 6 Playlists YouTube @KUCHIUYA y Centro Omnicanal",
       "type": "shell",
-      "command": "python3 ${workspaceFolder}/09_ENTORNO_TRABAJO_KUCHIUYAS/conectores/conector_redes_kuchitv_youtube.py",
+      "command": "${workspaceFolder}/.venv/bin/python ${workspaceFolder}/09_ENTORNO_TRABAJO_KUCHIUYAS/conectores/conector_redes_kuchitv_youtube.py",
       "presentation": {
         "reveal": "always"
       }
@@ -49,7 +49,7 @@
     {
       "label": "[FLOW-KUCHIUYAS] 6 · Validar JSONs y Sintaxis PHP Pre-Deploy (Read-Only)",
       "type": "shell",
-      "command": "for f in ${workspaceFolder}/public/data/*.json; do python3 -m json.tool \"$f\" > /dev/null && echo \"JSON OK: $(basename \"$f\")\"; done && for p in ${workspaceFolder}/public/api/*.php; do php -l \"$p\"; done",
+      "command": "for f in ${workspaceFolder}/public/data/*.json; do ${workspaceFolder}/.venv/bin/python -m json.tool \"$f\" > /dev/null && echo \"JSON OK: $(basename \"$f\")\"; done && for p in ${workspaceFolder}/public/api/*.php; do php -l \"$p\"; done",
       "presentation": {
         "reveal": "always"
       }
@@ -59,6 +59,38 @@
       "type": "shell",
       "command": "php -S 127.0.0.1:8088 -t ${workspaceFolder}/public",
       "isBackground": true,
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "[FLOW-KUCHIUYAS] 8 · Sincronizar Cuenta Suno @drtapiavargas (ELEUSIS RADIO)",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/bin/python ${workspaceFolder}/09_ENTORNO_TRABAJO_KUCHIUYAS/conectores/conector_suno_drtapiavargas.py",
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "[FLOW-KUCHIUYAS] 9 · Diagnóstico Integral de Entornos y Librerías (Doctor)",
+      "type": "shell",
+      "command": "${workspaceFolder}/kuchiuyas_workspace.sh doctor",
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "[FLOW-KUCHIUYAS] 10 · Abrir Control Remoto Suno Videos Musicales (Puerto 8790)",
+      "type": "shell",
+      "command": "${workspaceFolder}/kuchiuyas_workspace.sh remote open",
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "[FLOW-KUCHIUYAS] 11 · Procesar Bandeja 10_VIDEOS_MUSICALES_SUNO_KUCHIUYAS ($0 API)",
+      "type": "shell",
+      "command": "${workspaceFolder}/kuchiuyas_workspace.sh suno-auto --no-upload-drive",
       "presentation": {
         "reveal": "always"
       }

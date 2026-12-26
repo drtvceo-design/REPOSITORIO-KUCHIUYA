@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ELEUSIS RADIO · Kuchi TV 24/7 | Los Kuchiuyas</title>
+  <meta name="description" content="Sintoniza ELEUSIS RADIO 24/7: música multigénero creada en Suno AI (@drtapiavargas), hits bailables, sinfónico y banda sonora de Kuchi TV." />
+  <meta property="og:site_name" content="ELEUSIS RADIO · Kuchi TV" />
+  <meta property="og:locale" content="es_BO" />
+  <meta property="og:type" content="music.radio_station" />
+  <meta property="og:url" content="https://kuchiuyas.com/radio" />
+  <meta property="og:title" content="ELEUSIS RADIO · Kuchi TV 24/7" />
+  <meta property="og:description" content="Escucha la estación oficial de música continua de Kuchi TV y Suno AI (@drtapiavargas): cumbia, salsa, merengue, nu-disco, rock-ópera y sinfónico." />
+  <meta property="og:image" content="https://kuchiuyas.com/media/branding/og-kuchiuyas-social-1200x630.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://kuchiuyas.com/radio" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <style>
+    :root {
+      --bg:#0b080d; --card:#151019; --card2:#1c1522; --border:rgba(242,184,75,.28);
+      --gold:#f2b84b; --cream:#f8f1e4; --muted:#b7ab9e; --jade:#2ed19e; --crimson:#a8202a;
+    }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+      background:radial-gradient(circle at top,#281736 0%,var(--bg) 56%);
+      color:var(--cream); line-height:1.5; min-height:100vh;
+    }
+    a { color:var(--gold); text-decoration:none; }
+    .wrap { max-width:1120px; margin:0 auto; padding:22px 18px 64px; }
+    .topbar {
+      display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;
+      padding-bottom:14px; border-bottom:1px solid var(--border); margin-bottom:22px;
+    }
+    .btn {
+      display:inline-flex; align-items:center; gap:7px; padding:10px 16px; border-radius:999px;
+      font-weight:700; font-size:13.5px; cursor:pointer; border:1px solid var(--border);
+      background:var(--card); color:var(--cream); transition:.18s;
+    }
+    .btn:hover { border-color:var(--gold); transform:translateY(-1px); }
+    .btn-gold { background:linear-gradient(135deg,#f2b84b,#c98b20); color:#0b080d; border:none; }
+    .btn-live { background:var(--crimson); color:#fff; border:none; }
+    .btn.active { background:rgba(46,209,158,.18); border-color:var(--jade); color:var(--jade); }
+    .hero {
+      background:var(--card); border:1px solid var(--border); border-radius:20px; padding:24px;
+      box-shadow:0 20px 60px rgba(0,0,0,.55); margin-bottom:20px;
+    }
+    .live-pill {
+      display:inline-flex; align-items:center; gap:8px; padding:5px 12px; border-radius:999px;
+      background:rgba(168,32,42,.22); border:1px solid rgba(217,56,41,.6); color:#ffd4d8;
+      font-size:12px; font-weight:800; letter-spacing:1px; text-transform:uppercase;
+    }
+    .dot { width:9px; height:9px; border-radius:50%; background:#ff4b5c; animation:pulse 1.4s infinite; }
+    @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.3} }
+    h1 { margin:10px 0 6px; font-size:clamp(1.7rem,4vw,2.5rem); color:var(--gold); }
+    .muted { color:var(--muted); margin:0; font-size:.95rem; }
+    canvas#viz { width:100%; height:130px; display:block; margin:18px 0 12px; border-radius:14px; background:#0d0911; border:1px solid rgba(242,184,75,.2); }
+    .now-title { font-size:1.25rem; font-weight:800; color:var(--cream); margin:4px 0 2px; }
+    .now-sub { font-size:.88rem; color:var(--muted); margin:0 0 12px; }
+    .controls { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:10px; }
+    .prog-row { display:flex; align-items:center; gap:10px; margin-top:12px; font-family:monospace; font-size:12px; color:var(--muted); }
+    input[type=range] { accent-color:var(--gold); cursor:pointer; }
+    #seekBar { flex:1; }
+    .filters { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; }
+    .grid-2 { display:grid; grid-template-columns:1.2fr .8fr; gap:18px; }
+    @media(max-width:860px){ .grid-2 { grid-template-columns:1fr; } }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:18px; }
+    .card h2 { margin:0 0 12px; color:var(--gold); font-size:1.1rem; }
+    .track {
+      display:flex; justify-content:space-between; align-items:center; gap:10px; width:100%; text-align:left;
+      padding:10px 12px; border-radius:11px; border:1px solid rgba(255,255,255,.08);
+      background:rgba(11,8,13,.65); color:var(--cream); cursor:pointer; margin-bottom:8px;
+    }
+    .track:hover, .track.active { border-color:var(--gold); background:rgba(242,184,75,.14); }
+    .track strong { display:block; font-size:.92rem; }
+    .track small { display:block; font-size:.78rem; color:var(--muted); }
+    .tag { font-family:monospace; font-size:11px; padding:3px 8px; border-radius:999px; background:rgba(46,209,158,.14); color:var(--jade); white-space:nowrap; }
+    .suno-item { padding:9px 11px; border-radius:10px; background:rgba(255,255,255,.03); border:1px solid rgba(255,255,255,.08); margin-bottom:8px; }
+    .suno-item strong { display:block; font-size:.88rem; }
+    .suno-item small { color:var(--muted); font-size:.76rem; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <a class="btn" href="/">← Inicio</a>
+      <a class="btn" href="/radio">📻 Radio 24/7</a>
+      <a class="btn btn-gold" href="/vip-musica">⭐ Crear Música VIP</a>
+      <a class="btn" href="/kuchitv">📺 Kuchi TV</a>
+      <a class="btn" href="/pelicula">🎬 El Anestesiólogo</a>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <a class="btn btn-live" href="https://www.facebook.com/kuchiuya/" target="_blank" rel="noopener">Facebook Kuchi TV</a>
+      <a class="btn" href="https://suno.com/@drtapiavargas" target="_blank" rel="noopener">Suno @drtapiavargas</a>
+      <a class="btn" href="https://suno.com/me/albums" target="_blank" rel="noopener">Álbumes Suno</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <span class="live-pill"><span class="dot"></span> ELEUSIS RADIO · Transmisión Continua</span>
+    <h1>Radio Oficial Kuchi TV 24/7</h1>
+    <p class="muted">Estación multigénero de música creada en Suno AI (<code>@drtapiavargas</code>): cumbia, salsa, merengue, nu-disco, rock-ópera, corridos épicos y banda sonora sinfónica.</p>
+
+    <canvas id="viz" width="1024" height="130"></canvas>
+
+    <div class="now-title" id="nowTitle">Pulsa «Sintonizar» para comenzar</div>
+    <div class="now-sub" id="nowSub">Rotación continua de masters en estudio (-14 LUFS)</div>
+
+    <audio id="player" preload="none" crossorigin="anonymous"></audio>
+
+    <div class="controls">
+      <button class="btn btn-gold" id="playBtn" onclick="togglePlay()">▶ Sintonizar ELEUSIS RADIO</button>
+      <a class="btn" href="/vip-musica">⭐ Crear Música VIP</a>
+      <button class="btn" onclick="prevTrack()">⏮ Anterior</button>
+      <button class="btn" onclick="nextTrack()">⏭ Siguiente</button>
+      <button class="btn" id="shuffleBtn" onclick="toggleShuffle()">🔀 Aleatorio</button>
+      <button class="btn" id="repeatBtn" onclick="toggleRepeat()">🔁 Repetir pista</button>
+      <label style="display:inline-flex;align-items:center;gap:6px;font-size:.82rem;color:var(--muted);margin-left:auto;">
+        Vol <input id="volBar" type="range" min="0" max="1" step="0.02" value="0.9" style="width:90px;">
+      </label>
+    </div>
+    <div class="prog-row">
+      <span id="tCur">0:00</span>
+      <input id="seekBar" type="range" min="0" max="100" value="0" step="0.1">
+      <span id="tDur">0:00</span>
+    </div>
+  </section>
+
+  <section class="grid-2">
+    <div class="card">
+      <h2>🎵 Programación &amp; Pistas en Rotación</h2>
+      <div class="filters">
+        <button class="btn active" onclick="setFilter('all', this)">Todas</button>
+        <button class="btn" onclick="setFilter('bailable', this)">Bailable &amp; Fiesta</button>
+        <button class="btn" onclick="setFilter('epico', this)">Sinfónico &amp; Épico</button>
+        <button class="btn" onclick="setFilter('himnos', this)">Himnos &amp; Sátira</button>
+      </div>
+      <div id="trackList"></div>
+    </div>
+
+    <div class="card">
+      <h2>💿 Catálogo Suno (@drtapiavargas)</h2>
+      <p class="muted" style="margin-bottom:10px;font-size:.84rem;">Clips públicos y accesos directos para seguir creando álbumes y playlists:</p>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+        <a class="btn" href="https://suno.com/playlist/f5b96548-cdee-4776-b76a-9a34ff9c52e5" target="_blank" rel="noopener">G1 · Kuchi TV</a>
+        <a class="btn" href="https://suno.com/playlist/3093b922-d579-4eea-bb6f-3836ffda4106" target="_blank" rel="noopener">G2 · Folclore</a>
+        <a class="btn" href="https://suno.com/playlist/3ba94042-a076-48bc-b2bc-aaf7d9e9cfd9" target="_blank" rel="noopener">G3 · Mariachi</a>
+        <a class="btn" href="https://suno.com/playlist/056d3749-a108-48c6-bd7c-610046edff89" target="_blank" rel="noopener">G4 · Sinfónico</a>
+        <a class="btn" href="https://suno.com/playlist/87eb1d85-3b0e-4f1b-a5b1-5ca359ada85f" target="_blank" rel="noopener">G5 · Fiesta</a>
+        <a class="btn" href="https://suno.com/playlist/28a2157b-14c4-434f-a0ca-2f8e2e80cf89" target="_blank" rel="noopener">G6 · Rock/Noir</a>
+        <a class="btn" href="https://suno.com/me/albums" target="_blank" rel="noopener">Álbumes</a>
+        <a class="btn" href="https://suno.com/me/hooks" target="_blank" rel="noopener">Hooks 9:16</a>
+      </div>
+      <div id="sunoList" style="max-height:430px;overflow-y:auto;"></div>
+    </div>
+  </section>
+</div>
+
+<script>
+const player = document.getElementById('player');
+const playBtn = document.getElementById('playBtn');
+const seekBar = document.getElementById('seekBar');
+const volBar = document.getElementById('volBar');
+const tCur = document.getElementById('tCur');
+const tDur = document.getElementById('tDur');
+const canvas = document.getElementById('viz');
+const ctx = canvas.getContext('2d');
+
+let ALL_TRACKS = [];
+let FILTERED = [];
+let CURRENT = 0;
+let SHUFFLE = false;
+let REPEAT = false;
+let FILTER = 'all';
+let audioCtx = null, analyser = null, dataArr = null, animId = null;
+
+function fmt(sec){
+  if(!isFinite(sec) || sec < 0) return '0:00';
+  const m = Math.floor(sec / 60), s = Math.floor(sec % 60);
+  return m + ':' + String(s).padStart(2, '0');
+}
+function esc(s){
+  return String(s||'').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+}
+function categoryOf(t){
+  const txt = (t.title + ' ' + t.subtitle).toLowerCase();
+  if(/dance|merengue|salsa|cumbia|fandango|escandalo|escándalo|disco|bailable/.test(txt)) return 'bailable';
+  if(/anestesiologo|anestesiólogo|sinfónico|sinfonico|obertura|elegía|elegia|mariachi|pulso del valor/.test(txt)) return 'epico';
+  return 'himnos';
+}
+
+function applyFilter(){
+  FILTERED = FILTER === 'all' ? [...ALL_TRACKS] : ALL_TRACKS.filter(t => categoryOf(t) === FILTER);
+  if(!FILTERED.length) FILTERED = [...ALL_TRACKS];
+  CURRENT = 0;
+  renderTracks();
+}
+function setFilter(f, btn){
+  FILTER = f;
+  document.querySelectorAll('.filters .btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  applyFilter();
+}
+
+function renderTracks(){
+  const box = document.getElementById('trackList');
+  box.innerHTML = FILTERED.map((t, i) => `
+    <button class="track ${i===CURRENT?'active':''}" onclick="playIndex(${i})">
+      <div>
+        <strong>${esc(t.title)}</strong>
+        <small>${esc(t.subtitle || '')}</small>
+      </div>
+      <span class="tag">${esc(t.bpm || '')} · ${esc(t.duration || '')}</span>
+    </button>
+  `).join('');
+}
+
+function initVisualizer(){
+  try {
+    if(!audioCtx){
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if(AC){
+        audioCtx = new AC();
+        const src = audioCtx.createMediaElementSource(player);
+        analyser = audioCtx.createAnalyser();
+        analyser.fftSize = 128;
+        src.connect(analyser);
+        analyser.connect(audioCtx.destination);
+        dataArr = new Uint8Array(analyser.frequencyBinCount);
+      }
+    }
+    if(audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
+  } catch(e){}
+}
+
+function drawViz(ts){
+  const w = canvas.width, h = canvas.height;
+  ctx.fillStyle = '#0d0911';
+  ctx.fillRect(0, 0, w, h);
+  const bars = 48;
+  const bw = (w - 24) / bars;
+  if(analyser && dataArr && !player.paused){
+    analyser.getByteFrequencyData(dataArr);
+  }
+  for(let i=0;i<bars;i++){
+    let val = 0.08;
+    if(!player.paused){
+      if(dataArr && dataArr.length){
+        val = Math.max(0.08, (dataArr[i % dataArr.length] || 0) / 255);
+      } else {
+        val = 0.25 + 0.55 * Math.abs(Math.sin((ts/240) + i*0.35));
+      }
+    } else {
+      val = 0.06 + 0.04 * Math.sin((ts/600) + i*0.25);
+    }
+    const bh = val * (h - 20);
+    const x = 12 + i * bw;
+    const grad = ctx.createLinearGradient(0, h, 0, h - bh);
+    grad.addColorStop(0, '#a8202a');
+    grad.addColorStop(0.55, '#f2b84b');
+    grad.addColorStop(1, '#2ed19e');
+    ctx.fillStyle = grad;
+    ctx.fillRect(x + 2, h - 10 - bh, bw - 4, bh);
+  }
+  animId = requestAnimationFrame(drawViz);
+}
+
+function playIndex(idx){
+  if(!FILTERED.length) return;
+  CURRENT = ((idx % FILTERED.length) + FILTERED.length) % FILTERED.length;
+  const t = FILTERED[CURRENT];
+  player.src = t.audio_url;
+  document.getElementById('nowTitle').textContent = t.title;
+  document.getElementById('nowSub').textContent = `${t.subtitle || 'ELEUSIS RADIO'} · ${t.bpm || ''}`;
+  initVisualizer();
+  player.play().catch(()=>{});
+  playBtn.textContent = '⏸ Pausar Radio';
+  renderTracks();
+}
+
+function togglePlay(){
+  if(!player.src){ playIndex(CURRENT); return; }
+  initVisualizer();
+  if(player.paused){ player.play().catch(()=>{}); playBtn.textContent = '⏸ Pausar Radio'; }
+  else { player.pause(); playBtn.textContent = '▶ Reanudar Radio'; }
+}
+function nextTrack(){
+  if(!FILTERED.length) return;
+  if(SHUFFLE && FILTERED.length > 1){
+    let n = CURRENT;
+    while(n === CURRENT) n = Math.floor(Math.random() * FILTERED.length);
+    playIndex(n);
+  } else {
+    playIndex(CURRENT + 1);
+  }
+}
+function prevTrack(){ playIndex(CURRENT - 1); }
+function toggleShuffle(){
+  SHUFFLE = !SHUFFLE;
+  document.getElementById('shuffleBtn').classList.toggle('active', SHUFFLE);
+}
+function toggleRepeat(){
+  REPEAT = !REPEAT;
+  document.getElementById('repeatBtn').classList.toggle('active', REPEAT);
+}
+
+player.addEventListener('ended', () => { if(REPEAT) playIndex(CURRENT); else nextTrack(); });
+player.addEventListener('timeupdate', () => {
+  tCur.textContent = fmt(player.currentTime);
+  tDur.textContent = fmt(player.duration);
+  if(player.duration) seekBar.value = (player.currentTime / player.duration) * 100;
+});
+seekBar.addEventListener('input', () => {
+  if(player.duration) player.currentTime = (seekBar.value / 100) * player.duration;
+});
+volBar.addEventListener('input', () => { player.volume = parseFloat(volBar.value); });
+
+async function boot(){
+  try {
+    const tr = await fetch('/data/tracks.json');
+    ALL_TRACKS = await tr.json();
+    applyFilter();
+  } catch(e){
+    document.getElementById('nowTitle').textContent = 'No se pudo cargar /data/tracks.json';
+  }
+  try {
+    const sr = await fetch('/data/suno_drtapiavargas.json');
+    const sd = await sr.json();
+    const clips = sd.public_clips_unique || sd.public_clips || [];
+    document.getElementById('sunoList').innerHTML = clips.map(c => `
+      <div class="suno-item">
+        <strong><a href="${esc(c.song_url)}" target="_blank" rel="noopener">${esc(c.title)} ↗</a></strong>
+        <small>${esc(c.duration || '')} · ${esc((c.tags || '').slice(0, 72))}</small>
+      </div>
+    `).join('') || '<div class="suno-item"><small>Sin clips públicos aún.</small></div>';
+  } catch(e){}
+  requestAnimationFrame(drawViz);
+}
+boot();
+</script>
+</body>
+</html>

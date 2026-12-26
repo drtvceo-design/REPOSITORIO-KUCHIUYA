@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Orquestador Central ($0 API): Ejecuta los 7 conectores de @flow-kuchiuyas-studio (incluyendo Codice 100 Historicos y Galeria Multimedia Acceso Rapido) y emite estado_conectores_kuchiuyas.json."""
+"""Orquestador Central ($0 API): Ejecuta los 8 conectores de @flow-kuchiuyas-studio (incluyendo Suno @drtapiavargas, Codice 100 Historicos y Galeria Multimedia Acceso Rapido) y emite estado_conectores_kuchiuyas.json."""
 from __future__ import annotations
 
 import argparse
@@ -13,6 +13,7 @@ from conector_flow_grafia_visual import run_connector as run_c3
 from conector_galeria_multimedia_acceso import run_connector as run_c7
 from conector_instrumentos_notas_music import run_connector as run_c2
 from conector_redes_kuchitv_youtube import run_connector as run_c5
+from conector_suno_drtapiavargas import run_connector as run_c8
 from generar_100_personajes_historicos import build_codex, write_outputs
 
 WORK_DIR = Path(__file__).resolve().parents[1]
@@ -35,12 +36,19 @@ def run_c6_historicos() -> dict:
 
 
 def sync_all() -> dict:
-    results = [run_c1(), run_c2(), run_c3(), run_c4(), run_c5(), run_c6_historicos(), run_c7()]
+    results = [run_c1(), run_c2(), run_c3(), run_c4(), run_c5(), run_c6_historicos(), run_c7(), run_c8()]
     payload = {
         "updated_at_utc": datetime.now(timezone.utc).isoformat(),
-        "version": "2.8.0",
+        "version": "2.9.2",
         "total_api_spend_usd": sum(float(r.get("cost_usd", 0.0)) for r in results),
         "judicial_firewall": "ACTIVE_ZERO_MIX",
+        "suno_studio": {
+            "profile_url": "https://suno.com/@drtapiavargas",
+            "handle": "drtapiavargas",
+            "display_name": "ELEUSIS RADIO",
+            "user_id": "8befce57-14df-44fd-a973-18fcd93c763c",
+            "primary_music_engine": "Suno AI (@drtapiavargas) -> Google Flow/Drive/NotebookLM",
+        },
         "style_studio": {
             "handle": "@flow-kuchiuyas-studio",
             "collection_id": "715aed3d-decc-4a56-8edd-7b5a17f1a66a",
@@ -65,7 +73,7 @@ def sync_all() -> dict:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Hub Central Unificado de Conectores @flow-kuchiuyas-studio ($0 API)")
-    parser.add_argument("--sync-all", action="store_true", help="Ejecuta los 7 conectores en cadena y actualiza estado JSON")
+    parser.add_argument("--sync-all", action="store_true", help="Ejecuta los 8 conectores en cadena y actualiza estado JSON")
     parser.parse_args()
     payload = sync_all()
     print(json.dumps(payload, indent=2, ensure_ascii=False))
